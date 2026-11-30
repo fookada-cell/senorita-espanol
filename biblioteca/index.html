@@ -65,7 +65,19 @@
     </div>
   </section>
 
+  <section class="series" aria-labelledby="acc">
+    <h2 id="acc">Mi cuenta</h2>
+    <p class="n">Your membership is saved in this browser. On a new phone or computer, unlock again with the key from your receipt email.</p>
+    <div class="eps">
+      <a class="ep" href="https://app.lemonsqueezy.com/my-orders" target="_blank" rel="noopener"><span><b>Manage or cancel</b> my subscription</span><span>→</span></a>
+      <a class="ep" href="#" id="logout"><span><b>Log out</b> on this device</span><span>→</span></a>
+    </div>
+  </section>
+
   <footer>Señorita Christina Español · Your saved words stay on your device.</footer>
 </div>
+<script>
+document.getElementById("logout").addEventListener("click",function(e){e.preventDefault();fetch("/.netlify/functions/unlock",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({logout:true})}).finally(function(){location.href="/";});});
+</script>
 </body>
 </html>
