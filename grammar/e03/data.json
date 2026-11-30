@@ -1,0 +1,545 @@
+{
+ "series": "Spanish Grammar Stories",
+ "seriesSlug": "grammar",
+ "trackPrefix": "gs-",
+ "episode": 3,
+ "pageTitle": "La amiga que nunca olvidas",
+ "chapterTitle": "La amiga que nunca olvidas",
+ "chipLabel": "Grammar Story · 3",
+ "levels": "A2–B1",
+ "wordLabel": "palabras",
+ "lineAudio": true,
+ "lineLabel": "En la historia",
+ "quizLabel": "Desafío",
+ "challengeTitle": "🏆 ¿Puedes sacar un 10/10?",
+ "challengeIntro": "Can you get a perfect score? Type the missing word or words in each sentence, then check. Use the hint in grey.",
+ "watch": {
+  "label": "Ver la serie en YouTube",
+  "url": "https://www.youtube.com/playlist?list=PLNCi_yLri5a0",
+  "videoId": ""
+ },
+ "extraLinks": [
+  {
+   "label": "🏆 Ir directamente al desafío",
+   "url": "#desafio"
+  }
+ ],
+ "blocks": [
+  {
+   "t": "d",
+   "es": "Llegamos a Roma un viernes por la tarde, cansadas pero felices.",
+   "en": "We arrived in Rome on a Friday afternoon, tired but happy.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Nuestro hotel estaba en una calle pequeña donde olía a pan y a flores.",
+   "en": "Our hotel was on a little street where it smelled of bread and flowers.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "En la [[recepcion|recepción]] nos esperaba una señora mayor que nos sonrió como una abuela.",
+   "en": "At reception, an elderly lady who smiled at us like a grandmother was waiting for us.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¡Bienvenidas, niñas! Soy Carmen. ¿Sois españolas?",
+   "en": "Welcome, girls! I'm Carmen. Are you Spanish?",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "¡Sí! Yo vivo en Barcelona y ella, en Valencia.",
+   "en": "Yes! I live in Barcelona and she lives in Valencia.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¡Qué alegría! Yo soy de Granada, pero llevo cuarenta años en Roma.",
+   "en": "How lovely! I'm from Granada, but I've been in Rome for forty years.",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "Nos dio la llave de una habitación con un [[balcon|balcón]] lleno de geranios.",
+   "en": "She gave us the key to a room with a balcony full of geraniums.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Es la habitación que más me gusta. Desde ahí se ve toda la plaza.",
+   "en": "It's the room I like best. From there you can see the whole square.",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "En la pared había muchas fotos de los [[cliente|clientes]] con los que ella había hablado durante años.",
+   "en": "On the wall there were many photos of the guests she had talked to over the years.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Esta es la foto del día en el que abrí el hotel… y este, el hombre con quien me casé.",
+   "en": "This is the photo of the day I opened the hotel… and this is the man I married.",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "Esa noche, cenamos en una trattoria que Carmen nos había [[recomendar|recomendado]].",
+   "en": "That night, we had dinner at a trattoria that Carmen had recommended.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Pedimos pasta y una botella de vino tinto.",
+   "en": "We ordered pasta and a bottle of red wine.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Oye, Lucía, ¿qué es para ti un amigo de verdad?",
+   "en": "Hey, Lucía, what is a real friend for you?",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Según mi abuela, un amigo es alguien que te acepta como eres.",
+   "en": "According to my grandmother, a friend is someone who accepts you as you are.",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Para mí, es una persona en la que puedes confiar siempre.",
+   "en": "For me, it's a person you can always trust.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Y alguien con quien puedes [[pensar_en_voz_alta|pensar en voz alta]].",
+   "en": "And someone you can think out loud with.",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "De repente, Marta se puso seria.",
+   "en": "Suddenly, Marta became serious.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Lucía, tengo que decirte una cosa. Lo que te voy a contar es un secreto.",
+   "en": "Lucía, I have to tell you something. What I'm going to tell you is a secret.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "En el instituto, yo tenía envidia de ti.",
+   "en": "At school, I was jealous of you.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Eras la chica que lo hacía todo bien.",
+   "en": "You were the girl who did everything well.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¿En serio? ¡Pero según yo, la perfecta eras tú!",
+   "en": "Really? But as far as I was concerned, you were the perfect one!",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Tú eras la amiga con la que todos querían hablar.",
+   "en": "You were the friend everyone wanted to talk to.",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Nos miramos y nos echamos a reír.",
+   "en": "We looked at each other and burst out laughing.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Aunque hablas demasiado, te quiero mucho.",
+   "en": "Even though you talk too much, I love you very much.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Y yo a ti, aunque llegas siempre tarde. Eso es lo que somos.",
+   "en": "And I love you, even though you're always late. That's what we are.",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Aunque era muy tarde, no queríamos volver al hotel.",
+   "en": "Even though it was very late, we didn't want to go back to the hotel.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Entonces Marta sacó un papel viejo que llevaba en el bolso.",
+   "en": "Then Marta took out an old piece of paper that she had in her bag.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¿Te acuerdas? Es el mapa que dibujamos a los dieciocho años.",
+   "en": "Do you remember? It's the map we drew when we were eighteen.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¡No me lo podía creer! Lo había [[guardar|guardado]] durante diez años.",
+   "en": "I couldn't believe it! She had kept it for ten years.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Lo que más me gusta de ti es que nunca olvidas nada.",
+   "en": "What I like most about you is that you never forget anything.",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Volvimos al hotel a medianoche. Carmen todavía estaba despierta.",
+   "en": "We got back to the hotel at midnight. Carmen was still awake.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¿Qué tal la noche, niñas?",
+   "en": "How was your evening, girls?",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "¡Genial! Mañana queremos ir a la calle por donde pasábamos en este mapa.",
+   "en": "Great! Tomorrow we want to go to the street we walked along on this map.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Ah, la Via Margutta… La calle en la que conocí a mi marido.",
+   "en": "Ah, Via Margutta… The street where I met my husband.",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "Una amiga de verdad es un [[tesoro|tesoro]]. No la perdáis nunca.",
+   "en": "A real friend is a treasure. Never lose her.",
+   "who": "Doña Carmen"
+  },
+  {
+   "t": "d",
+   "es": "Esa noche, desde el balcón donde Carmen tenía sus geranios, miramos Roma.",
+   "en": "That night, from the balcony where Carmen kept her geraniums, we looked at Rome.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Marta, gracias por guardar el mapa.",
+   "en": "Marta, thank you for keeping the map.",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Aunque pasen diez años más, lo voy a guardar.",
+   "en": "Even if ten more years go by, I'm going to keep it.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Y entendí algo importante.",
+   "en": "And I understood something important.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Hay amigas que se van… y hay amigas que nunca olvidas.",
+   "en": "There are friends who leave… and there are friends you never forget.",
+   "who": ""
+  },
+  {
+   "t": "v",
+   "es": "Vocabulario del episodio"
+  }
+ ],
+ "words": {
+  "oler_a": {
+   "target": true,
+   "lvl": "B1",
+   "w": "oler a",
+   "en": "to smell of",
+   "say": "oler a"
+  },
+  "recepcion": {
+   "target": true,
+   "lvl": "B1",
+   "w": "la recepción",
+   "en": "reception",
+   "say": "la recepción",
+   "line": "En la recepción nos esperaba una señora mayor que nos sonrió como una abuela.",
+   "lineEn": "At reception, an elderly lady who smiled at us like a grandmother was waiting for us."
+  },
+  "balcon": {
+   "target": true,
+   "lvl": "B1",
+   "w": "el balcón",
+   "en": "balcony",
+   "say": "el balcón",
+   "line": "Nos dio la llave de una habitación con un balcón lleno de geranios.",
+   "lineEn": "She gave us the key to a room with a balcony full of geraniums."
+  },
+  "geranios": {
+   "target": true,
+   "lvl": "B1",
+   "w": "los geranios",
+   "en": "geraniums",
+   "say": "los geranios"
+  },
+  "cliente": {
+   "target": true,
+   "lvl": "B1",
+   "w": "el cliente",
+   "en": "guest, customer",
+   "say": "el cliente",
+   "line": "En la pared había muchas fotos de los clientes con los que ella había hablado durante años.",
+   "lineEn": "On the wall there were many photos of the guests she had talked to over the years."
+  },
+  "casarse_con": {
+   "target": true,
+   "lvl": "B1",
+   "w": "casarse con",
+   "en": "to marry",
+   "say": "casarse con"
+  },
+  "recomendar": {
+   "target": true,
+   "lvl": "B1",
+   "w": "recomendar",
+   "en": "to recommend",
+   "say": "recomendar",
+   "line": "Esa noche, cenamos en una trattoria que Carmen nos había recomendado.",
+   "lineEn": "That night, we had dinner at a trattoria that Carmen had recommended."
+  },
+  "aceptar_a_alguien_como_e": {
+   "target": true,
+   "lvl": "B1",
+   "w": "aceptar a alguien como es",
+   "en": "to accept someone as they are",
+   "say": "aceptar a alguien como es"
+  },
+  "confiar_en": {
+   "target": true,
+   "lvl": "B1",
+   "w": "confiar en",
+   "en": "to trust",
+   "say": "confiar en"
+  },
+  "pensar_en_voz_alta": {
+   "target": true,
+   "lvl": "B1",
+   "w": "pensar en voz alta",
+   "en": "to think out loud",
+   "say": "pensar en voz alta",
+   "line": "Y alguien con quien puedes pensar en voz alta.",
+   "lineEn": "And someone you can think out loud with."
+  },
+  "ponerse_serio": {
+   "target": true,
+   "lvl": "B1",
+   "w": "ponerse serio",
+   "en": "to become serious",
+   "say": "ponerse serio"
+  },
+  "tener_envidia_de": {
+   "target": true,
+   "lvl": "B1",
+   "w": "tener envidia de",
+   "en": "to be jealous of",
+   "say": "tener envidia de"
+  },
+  "echarse_a_reir": {
+   "target": true,
+   "lvl": "B1",
+   "w": "echarse a reír",
+   "en": "to burst out laughing",
+   "say": "echarse a reír"
+  },
+  "guardar": {
+   "target": true,
+   "lvl": "B1",
+   "w": "guardar",
+   "en": "to keep",
+   "say": "guardar",
+   "line": "¡No me lo podía creer! Lo había guardado durante diez años.",
+   "lineEn": "I couldn't believe it! She had kept it for ten years."
+  },
+  "tesoro": {
+   "target": true,
+   "lvl": "B1",
+   "w": "un tesoro",
+   "en": "a treasure",
+   "say": "un tesoro",
+   "line": "Una amiga de verdad es un tesoro. No la perdáis nunca.",
+   "lineEn": "A real friend is a treasure. Never lose her."
+  },
+  "estar_despierto": {
+   "target": true,
+   "lvl": "B1",
+   "w": "estar despierto",
+   "en": "to be awake",
+   "say": "estar despierto"
+  }
+ },
+ "grammar": [
+  {
+   "lvl": "Gramática",
+   "title": "que",
+   "body": "Una señora mayor <b>que</b> nos sonrió. <span class='pair'>An elderly lady who smiled at us.</span><br>una señora <b>que</b> sonríe<span class='pair'>a lady who smiles (person)</span><br>el mapa <b>que</b> dibujamos<span class='pair'>the map (that) we drew (thing)</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "con quien · en la que",
+   "body": "El hombre <b>con quien</b> me casé. <span class='pair'>The man I married.</span><br>una persona <b>en la que</b> puedes confiar<span class='pair'>a person you can trust</span><br>la amiga <b>con la que</b> / <b>con quien</b>…<span class='pair'>the friend (who) … with</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "donde · por donde · adonde",
+   "body": "Una calle pequeña <b>donde</b> olía a pan. <span class='pair'>A little street where it smelled of bread.</span><br>la calle <b>por donde</b> pasábamos<span class='pair'>the street we walked along</span><br>el café <b>adonde</b> vamos siempre<span class='pair'>the café we always go to</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "lo que · según",
+   "body": "<b>Lo que</b> te voy a contar es un secreto. <span class='pair'>What I'm going to tell you is a secret.</span><br><b>Lo que</b> más me gusta de ti…<span class='pair'>What I like most about you…</span><br><b>Según</b> mi abuela… · <b>Según</b> tú…<span class='pair'>According to my grandmother… · According to you…</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "aunque",
+   "body": "<b>Aunque</b> hablas demasiado, te quiero mucho. <span class='pair'>Even though you talk too much, I love you very much.</span><br>Te quiero, <b>aunque</b> llegas siempre tarde.<span class='pair'>I love you, even though you're always late.</span>"
+  },
+  {
+   "lvl": "Preguntas",
+   "title": "Preguntas del vídeo",
+   "body": "¿De dónde es Carmen y cuánto tiempo lleva en Roma? <span class='pair'>Where is Carmen from and how long has she been in Rome? · Answer: Es de Granada y lleva cuarenta años en Roma.</span><br>¿Qué secreto le cuenta Marta a Lucía? <span class='pair'>What secret does Marta tell Lucía? · Answer: Que en el instituto tenía envidia de ella.</span><br>Y para ti, ¿qué es un amigo de verdad? <span class='pair'>And for you, what is a real friend? · Answer in the YouTube comments.</span>"
+  }
+ ],
+ "challenge": [
+  {
+   "prompt": "Tengo una amiga ___ vive en Roma.",
+   "hint": "relativo",
+   "answer": "que",
+   "full": "Tengo una amiga que vive en Roma.",
+   "en": "I have a friend who lives in Rome."
+  },
+  {
+   "prompt": "Este es el chico con ___ salgo.",
+   "hint": "persona",
+   "answer": "quien",
+   "full": "Este es el chico con quien salgo.",
+   "en": "This is the guy I'm going out with."
+  },
+  {
+   "prompt": "Es la casa ___ nací.",
+   "hint": "lugar",
+   "answer": "donde",
+   "full": "Es la casa donde nací.",
+   "en": "It's the house where I was born."
+  },
+  {
+   "prompt": "___ dices no es verdad.",
+   "hint": "lo + …",
+   "answer": "Lo que",
+   "full": "Lo que dices no es verdad.",
+   "en": "What you're saying isn't true."
+  },
+  {
+   "prompt": "___ el profesor, el examen es fácil.",
+   "hint": "according to",
+   "answer": "Según",
+   "full": "Según el profesor, el examen es fácil.",
+   "en": "According to the teacher, the exam is easy."
+  },
+  {
+   "prompt": "___ estoy cansada, voy a salir.",
+   "hint": "even though",
+   "answer": "Aunque",
+   "full": "Aunque estoy cansada, voy a salir.",
+   "en": "Even though I'm tired, I'm going out."
+  },
+  {
+   "prompt": "La mesa en ___ cenamos era pequeña.",
+   "hint": "la + …",
+   "answer": "la que",
+   "full": "La mesa en la que cenamos era pequeña.",
+   "en": "The table we had dinner at was small."
+  },
+  {
+   "prompt": "Es el parque por ___ paseo cada día.",
+   "hint": "lugar",
+   "answer": "donde",
+   "full": "Es el parque por donde paseo cada día.",
+   "en": "It's the park I walk through every day."
+  },
+  {
+   "prompt": "Los amigos con ___ viajé eran simpáticos.",
+   "hint": "los + …",
+   "answer": "los que",
+   "full": "Los amigos con los que viajé eran simpáticos.",
+   "en": "The friends I travelled with were nice."
+  },
+  {
+   "prompt": "___ más me gusta de Roma es la comida.",
+   "hint": "lo + …",
+   "answer": "Lo que",
+   "full": "Lo que más me gusta de Roma es la comida.",
+   "en": "What I like most about Rome is the food."
+  }
+ ],
+ "quiz": [
+  {
+   "lvl": "B1",
+   "q": "¿Qué significa «confiar en»?",
+   "o": [
+    "geraniums",
+    "to trust",
+    "to marry"
+   ],
+   "a": 1,
+   "tag": "confiar en"
+  },
+  {
+   "lvl": "B1",
+   "q": "¿Qué significa «recomendar»?",
+   "o": [
+    "to become serious",
+    "to recommend",
+    "to marry"
+   ],
+   "a": 1,
+   "tag": "recomendar"
+  },
+  {
+   "lvl": "B1",
+   "q": "¿Qué significa «echarse a reír»?",
+   "o": [
+    "to burst out laughing",
+    "to keep",
+    "to be awake"
+   ],
+   "a": 0,
+   "tag": "echarse a reír"
+  }
+ ],
+ "next": {
+  "title": "Siguiente historia →",
+  "teaser": "Lucía and Marta's story continues.",
+  "url": "../e04/"
+ }
+}

@@ -1,0 +1,588 @@
+{
+ "episode": 1,
+ "title": "¡Cuánto tiempo!",
+ "level": "B1 (DELE A2–B1)",
+ "lines": [
+  {
+   "n": 1,
+   "who": "",
+   "es": "El sábado pasado fui al Mercado Central de Valencia a comprar fruta.",
+   "en": "Last Saturday I went to the Central Market in Valencia to buy fruit."
+  },
+  {
+   "n": 2,
+   "who": "",
+   "es": "Me encanta ese mercado: tiene un techo de cristal precioso y siempre huele a naranjas.",
+   "en": "I love that market: it has a beautiful glass roof and it always smells of oranges."
+  },
+  {
+   "n": 3,
+   "who": "",
+   "es": "Mientras elegía unas naranjas, oí mi nombre.",
+   "en": "While I was choosing some oranges, I heard my name."
+  },
+  {
+   "n": 4,
+   "who": "Marta",
+   "es": "¡Lucía! ¿Eres tú?",
+   "en": "Lucía! Is that you?"
+  },
+  {
+   "n": 5,
+   "who": "",
+   "es": "Me di la vuelta y no me lo podía creer. Era Marta, mi mejor amiga del instituto.",
+   "en": "I turned around and I could not believe it. It was Marta, my best friend from secondary school."
+  },
+  {
+   "n": 6,
+   "who": "",
+   "es": "No la había visto desde el instituto.",
+   "en": "I had not seen her since school."
+  },
+  {
+   "n": 7,
+   "who": "Lucía",
+   "es": "¡Marta! ¡Qué casualidad! ¡Cuánto tiempo sin vernos!",
+   "en": "Marta! What a coincidence! It has been so long!"
+  },
+  {
+   "n": 8,
+   "who": "",
+   "es": "Nos dimos un abrazo enorme, allí mismo, entre la fruta y la gente.",
+   "en": "We gave each other a huge hug, right there, between the fruit and the people."
+  },
+  {
+   "n": 9,
+   "who": "",
+   "es": "Fuimos a tomar algo a una terraza de la plaza.",
+   "en": "We went for a drink at a terrace in the square."
+  },
+  {
+   "n": 10,
+   "who": "",
+   "es": "Yo pedí un café y ella, una horchata.",
+   "en": "I ordered a coffee and she ordered a horchata."
+  },
+  {
+   "n": 11,
+   "who": "Marta",
+   "es": "¿Sigues viviendo en Valencia?",
+   "en": "Are you still living in Valencia?"
+  },
+  {
+   "n": 12,
+   "who": "Lucía",
+   "es": "Sí, sigo viviendo en el mismo barrio, cerca de la playa.",
+   "en": "Yes, I am still living in the same neighbourhood, near the beach."
+  },
+  {
+   "n": 13,
+   "who": "Marta",
+   "es": "¿Y sigues trabajando de enfermera?",
+   "en": "And are you still working as a nurse?"
+  },
+  {
+   "n": 14,
+   "who": "Lucía",
+   "es": "Claro, sigo en el hospital.",
+   "en": "Of course, I am still at the hospital."
+  },
+  {
+   "n": 15,
+   "who": "Lucía",
+   "es": "Llevo seis años trabajando allí.",
+   "en": "I have been working there for six years."
+  },
+  {
+   "n": 16,
+   "who": "Lucía",
+   "es": "A veces estoy harta de los turnos de noche, pero me encanta mi trabajo.",
+   "en": "Sometimes I am fed up with the night shifts, but I love my job."
+  },
+  {
+   "n": 17,
+   "who": "Marta",
+   "es": "¡Qué bien! Siempre habías querido ayudar a la gente.",
+   "en": "How lovely! You had always wanted to help people."
+  },
+  {
+   "n": 18,
+   "who": "Lucía",
+   "es": "¿Y tú? ¿Qué haces ahora?",
+   "en": "And you? What are you doing now?"
+  },
+  {
+   "n": 19,
+   "who": "Marta",
+   "es": "Me mudé a Barcelona después de la universidad.",
+   "en": "I moved to Barcelona after university."
+  },
+  {
+   "n": 20,
+   "who": "Marta",
+   "es": "Llevo tres años trabajando como diseñadora gráfica.",
+   "en": "I have been working as a graphic designer for three years."
+  },
+  {
+   "n": 21,
+   "who": "Lucía",
+   "es": "¿Y estás saliendo con alguien?",
+   "en": "And are you seeing anyone?"
+  },
+  {
+   "n": 22,
+   "who": "Marta",
+   "es": "Sí, llevo dos años saliendo con un chico de Bilbao.",
+   "en": "Yes, I have been going out with a guy from Bilbao for two years."
+  },
+  {
+   "n": 23,
+   "who": "Marta",
+   "es": "Se llama Iker… ¡y cocina fatal!",
+   "en": "His name is Iker… and he is a terrible cook!"
+  },
+  {
+   "n": 24,
+   "who": "",
+   "es": "Nos reímos muchísimo.",
+   "en": "We laughed a lot."
+  },
+  {
+   "n": 25,
+   "who": "",
+   "es": "Mientras hablábamos, recordé nuestros años en el instituto.",
+   "en": "While we were talking, I remembered our years at school."
+  },
+  {
+   "n": 26,
+   "who": "",
+   "es": "Siempre nos sentábamos juntas y compartíamos el bocadillo en el recreo.",
+   "en": "We always sat together and shared our sandwich at break time."
+  },
+  {
+   "n": 27,
+   "who": "",
+   "es": "Antes de terminar el instituto, ya habíamos planeado un viaje a Italia.",
+   "en": "Before we finished school, we had already planned a trip to Italy."
+  },
+  {
+   "n": 28,
+   "who": "",
+   "es": "Pero nunca lo hicimos: cada una había empezado una vida diferente.",
+   "en": "But we never did it: each of us had started a different life."
+  },
+  {
+   "n": 29,
+   "who": "Marta",
+   "es": "¡Cómo pasa el tiempo!",
+   "en": "How time flies!"
+  },
+  {
+   "n": 30,
+   "who": "Lucía",
+   "es": "¡Ya lo creo! Parece que fue ayer.",
+   "en": "You can say that again! It feels like yesterday."
+  },
+  {
+   "n": 31,
+   "who": "",
+   "es": "Hablamos durante más de dos horas.",
+   "en": "We talked for more than two hours."
+  },
+  {
+   "n": 32,
+   "who": "",
+   "es": "Cuando miré el reloj, ¡ya eran las dos de la tarde!",
+   "en": "When I looked at the clock, it was already two in the afternoon!"
+  },
+  {
+   "n": 33,
+   "who": "",
+   "es": "Nos dimos nuestros números de teléfono.",
+   "en": "We gave each other our phone numbers."
+  },
+  {
+   "n": 34,
+   "who": "",
+   "es": "Marta tenía que coger un tren a las cuatro.",
+   "en": "Marta had to catch a train at four."
+  },
+  {
+   "n": 35,
+   "who": "",
+   "es": "En la puerta del mercado, me miró y sonrió.",
+   "en": "At the market door, she looked at me and smiled."
+  },
+  {
+   "n": 36,
+   "who": "Marta",
+   "es": "Oye, Lucía…",
+   "en": "Hey, Lucía…"
+  },
+  {
+   "n": 37,
+   "who": "Marta",
+   "es": "¿Qué te parece si por fin hacemos ese viaje a Italia?",
+   "en": "What do you think about finally taking that trip to Italy?"
+  },
+  {
+   "n": 38,
+   "who": "Lucía",
+   "es": "¿Lo dices en serio?",
+   "en": "Are you serious?"
+  },
+  {
+   "n": 39,
+   "who": "Marta",
+   "es": "¡Claro! Llevamos diez años esperando ese viaje.",
+   "en": "Of course! We have been waiting ten years for that trip."
+  },
+  {
+   "n": 40,
+   "who": "Lucía",
+   "es": "Pues sí. ¡Dentro de dos meses, Roma!",
+   "en": "Well, yes. In two months' time, Rome!"
+  },
+  {
+   "n": 41,
+   "who": "",
+   "es": "Volví a casa con mis naranjas y una sonrisa enorme.",
+   "en": "I went home with my oranges and a huge smile."
+  },
+  {
+   "n": 42,
+   "who": "",
+   "es": "A veces, los mejores planes llegan después de mucho tiempo.",
+   "en": "Sometimes the best plans come after a long time."
+  }
+ ],
+ "grammar": [
+  {
+   "n": 1,
+   "src": "scene04",
+   "title": "llevar + tiempo + gerundio",
+   "ex": "*Llevo seis años trabajando* allí.",
+   "ex_en": "I have been working there for six years.",
+   "pair": [
+    [
+     "Trabajo allí *desde* 2020.",
+     "I have worked there since 2020."
+    ],
+    [
+     "*Llevo seis años* trabajando allí.",
+     "I have been working there for six years."
+    ]
+   ],
+   "turn": "Llevo … años estudiando español."
+  },
+  {
+   "n": "1b",
+   "src": "scene07b",
+   "label": 1,
+   "title": "llevar + tiempo + sin + infinitivo",
+   "ex": "*Llevo tres meses sin fumar*.",
+   "ex_en": "I haven't smoked for three months.",
+   "pair": [
+    [
+     "¿*Cuánto tiempo llevas* viviendo aquí?",
+     "How long have you been living here?"
+    ]
+   ],
+   "turn": null
+  },
+  {
+   "n": 2,
+   "src": "scene03",
+   "title": "seguir + gerundio",
+   "ex": "¿*Sigues viviendo* en Valencia?",
+   "ex_en": "Are you still living in Valencia?",
+   "pair": [
+    [
+     "*Está* soltera.",
+     "She is single."
+    ],
+    [
+     "*Sigue* soltera.",
+     "She is still single."
+    ]
+   ],
+   "turn": "Sigo viviendo en la misma ciudad."
+  },
+  {
+   "n": "2b",
+   "src": "scene05b",
+   "label": 2,
+   "title": "seguir + sin + infinitivo",
+   "ex": "Iker *sigue sin saber* cocinar.",
+   "ex_en": "Iker still can't cook!",
+   "pair": [],
+   "turn": null
+  },
+  {
+   "n": 3,
+   "src": "scene06",
+   "title": "había + participio",
+   "ex": "No la *había visto* desde el instituto.",
+   "ex_en": "I had not seen her since school.",
+   "pair": [
+    [
+     "Cuando llegué, Marta *se fue*.",
+     "When I arrived, Marta left."
+    ],
+    [
+     "Cuando llegué, Marta ya *se había ido*.",
+     "When I arrived, Marta had already gone."
+    ]
+   ],
+   "turn": null
+  },
+  {
+   "n": "3b",
+   "src": "scene06b",
+   "label": 3,
+   "title": "había + participio: la forma",
+   "ex": "*había* visto · *habías* querido · *habíamos* planeado",
+   "ex_en": "had seen · had wanted · had planned",
+   "pair": [
+    [
+     "había · habías · había · habíamos · habíais · habían",
+     "haber in the imperfect"
+    ],
+    [
+     "-ar: -*ado* (planeado) · -er/-ir: -*ido* (querido)",
+     "past participle"
+    ]
+   ],
+   "turn": "Cuando llegué a la estación, el tren ya había salido."
+  },
+  {
+   "n": 4,
+   "src": "scene07",
+   "title": "¡Exclamaciones!",
+   "ex": "*¡Qué casualidad!*",
+   "ex_en": "What a coincidence!",
+   "pair": [
+    [
+     "*¡Cuánto tiempo sin vernos!*",
+     "It has been so long!"
+    ],
+    [
+     "*¡Cómo pasa el tiempo!*",
+     "How time flies!"
+    ]
+   ],
+   "turn": null
+  },
+  {
+   "n": 5,
+   "src": "scene08",
+   "title": "¿Qué te parece si…?",
+   "ex": "*¿Qué te parece si* por fin hacemos ese viaje a Italia?",
+   "ex_en": "What do you think about finally taking that trip to Italy?",
+   "pair": [
+    [
+     "*¿Qué te parece si* tomamos un café?",
+     "What about having a coffee?"
+    ]
+   ],
+   "turn": "¿Qué te parece si vamos al cine?"
+  }
+ ],
+ "practice": [
+  {
+   "clip": "p01",
+   "prompt": "___ tres años viviendo en Madrid.",
+   "hint": "llevar (yo)",
+   "answer": "*Llevo* tres años viviendo en Madrid.",
+   "en": "I have been living in Madrid for three years.",
+   "bg": "scene03"
+  },
+  {
+   "clip": "p02",
+   "prompt": "Marta ___ trabajando en Barcelona.",
+   "hint": "seguir",
+   "answer": "Marta *sigue* trabajando en Barcelona.",
+   "en": "Marta is still working in Barcelona.",
+   "bg": "scene05"
+  },
+  {
+   "clip": "p03",
+   "prompt": "Cuando llegué al cine, la película ya ___.",
+   "hint": "empezar",
+   "answer": "Cuando llegué al cine, la película ya *había empezado*.",
+   "en": "When I arrived at the cinema, the film had already started.",
+   "bg": "scene07b"
+  },
+  {
+   "clip": "p04",
+   "prompt": "¿Cuánto tiempo ___ estudiando español?",
+   "hint": "llevar (tú)",
+   "answer": "¿Cuánto tiempo *llevas* estudiando español?",
+   "en": "How long have you been learning Spanish?",
+   "bg": "scene01"
+  },
+  {
+   "clip": "p05",
+   "prompt": "Mi hermano ___ encontrar trabajo.",
+   "hint": "seguir + sin",
+   "answer": "Mi hermano *sigue sin* encontrar trabajo.",
+   "en": "My brother still hasn't found a job.",
+   "bg": "scene04b"
+  },
+  {
+   "clip": "p06",
+   "prompt": "Llevamos dos semanas ___ vernos.",
+   "hint": "sin",
+   "answer": "Llevamos dos semanas *sin* vernos.",
+   "en": "We haven't seen each other for two weeks.",
+   "bg": "scene02b"
+  },
+  {
+   "clip": "p07",
+   "prompt": "Antes de ese viaje, nunca ___ en Italia.",
+   "hint": "estar (nosotras)",
+   "answer": "Antes de ese viaje, nunca *habíamos estado* en Italia.",
+   "en": "Before that trip, we had never been to Italy.",
+   "bg": "scene08b"
+  },
+  {
+   "clip": "p08",
+   "prompt": "¿Qué te parece si ___ juntas?",
+   "hint": "cenar (nosotras)",
+   "answer": "¿Qué te parece si *cenamos* juntas?",
+   "en": "What about having dinner together?",
+   "bg": "scene08"
+  },
+  {
+   "clip": "p09",
+   "prompt": "¡___ casualidad! ¡Tú por aquí!",
+   "hint": "exclamación",
+   "answer": "*¡Qué casualidad!* ¡Tú por aquí!",
+   "en": "What a coincidence! Fancy seeing you here!",
+   "bg": "scene02"
+  },
+  {
+   "clip": "p10",
+   "prompt": "Lucía ___ seis años trabajando en el hospital.",
+   "hint": "llevar",
+   "answer": "Lucía *lleva* seis años trabajando en el hospital.",
+   "en": "Lucía has been working at the hospital for six years.",
+   "bg": "scene04"
+  }
+ ],
+ "questions": [
+  {
+   "es": "¿Dónde se encuentran Lucía y Marta?",
+   "en": "Where do Lucía and Marta meet?",
+   "answer": "Se encuentran en el Mercado Central de Valencia."
+  },
+  {
+   "es": "¿Cuánto tiempo lleva Lucía trabajando en el hospital?",
+   "en": "How long has Lucía been working at the hospital?",
+   "answer": "Lleva seis años trabajando en el hospital."
+  },
+  {
+   "es": "Y tú, ¿cuánto tiempo llevas estudiando español?",
+   "en": "And you, how long have you been learning Spanish?",
+   "answer": null
+  }
+ ],
+ "vocab": [
+  {
+   "id": "vk01",
+   "es": "elegir",
+   "en": "to choose",
+   "bg": "scene01"
+  },
+  {
+   "id": "vk02",
+   "es": "darse la vuelta",
+   "en": "to turn around",
+   "bg": "scene01b"
+  },
+  {
+   "id": "vk03",
+   "es": "el instituto",
+   "en": "secondary school",
+   "bg": "scene06"
+  },
+  {
+   "id": "v1",
+   "es": "¡Qué casualidad!",
+   "en": "What a coincidence!",
+   "bg": "scene02"
+  },
+  {
+   "id": "v2",
+   "es": "darse un abrazo",
+   "en": "to give each other a hug",
+   "bg": "scene02b"
+  },
+  {
+   "id": "vk06",
+   "es": "tomar algo",
+   "en": "to have a drink",
+   "bg": "scene03"
+  },
+  {
+   "id": "vk07",
+   "es": "el barrio",
+   "en": "the neighbourhood",
+   "bg": "scene03b"
+  },
+  {
+   "id": "vk08",
+   "es": "trabajar de enfermera",
+   "en": "to work as a nurse",
+   "bg": "scene04"
+  },
+  {
+   "id": "vk09",
+   "es": "estar harto/a de",
+   "en": "to be fed up with",
+   "bg": "scene04b"
+  },
+  {
+   "id": "vk10",
+   "es": "los turnos de noche",
+   "en": "night shifts",
+   "bg": "scene04b"
+  },
+  {
+   "id": "vk11",
+   "es": "mudarse",
+   "en": "to move house",
+   "bg": "scene05"
+  },
+  {
+   "id": "vk12",
+   "es": "salir con alguien",
+   "en": "to go out with someone",
+   "bg": "scene05"
+  },
+  {
+   "id": "vk13",
+   "es": "cocinar fatal",
+   "en": "to be a terrible cook",
+   "bg": "scene05b"
+  },
+  {
+   "id": "vk14",
+   "es": "el recreo",
+   "en": "break time",
+   "bg": "scene06"
+  },
+  {
+   "id": "vk15",
+   "es": "coger un tren",
+   "en": "to catch a train",
+   "bg": "scene08"
+  },
+  {
+   "id": "vk16",
+   "es": "dentro de dos meses",
+   "en": "in two months' time",
+   "bg": "scene08b"
+  }
+ ]
+}

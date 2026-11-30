@@ -1,0 +1,536 @@
+{
+ "episode": 5,
+ "title": "¡Se me cayó al río!",
+ "level": "A2–B1",
+ "lines": [
+  {
+   "n": 1,
+   "who": "",
+   "es": "Era nuestro último día en Roma y queríamos hacer muchas cosas.",
+   "en": "It was our last day in Rome and we wanted to do lots of things."
+  },
+  {
+   "n": 2,
+   "who": "",
+   "es": "Íbamos a coger un barco por el Tíber con Luca a las diez.",
+   "en": "We were going to take a boat along the Tiber with Luca at ten."
+  },
+  {
+   "n": 3,
+   "who": "",
+   "es": "Pero cuando llegamos al río, el barco ya había salido.",
+   "en": "But when we got to the river, the boat had already left."
+  },
+  {
+   "n": 4,
+   "who": "Luca",
+   "es": "¡Lo siento, chicas! Se me olvidó mirar el horario.",
+   "en": "Sorry, girls! I forgot to check the timetable."
+  },
+  {
+   "n": 5,
+   "who": "Marta",
+   "es": "¡No pasa nada! Damos un paseo por el río.",
+   "en": "Never mind! Let's go for a walk by the river."
+  },
+  {
+   "n": 6,
+   "who": "",
+   "es": "Mientras estábamos paseando, empezó a llover.",
+   "en": "While we were walking, it started to rain."
+  },
+  {
+   "n": 7,
+   "who": "",
+   "es": "Hacía frío y no teníamos paraguas… bueno, solo el paraguas rojo de Luca.",
+   "en": "It was cold and we didn't have umbrellas… well, only Luca's red umbrella."
+  },
+  {
+   "n": 8,
+   "who": "",
+   "es": "De repente, una chica con una cámara pasó corriendo delante de nosotros.",
+   "en": "Suddenly, a girl with a camera ran past in front of us."
+  },
+  {
+   "n": 9,
+   "who": "Nuria",
+   "es": "¡Cuidado! ¡No veo nada con esta lluvia!",
+   "en": "Watch out! I can't see anything in this rain!"
+  },
+  {
+   "n": 10,
+   "who": "",
+   "es": "Se resbaló y se le cayó la cámara al suelo.",
+   "en": "She slipped and dropped her camera on the ground."
+  },
+  {
+   "n": 11,
+   "who": "Lucía",
+   "es": "¿Estás bien? ¿Te has hecho daño?",
+   "en": "Are you OK? Have you hurt yourself?"
+  },
+  {
+   "n": 12,
+   "who": "Nuria",
+   "es": "Estoy bien. Me llamo Nuria, soy de Sevilla y tengo un canal de viajes.",
+   "en": "I'm fine. My name's Nuria, I'm from Seville and I have a travel channel."
+  },
+  {
+   "n": 13,
+   "who": "Nuria",
+   "es": "Iba a grabar el atardecer, pero hoy todo me sale mal.",
+   "en": "I was going to film the sunset, but everything's going wrong for me today."
+  },
+  {
+   "n": 14,
+   "who": "Marta",
+   "es": "¡Pues bienvenida al club! Nosotras también tenemos un día horrible.",
+   "en": "Well, welcome to the club! We're having a horrible day too."
+  },
+  {
+   "n": 15,
+   "who": "",
+   "es": "Nos reímos todos y Nuria decidió acompañarnos.",
+   "en": "We all laughed and Nuria decided to come with us."
+  },
+  {
+   "n": 16,
+   "who": "",
+   "es": "En el puente, yo quería hacer una foto del río con mi móvil.",
+   "en": "On the bridge, I wanted to take a photo of the river with my phone."
+  },
+  {
+   "n": 17,
+   "who": "",
+   "es": "Me acerqué demasiado y… ¡plaf! Se me cayó el móvil al río.",
+   "en": "I leaned too far and… splash! I dropped my phone in the river."
+  },
+  {
+   "n": 18,
+   "who": "Lucía",
+   "es": "¡No me lo puedo creer! ¡Mi móvil!",
+   "en": "I can't believe it! My phone!"
+  },
+  {
+   "n": 19,
+   "who": "Luca",
+   "es": "Tranquila, Lucía. Tus fotos están en la nube, ¿no?",
+   "en": "Calm down, Lucía. Your photos are in the cloud, right?"
+  },
+  {
+   "n": 20,
+   "who": "Lucía",
+   "es": "Sí, menos mal. Pero ahora no tengo móvil.",
+   "en": "Yes, thank goodness. But now I don't have a phone."
+  },
+  {
+   "n": 21,
+   "who": "",
+   "es": "Marta quería llamar al hotel, pero se le había olvidado el cargador y no tenía batería.",
+   "en": "Marta wanted to call the hotel, but she had forgotten her charger and her battery was dead."
+  },
+  {
+   "n": 22,
+   "who": "Marta",
+   "es": "¡Siempre me pasa lo mismo! Se me olvida todo.",
+   "en": "The same thing always happens to me! I forget everything."
+  },
+  {
+   "n": 23,
+   "who": "",
+   "es": "Por la noche, fuimos al restaurante que nos había recomendado Carmen.",
+   "en": "In the evening, we went to the restaurant Carmen had recommended."
+  },
+  {
+   "n": 24,
+   "who": "",
+   "es": "Pero cuando llegamos, estaba cerrado. ¡Los domingos no abría!",
+   "en": "But when we arrived, it was closed. It didn't open on Sundays!"
+  },
+  {
+   "n": 25,
+   "who": "Nuria",
+   "es": "Yo conozco un sitio pequeño aquí cerca. ¡Seguidme!",
+   "en": "I know a little place near here. Follow me!"
+  },
+  {
+   "n": 26,
+   "who": "",
+   "es": "Era un bar diminuto donde no había nadie, solo un camarero muy mayor.",
+   "en": "It was a tiny bar with nobody in it, just a very old waiter."
+  },
+  {
+   "n": 27,
+   "who": "",
+   "es": "No tenían nada en la carta, solo pasta con tomate.",
+   "en": "They had nothing on the menu, only pasta with tomato sauce."
+  },
+  {
+   "n": 28,
+   "who": "",
+   "es": "Pero era la mejor pasta que habíamos comido nunca.",
+   "en": "But it was the best pasta we had ever eaten."
+  },
+  {
+   "n": 29,
+   "who": "Nuria",
+   "es": "¡Este día se parece a mis vídeos! Todo sale mal, pero al final es genial.",
+   "en": "This day is just like my videos! Everything goes wrong, but in the end it's great."
+  },
+  {
+   "n": 30,
+   "who": "Marta",
+   "es": "Parece que hoy el destino quería reírse de nosotros.",
+   "en": "It looks like fate wanted to laugh at us today."
+  },
+  {
+   "n": 31,
+   "who": "",
+   "es": "Cuando salimos, ya no llovía y había una luna enorme sobre el río.",
+   "en": "When we came out, it had stopped raining and there was a huge moon over the river."
+  },
+  {
+   "n": 32,
+   "who": "Lucía",
+   "es": "Marta, ¿te acuerdas del viaje de fin de curso?",
+   "en": "Marta, do you remember our end-of-year school trip?"
+  },
+  {
+   "n": 33,
+   "who": "Marta",
+   "es": "¡Claro! Solíamos perderlo todo: los billetes, las llaves, las maletas…",
+   "en": "Of course! We used to lose everything: the tickets, the keys, the suitcases…"
+  },
+  {
+   "n": 34,
+   "who": "Lucía",
+   "es": "Y siempre nos lo pasábamos genial.",
+   "en": "And we always had a great time."
+  },
+  {
+   "n": 35,
+   "who": "",
+   "es": "Nuria nos enseñó el vídeo de nuestro día desastroso.",
+   "en": "Nuria showed us the video of our disastrous day."
+  },
+  {
+   "n": 36,
+   "who": "Nuria",
+   "es": "Mañana lo subo a mi canal. Se va a llamar «El peor día en Roma».",
+   "en": "I'll upload it to my channel tomorrow. It's going to be called \"The worst day in Rome\"."
+  },
+  {
+   "n": 37,
+   "who": "",
+   "es": "Esa noche, nos despedimos de Luca y de Nuria en el puente.",
+   "en": "That night, we said goodbye to Luca and Nuria on the bridge."
+  },
+  {
+   "n": 38,
+   "who": "Luca",
+   "es": "¡Buen viaje, chicas! Y Lucía… ¡cuidado con el móvil nuevo!",
+   "en": "Have a good trip, girls! And Lucía… careful with your new phone!"
+  },
+  {
+   "n": 39,
+   "who": "",
+   "es": "Fue el peor día del viaje… y también uno de los mejores.",
+   "en": "It was the worst day of the trip… and also one of the best."
+  },
+  {
+   "n": 40,
+   "who": "",
+   "es": "Porque con buenos amigos, hasta los desastres se convierten en recuerdos.",
+   "en": "Because with good friends, even disasters turn into memories."
+  }
+ ],
+ "grammar": [
+  {
+   "n": 1,
+   "src": "scene02",
+   "title": "llovió · llovía · estaba lloviendo",
+   "ex": "Mientras *estábamos paseando*, *empezó* a llover.",
+   "ex_en": "While we were walking, it started to rain.",
+   "pair": [
+    [
+     "*Llovió* toda la tarde. · *Hacía* frío.",
+     "completed action · description"
+    ],
+    [
+     "*Estaba lloviendo* cuando salimos.",
+     "in progress at that moment"
+    ]
+   ],
+   "turn": "Cuando llegué, estaba lloviendo."
+  },
+  {
+   "n": 2,
+   "src": "scene01",
+   "title": "salió · estaba saliendo · había salido",
+   "ex": "Cuando llegamos al río, el barco ya *había salido*.",
+   "ex_en": "When we got to the river, the boat had already left.",
+   "pair": [
+    [
+     "Cuando llegamos, el barco *salió*.",
+     "we arrived, then it left"
+    ],
+    [
+     "…el barco *estaba saliendo*. · …ya *había salido*.",
+     "it was leaving · it had already gone"
+    ]
+   ],
+   "turn": "Cuando llegamos al cine, la película ya había empezado."
+  },
+  {
+   "n": 3,
+   "src": "scene04",
+   "title": "iba a + infinitivo",
+   "ex": "*Íbamos a coger* un barco por el Tíber.",
+   "ex_en": "We were going to take a boat along the Tiber.",
+   "pair": [
+    [
+     "*Iba a grabar* el atardecer, pero…",
+     "I was going to film the sunset, but…"
+    ],
+    [
+     "*Iba a llamarte*, pero se me olvidó.",
+     "I was going to call you, but I forgot."
+    ]
+   ],
+   "turn": "Íbamos a cenar fuera, pero llovió."
+  },
+  {
+   "n": 4,
+   "src": "scene05",
+   "title": "se me cayó · se le olvidó",
+   "ex": "*Se me cayó* el móvil al río.",
+   "ex_en": "I dropped my phone in the river.",
+   "pair": [
+    [
+     "*Se me* cayó · *se te* cayó · *se le* cayó la cámara",
+     "I · you · she dropped…"
+    ],
+    [
+     "*Se le olvidó* el cargador. · *Se me cayeron* las llaves.",
+     "She forgot the charger. · I dropped my keys."
+    ]
+   ],
+   "turn": "Se me olvidó el pasaporte."
+  },
+  {
+   "n": 5,
+   "src": "scene09b",
+   "title": "soler · pasárselo genial · nada / nadie",
+   "ex": "*Solíamos* perderlo todo.",
+   "ex_en": "We used to lose everything.",
+   "pair": [
+    [
+     "Siempre *nos lo pasábamos genial*.",
+     "We always had a great time."
+    ],
+    [
+     "*Se parece a* mis vídeos. · No había *nadie*.",
+     "It's like my videos. · There was nobody."
+    ]
+   ],
+   "turn": "Nos lo pasamos genial en Roma."
+  }
+ ],
+ "practice": [
+  {
+   "clip": "p01",
+   "prompt": "Cuando llegamos, ___ ___ mucho.",
+   "hint": "llover · in progress",
+   "answer": "Cuando llegamos, *estaba lloviendo* mucho.",
+   "en": "When we arrived, it was raining hard.",
+   "bg": "scene02"
+  },
+  {
+   "clip": "p02",
+   "prompt": "Ayer ___ frío y no teníamos abrigo.",
+   "hint": "hacer · description",
+   "answer": "Ayer *hacía* frío y no teníamos abrigo.",
+   "en": "Yesterday it was cold and we didn't have coats.",
+   "bg": "scene02"
+  },
+  {
+   "clip": "p03",
+   "prompt": "De repente, Nuria ___.",
+   "hint": "resbalarse · sudden",
+   "answer": "De repente, Nuria *se resbaló*.",
+   "en": "Suddenly, Nuria slipped.",
+   "bg": "scene03"
+  },
+  {
+   "clip": "p04",
+   "prompt": "Cuando llegué al cine, la película ya ___ ___.",
+   "hint": "empezar · already",
+   "answer": "Cuando llegué al cine, la película ya *había empezado*.",
+   "en": "When I got to the cinema, the film had already started.",
+   "bg": "scene07"
+  },
+  {
+   "clip": "p05",
+   "prompt": "___ ___ coger un barco, pero ya había salido.",
+   "hint": "we were going to",
+   "answer": "*Íbamos a* coger un barco, pero ya había salido.",
+   "en": "We were going to take a boat, but it had already left.",
+   "bg": "scene01"
+  },
+  {
+   "clip": "p06",
+   "prompt": "¡Uy! Se me ___ el móvil al río.",
+   "hint": "caer",
+   "answer": "¡Uy! Se me *cayó* el móvil al río.",
+   "en": "Oops! I dropped my phone in the river.",
+   "bg": "scene05"
+  },
+  {
+   "clip": "p07",
+   "prompt": "A Marta se le ___ el cargador.",
+   "hint": "olvidar",
+   "answer": "A Marta se le *olvidó* el cargador.",
+   "en": "Marta forgot her charger.",
+   "bg": "scene06"
+  },
+  {
+   "clip": "p08",
+   "prompt": "En el instituto, ___ estudiar juntas.",
+   "hint": "soler · nosotras",
+   "answer": "En el instituto, *solíamos* estudiar juntas.",
+   "en": "At school, we used to study together.",
+   "bg": "scene09c"
+  },
+  {
+   "clip": "p09",
+   "prompt": "En el bar no había ___.",
+   "hint": "nobody",
+   "answer": "En el bar no había *nadie*.",
+   "en": "There was nobody in the bar.",
+   "bg": "scene08"
+  },
+  {
+   "clip": "p10",
+   "prompt": "¡Nos lo ___ genial en Roma!",
+   "hint": "pasar · past",
+   "answer": "¡Nos lo *pasamos* genial en Roma!",
+   "en": "We had a great time in Rome!",
+   "bg": "scene09"
+  }
+ ],
+ "questions": [
+  {
+   "es": "¿Por qué no cogieron el barco?",
+   "en": "Why didn't they take the boat?",
+   "answer": "Porque el barco ya había salido."
+  },
+  {
+   "es": "¿Qué se le cayó a Lucía al río?",
+   "en": "What did Lucía drop in the river?",
+   "answer": "Se le cayó el móvil."
+  },
+  {
+   "es": "¿Qué es lo peor que te ha pasado en un viaje?",
+   "en": "What's the worst thing that has happened to you on a trip?",
+   "answer": null
+  }
+ ],
+ "vocab": [
+  {
+   "id": "v01",
+   "es": "el horario",
+   "en": "timetable",
+   "bg": "scene01"
+  },
+  {
+   "id": "v02",
+   "es": "dar un paseo",
+   "en": "to go for a walk",
+   "bg": "scene02"
+  },
+  {
+   "id": "v03",
+   "es": "el paraguas",
+   "en": "umbrella",
+   "bg": "scene02"
+  },
+  {
+   "id": "v04",
+   "es": "resbalarse",
+   "en": "to slip",
+   "bg": "scene03"
+  },
+  {
+   "id": "v05",
+   "es": "hacerse daño",
+   "en": "to hurt yourself",
+   "bg": "scene03"
+  },
+  {
+   "id": "v06",
+   "es": "el atardecer",
+   "en": "sunset",
+   "bg": "scene04"
+  },
+  {
+   "id": "v07",
+   "es": "grabar",
+   "en": "to film, to record",
+   "bg": "scene04"
+  },
+  {
+   "id": "v08",
+   "es": "salir mal",
+   "en": "to go wrong",
+   "bg": "scene04"
+  },
+  {
+   "id": "v09",
+   "es": "el puente",
+   "en": "bridge",
+   "bg": "scene05"
+  },
+  {
+   "id": "v10",
+   "es": "menos mal",
+   "en": "thank goodness",
+   "bg": "scene05b"
+  },
+  {
+   "id": "v11",
+   "es": "el cargador",
+   "en": "charger",
+   "bg": "scene06"
+  },
+  {
+   "id": "v12",
+   "es": "estar cerrado",
+   "en": "to be closed",
+   "bg": "scene07"
+  },
+  {
+   "id": "v13",
+   "es": "la carta",
+   "en": "menu",
+   "bg": "scene08"
+  },
+  {
+   "id": "v14",
+   "es": "el viaje de fin de curso",
+   "en": "end-of-year school trip",
+   "bg": "scene09c"
+  },
+  {
+   "id": "v15",
+   "es": "un desastre",
+   "en": "a disaster",
+   "bg": "scene10"
+  },
+  {
+   "id": "v16",
+   "es": "despedirse de",
+   "en": "to say goodbye to",
+   "bg": "scene11"
+  }
+ ]
+}

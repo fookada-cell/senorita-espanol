@@ -1,0 +1,536 @@
+{
+ "episode": 4,
+ "title": "La cola del Coliseo",
+ "level": "B1",
+ "lines": [
+  {
+   "n": 1,
+   "who": "",
+   "es": "A la mañana siguiente, fuimos al Coliseo muy temprano.",
+   "en": "The next morning, we went to the Colosseum very early."
+  },
+  {
+   "n": 2,
+   "who": "",
+   "es": "¡Había una cola enorme! Tuvimos que hacer cola durante una hora.",
+   "en": "There was a huge queue! We had to queue for an hour."
+  },
+  {
+   "n": 3,
+   "who": "",
+   "es": "Mientras estábamos esperando, Marta estaba leyendo sobre la historia del Coliseo.",
+   "en": "While we were waiting, Marta was reading about the history of the Colosseum."
+  },
+  {
+   "n": 4,
+   "who": "",
+   "es": "De repente, una señora se coló delante de nosotras.",
+   "en": "Suddenly, a woman jumped the queue in front of us."
+  },
+  {
+   "n": 5,
+   "who": "Marta",
+   "es": "¡Oiga, señora! ¡Estábamos esperando desde las ocho!",
+   "en": "Excuse me, madam! We've been waiting since eight!"
+  },
+  {
+   "n": 6,
+   "who": "Señora",
+   "es": "¡Uy, perdón! No las había visto.",
+   "en": "Oops, sorry! I hadn't seen you."
+  },
+  {
+   "n": 7,
+   "who": "Lucía",
+   "es": "¡Qué cara tiene!",
+   "en": "What a nerve she has!"
+  },
+  {
+   "n": 8,
+   "who": "",
+   "es": "Como la cola no avanzaba, nos pusimos a hablar con el chico que estaba detrás.",
+   "en": "As the queue wasn't moving, we started talking to the guy who was behind us."
+  },
+  {
+   "n": 9,
+   "who": "Luca",
+   "es": "Hola. Un amigo mío me ha dado plantón. No va a venir.",
+   "en": "Hi. A friend of mine has stood me up. He's not coming."
+  },
+  {
+   "n": 10,
+   "who": "Luca",
+   "es": "Así que me sobra una entrada… ¿La queréis?",
+   "en": "So I have a spare ticket… Do you want it?"
+  },
+  {
+   "n": 11,
+   "who": "Marta",
+   "es": "¿En serio? ¡Muchísimas gracias!",
+   "en": "Really? Thank you so much!"
+  },
+  {
+   "n": 12,
+   "who": "",
+   "es": "Pero cuando estábamos a punto de entrar, llegó un empleado.",
+   "en": "But when we were about to go in, an employee arrived."
+  },
+  {
+   "n": 13,
+   "who": "",
+   "es": "Nos dijo que solo quedaban entradas para la tarde.",
+   "en": "He told us there were only tickets left for the afternoon."
+  },
+  {
+   "n": 14,
+   "who": "Lucía",
+   "es": "¡Vaya! A nosotras no nos queda ninguna entrada para la mañana.",
+   "en": "Oh no! We don't have any morning tickets left."
+  },
+  {
+   "n": 15,
+   "who": "Luca",
+   "es": "¡No pasa nada! Como soy guía, puedo entrar con vosotras.",
+   "en": "No problem! As I'm a guide, I can go in with you."
+  },
+  {
+   "n": 16,
+   "who": "",
+   "es": "Luca era guía turístico y había estudiado en Salamanca.",
+   "en": "Luca was a tour guide and had studied in Salamanca."
+  },
+  {
+   "n": 17,
+   "who": "",
+   "es": "Nos explicó la historia del Coliseo como un actor de cine.",
+   "en": "He explained the history of the Colosseum like a film actor."
+  },
+  {
+   "n": 18,
+   "who": "Marta",
+   "es": "Lucía, este chico me cae muy bien.",
+   "en": "Lucía, I really like this guy."
+  },
+  {
+   "n": 19,
+   "who": "Lucía",
+   "es": "A mí también me cae genial. ¡Y es muy divertido!",
+   "en": "I really like him too. And he's very funny!"
+  },
+  {
+   "n": 20,
+   "who": "Luca",
+   "es": "Venid aquí, os hago una foto con el Coliseo detrás.",
+   "en": "Come here, I'll take a photo of you with the Colosseum behind you."
+  },
+  {
+   "n": 21,
+   "who": "",
+   "es": "Marta y yo nos pusimos delante del arco más famoso.",
+   "en": "Marta and I stood in front of the most famous arch."
+  },
+  {
+   "n": 22,
+   "who": "Luca",
+   "es": "¡Sonreíd! Uno, dos y… ¡patata!",
+   "en": "Smile! One, two and… cheese!"
+  },
+  {
+   "n": 23,
+   "who": "",
+   "es": "Después de la visita, fuimos a comer los tres juntos.",
+   "en": "After the visit, the three of us went for lunch together."
+  },
+  {
+   "n": 24,
+   "who": "",
+   "es": "Luca nos llevó a una pizzería donde solo iban los romanos.",
+   "en": "Luca took us to a pizzeria where only Romans went."
+  },
+  {
+   "n": 25,
+   "who": "Luca",
+   "es": "¿Y vosotras cómo os conocisteis?",
+   "en": "And how did you two meet?"
+  },
+  {
+   "n": 26,
+   "who": "Marta",
+   "es": "Éramos compañeras en el instituto. Nos sentábamos juntas en clase.",
+   "en": "We were classmates at school. We sat together in class."
+  },
+  {
+   "n": 27,
+   "who": "Lucía",
+   "es": "Y la semana pasada nos encontramos por casualidad en un mercado de Valencia.",
+   "en": "And last week we met by chance at a market in Valencia."
+  },
+  {
+   "n": 28,
+   "who": "Luca",
+   "es": "¡Qué historia tan bonita!",
+   "en": "What a lovely story!"
+  },
+  {
+   "n": 29,
+   "who": "",
+   "es": "Cuando estábamos comiendo el postre, empezó a llover muchísimo.",
+   "en": "When we were having dessert, it started to pour with rain."
+  },
+  {
+   "n": 30,
+   "who": "",
+   "es": "Nos quedamos en la pizzería hablando durante horas.",
+   "en": "We stayed in the pizzeria talking for hours."
+  },
+  {
+   "n": 31,
+   "who": "",
+   "es": "Luca nos contó muchas anécdotas de sus clientes.",
+   "en": "Luca told us lots of stories about his clients."
+  },
+  {
+   "n": 32,
+   "who": "Luca",
+   "es": "Una vez, un cliente mío perdió su dentadura en la Fontana di Trevi.",
+   "en": "Once, a client of mine lost his false teeth in the Trevi Fountain."
+  },
+  {
+   "n": 33,
+   "who": "Marta",
+   "es": "¡No me lo creo! ¿Y la encontró?",
+   "en": "I don't believe it! And did he find them?"
+  },
+  {
+   "n": 34,
+   "who": "Luca",
+   "es": "¡Sí! Con una moneda de la suerte, claro.",
+   "en": "Yes! With a lucky coin, of course."
+  },
+  {
+   "n": 35,
+   "who": "",
+   "es": "Como ya era tarde, Luca nos acompañó al hotel.",
+   "en": "As it was already late, Luca walked us to the hotel."
+  },
+  {
+   "n": 36,
+   "who": "",
+   "es": "Los tres nos caímos tan bien que quedamos para el día siguiente.",
+   "en": "The three of us got on so well that we arranged to meet the next day."
+  },
+  {
+   "n": 37,
+   "who": "",
+   "es": "Esa noche, miré la foto del Coliseo en mi móvil.",
+   "en": "That night, I looked at the Colosseum photo on my phone."
+  },
+  {
+   "n": 38,
+   "who": "Lucía",
+   "es": "En esta foto hay dos chicas delante de un arco. Parece que están muy felices.",
+   "en": "In this photo there are two girls in front of an arch. They seem very happy."
+  },
+  {
+   "n": 39,
+   "who": "Lucía",
+   "es": "Creo que la chica de las gafas está pensando en el guía…",
+   "en": "I think the girl with the glasses is thinking about the guide…"
+  },
+  {
+   "n": 40,
+   "who": "",
+   "es": "Y es que a veces, los mejores planes empiezan en una cola.",
+   "en": "Because sometimes the best plans begin in a queue."
+  }
+ ],
+ "grammar": [
+  {
+   "n": 1,
+   "src": "scene01",
+   "title": "estaba + -ando / -iendo",
+   "ex": "Mientras *estábamos esperando*, Marta *estaba leyendo*.",
+   "ex_en": "While we were waiting, Marta was reading.",
+   "pair": [
+    [
+     "Cuando *estábamos comiendo* el postre, *empezó* a llover.",
+     "When we were having dessert, it started to rain."
+    ],
+    [
+     "background: *estaba* + -ando · interruption: *empezó*",
+     "the scene · what happened"
+    ]
+   ],
+   "turn": "Cuando me estaba duchando, sonó el teléfono."
+  },
+  {
+   "n": 2,
+   "src": "scene03",
+   "title": "como · porque · por",
+   "ex": "*Como* la cola no avanzaba, nos pusimos a hablar.",
+   "ex_en": "As the queue wasn't moving, we started talking.",
+   "pair": [
+    [
+     "Luca nos acompañó *porque* ya era tarde.",
+     "Luca walked us back because it was late."
+    ],
+    [
+     "Nos quedamos en la pizzería *por* la lluvia.",
+     "We stayed in the pizzeria because of the rain."
+    ]
+   ],
+   "turn": "Como estaba cansada, me acosté pronto."
+  },
+  {
+   "n": 3,
+   "src": "scene05b",
+   "title": "caer bien · caerse bien",
+   "ex": "Lucía, este chico me *cae* muy bien.",
+   "ex_en": "Lucía, I really like this guy.",
+   "pair": [
+    [
+     "Tus amigos me *caen* genial.",
+     "I really like your friends."
+    ],
+    [
+     "Los tres nos *caímos* tan bien…",
+     "The three of us got on so well…"
+    ]
+   ],
+   "turn": "Mi vecino me cae mal."
+  },
+  {
+   "n": 4,
+   "src": "scene04",
+   "title": "sobrar · quedar",
+   "ex": "Me *sobra* una entrada.",
+   "ex_en": "I have a spare ticket.",
+   "pair": [
+    [
+     "Solo *quedaban* entradas para la tarde.",
+     "There were only afternoon tickets left."
+    ],
+    [
+     "Me *sobran* dos entradas. Nos *quedan* tres días.",
+     "I have two spare tickets. We have three days left."
+    ]
+   ],
+   "turn": "Nos quedan dos días en Roma."
+  },
+  {
+   "n": 5,
+   "src": "scene02",
+   "title": "un amigo mío · mi amigo",
+   "ex": "Un amigo *mío* me ha dado plantón.",
+   "ex_en": "A friend of mine has stood me up.",
+   "pair": [
+    [
+     "*mi* amigo · un amigo *mío* · un cliente *suyo*",
+     "my friend · a friend of mine · a client of his"
+    ],
+    [
+     "*hacer cola* · *colarse* · *dar plantón*",
+     "to queue · to jump the queue · to stand someone up"
+    ]
+   ],
+   "turn": "Una compañera mía se coló."
+  }
+ ],
+ "practice": [
+  {
+   "clip": "p01",
+   "prompt": "Estábamos haciendo cola cuando ___ Luca.",
+   "hint": "llegar",
+   "answer": "Estábamos haciendo cola cuando *llegó* Luca.",
+   "en": "We were queuing when Luca arrived.",
+   "bg": "scene03"
+  },
+  {
+   "clip": "p02",
+   "prompt": "Mientras Marta ___ ___, yo tomaba un café.",
+   "hint": "leer",
+   "answer": "Mientras Marta *estaba leyendo*, yo tomaba un café.",
+   "en": "While Marta was reading, I was having a coffee.",
+   "bg": "scene01"
+  },
+  {
+   "clip": "p03",
+   "prompt": "___ no teníamos entradas, no pudimos entrar.",
+   "hint": "reason first",
+   "answer": "*Como* no teníamos entradas, no pudimos entrar.",
+   "en": "As we didn't have tickets, we couldn't go in.",
+   "bg": "scene04"
+  },
+  {
+   "clip": "p04",
+   "prompt": "No pudimos entrar ___ no teníamos entradas.",
+   "hint": "reason after",
+   "answer": "No pudimos entrar *porque* no teníamos entradas.",
+   "en": "We couldn't go in because we didn't have tickets.",
+   "bg": "scene04"
+  },
+  {
+   "clip": "p05",
+   "prompt": "Cerraron el Coliseo ___ la lluvia.",
+   "hint": "+ noun",
+   "answer": "Cerraron el Coliseo *por* la lluvia.",
+   "en": "They closed the Colosseum because of the rain.",
+   "bg": "scene08"
+  },
+  {
+   "clip": "p06",
+   "prompt": "Luca me ___ muy bien.",
+   "hint": "caer",
+   "answer": "Luca me *cae* muy bien.",
+   "en": "I really like Luca.",
+   "bg": "scene05"
+  },
+  {
+   "clip": "p07",
+   "prompt": "Tus amigos me ___ genial.",
+   "hint": "caer",
+   "answer": "Tus amigos me *caen* genial.",
+   "en": "I really like your friends.",
+   "bg": "scene07"
+  },
+  {
+   "clip": "p08",
+   "prompt": "Me ___ dos entradas. ¿Las queréis?",
+   "hint": "sobrar",
+   "answer": "Me *sobran* dos entradas. ¿Las queréis?",
+   "en": "I've got two spare tickets. Do you want them?",
+   "bg": "scene03"
+  },
+  {
+   "clip": "p09",
+   "prompt": "Solo nos ___ diez euros.",
+   "hint": "quedar",
+   "answer": "Solo nos *quedan* diez euros.",
+   "en": "We've only got ten euros left.",
+   "bg": "scene09"
+  },
+  {
+   "clip": "p10",
+   "prompt": "Una amiga ___ me ha dado plantón.",
+   "hint": "of mine",
+   "answer": "Una amiga *mía* me ha dado plantón.",
+   "en": "A friend of mine has stood me up.",
+   "bg": "scene09b"
+  }
+ ],
+ "questions": [
+  {
+   "es": "¿Por qué le sobra una entrada a Luca?",
+   "en": "Why does Luca have a spare ticket?",
+   "answer": "Porque un amigo suyo le ha dado plantón."
+  },
+  {
+   "es": "¿Qué perdió un cliente de Luca en la Fontana di Trevi?",
+   "en": "What did one of Luca's clients lose in the Trevi Fountain?",
+   "answer": "Su dentadura. ¡Y la encontró con una moneda de la suerte!"
+  },
+  {
+   "es": "Describe a una persona que te cae muy bien.",
+   "en": "Describe a person you really like.",
+   "answer": null
+  }
+ ],
+ "vocab": [
+  {
+   "id": "v01",
+   "es": "la cola",
+   "en": "queue",
+   "bg": "scene01"
+  },
+  {
+   "id": "v02",
+   "es": "hacer cola",
+   "en": "to queue",
+   "bg": "scene01"
+  },
+  {
+   "id": "v03",
+   "es": "colarse",
+   "en": "to jump the queue",
+   "bg": "scene02"
+  },
+  {
+   "id": "v04",
+   "es": "¡Qué cara tiene!",
+   "en": "What a nerve!",
+   "bg": "scene02"
+  },
+  {
+   "id": "v05",
+   "es": "dar plantón",
+   "en": "to stand someone up",
+   "bg": "scene03"
+  },
+  {
+   "id": "v06",
+   "es": "la entrada",
+   "en": "ticket",
+   "bg": "scene03"
+  },
+  {
+   "id": "v07",
+   "es": "sobrar",
+   "en": "to be spare, left over",
+   "bg": "scene03"
+  },
+  {
+   "id": "v08",
+   "es": "quedar",
+   "en": "to be left",
+   "bg": "scene04"
+  },
+  {
+   "id": "v09",
+   "es": "estar a punto de",
+   "en": "to be about to",
+   "bg": "scene04"
+  },
+  {
+   "id": "v10",
+   "es": "el guía turístico",
+   "en": "tour guide",
+   "bg": "scene05"
+  },
+  {
+   "id": "v11",
+   "es": "caer bien",
+   "en": "to like someone",
+   "bg": "scene05b"
+  },
+  {
+   "id": "v12",
+   "es": "caerse bien",
+   "en": "to get on well",
+   "bg": "scene09"
+  },
+  {
+   "id": "v13",
+   "es": "el postre",
+   "en": "dessert",
+   "bg": "scene08"
+  },
+  {
+   "id": "v14",
+   "es": "la dentadura",
+   "en": "false teeth",
+   "bg": "scene08c"
+  },
+  {
+   "id": "v15",
+   "es": "acompañar",
+   "en": "to walk someone somewhere",
+   "bg": "scene09"
+  },
+  {
+   "id": "v16",
+   "es": "quedar con alguien",
+   "en": "to arrange to meet someone",
+   "bg": "scene09b"
+  }
+ ]
+}

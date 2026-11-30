@@ -1,0 +1,553 @@
+{
+ "series": "Spanish Grammar Stories",
+ "seriesSlug": "grammar",
+ "trackPrefix": "gs-",
+ "episode": 2,
+ "pageTitle": "Llevo tres meses sin…",
+ "chapterTitle": "Llevo tres meses sin…",
+ "chipLabel": "Grammar Story · 2",
+ "levels": "A2–B1",
+ "wordLabel": "palabras",
+ "lineAudio": true,
+ "lineLabel": "En la historia",
+ "quizLabel": "Desafío",
+ "challengeTitle": "🏆 ¿Puedes sacar un 10/10?",
+ "challengeIntro": "Can you get a perfect score? Type the missing word or words in each sentence, then check. Use the hint in grey.",
+ "watch": {
+  "label": "Ver la serie en YouTube",
+  "url": "https://www.youtube.com/playlist?list=PLNCi_yLri5a0",
+  "videoId": ""
+ },
+ "extraLinks": [
+  {
+   "label": "🏆 Ir directamente al desafío",
+   "url": "#desafio"
+  }
+ ],
+ "blocks": [
+  {
+   "t": "d",
+   "es": "A los dos días de vernos en el mercado, Marta me llamó por teléfono.",
+   "en": "Two days after seeing each other at the market, Marta called me.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¡Lucía! ¿A que no sabes qué he hecho?",
+   "en": "Lucía! I bet you can't guess what I've done!",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¿Qué has hecho?",
+   "en": "What have you done?",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "¡He comprado los billetes para Roma! Salimos el quince de mayo.",
+   "en": "I've bought the tickets to Rome! We leave on the fifteenth of May.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¡Qué me dices! ¡Cuánto me alegro!",
+   "en": "No way! I'm so happy!",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "Después de colgar, me puse a buscar mi pasaporte.",
+   "en": "After hanging up, I started looking for my passport.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Llevo seis años sin [[viajar_al_extranjero|viajar al extranjero]], y no sabía dónde estaba.",
+   "en": "I haven't travelled abroad for six years, and I didn't know where it was.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Por fin lo encontré en un [[cajon|cajón]]… ¡pero estaba caducado!",
+   "en": "I finally found it in a drawer… but it had expired!",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Tuve que volver a hacer el pasaporte.",
+   "en": "I had to get my passport made again.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Luego me puse a estudiar italiano con una [[aplicacion|aplicación]].",
+   "en": "Then I started studying Italian with an app.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Al principio era muy difícil, pero no dejé de practicar.",
+   "en": "At first it was very hard, but I didn't stop practising.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "A las dos semanas de empezar, ya sabía [[pedir_un_cafe|pedir un café]] en italiano.",
+   "en": "Two weeks after starting, I could already order a coffee in Italian.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "«Un caffè, per favore.» ¡Cómo me gusta este idioma!",
+   "en": "\"Un caffè, per favore.\" How I love this language!",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "En el hospital, [[en_cambio|en cambio]], todo seguía igual.",
+   "en": "At the hospital, on the other hand, everything was the same.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¡Cuánto trabajábamos ese mes!",
+   "en": "How much we worked that month!",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Una noche, mientras tomaba un café, pensé:",
+   "en": "One night, while I was having a coffee, I thought:",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Llevo tres meses sin [[coger_vacaciones|coger vacaciones]]. ¡Necesito este viaje!",
+   "en": "I haven't taken a holiday for three months. I need this trip!",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "A la semana de comprar los billetes, Marta volvió a llamarme.",
+   "en": "A week after buying the tickets, Marta called me again.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Esta vez, su voz sonaba triste.",
+   "en": "This time, her voice sounded sad.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Lucía, lo siento mucho. Siento no poder ir el quince de mayo.",
+   "en": "Lucía, I'm so sorry. I'm sorry I can't go on the fifteenth of May.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Mi jefe me necesita para un [[proyecto|proyecto]] muy importante.",
+   "en": "My boss needs me for a very important project.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¿En serio? ¿Y qué hacemos ahora?",
+   "en": "Seriously? So what do we do now?",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "De momento, no lo sé. Déjame hablar con él otra vez.",
+   "en": "For now, I don't know. Let me talk to him again.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Colgué el teléfono y me puse a [[llorar|llorar]] un poco.",
+   "en": "I hung up the phone and started to cry a little.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Esa noche, Marta me hizo una [[videollamada|videollamada]]. Iker estaba con ella, en la cocina.",
+   "en": "That night, Marta video-called me. Iker was with her, in the kitchen.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¡Hola, Lucía! Llevo un mes sin [[quemar|quemar]] nada. ¡Mira mi paella!",
+   "en": "Hi, Lucía! I haven't burnt anything for a month. Look at my paella!",
+   "who": "Iker"
+  },
+  {
+   "t": "d",
+   "es": "¡Cómo ha cambiado Iker! ¡Qué buena pinta tiene!",
+   "en": "How Iker has changed! It looks really good!",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "¡Y tengo otra noticia! ¿A que no sabes qué me ha dicho mi jefe?",
+   "en": "And I have more news! Guess what my boss told me?",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¿Qué te ha dicho?",
+   "en": "What did he tell you?",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "¡Que puedo ir a Roma! Solo tenemos que cambiar la fecha.",
+   "en": "That I can go to Rome! We just have to change the date.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Al día siguiente, volvimos a reservar los billetes para el veintinueve de mayo.",
+   "en": "The next day, we booked the tickets again for the twenty-ninth of May.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Solo eran dos semanas más tarde. ¡[[que_alivio|Qué alivio]]!",
+   "en": "It was only two weeks later. What a relief!",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "A los pocos días de cambiar la fecha, me llegó el pasaporte nuevo.",
+   "en": "A few days after changing the date, my new passport arrived.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "Por fin llegó el día del viaje.",
+   "en": "Finally, the day of the trip arrived.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "En el aeropuerto, Marta me esperaba con una sonrisa enorme.",
+   "en": "At the airport, Marta was waiting for me with a huge smile.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "¿Lista para Roma?",
+   "en": "Ready for Rome?",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "¡Listísima! Llevo tres meses sin descansar… ¡y por fin me voy de vacaciones!",
+   "en": "Totally ready! I haven't rested for three months… and I'm finally going on holiday!",
+   "who": "Lucía"
+  },
+  {
+   "t": "d",
+   "es": "¡Cómo pasa el tiempo! Hace dos meses, no sabíamos nada la una de la otra.",
+   "en": "How time flies! Two months ago, we knew nothing about each other.",
+   "who": "Marta"
+  },
+  {
+   "t": "d",
+   "es": "Nos subimos al avión riendo, como en el instituto.",
+   "en": "We got on the plane laughing, just like at school.",
+   "who": ""
+  },
+  {
+   "t": "d",
+   "es": "A veces hay que esperar un poco… ¡pero vale la pena!",
+   "en": "Sometimes you have to wait a little… but it's worth it!",
+   "who": ""
+  },
+  {
+   "t": "v",
+   "es": "Vocabulario del episodio"
+  }
+ ],
+ "words": {
+  "colgar_el_telefono": {
+   "target": true,
+   "lvl": "B1",
+   "w": "colgar el teléfono",
+   "en": "to hang up the phone",
+   "say": "colgar el teléfono"
+  },
+  "viajar_al_extranjero": {
+   "target": true,
+   "lvl": "B1",
+   "w": "viajar al extranjero",
+   "en": "to travel abroad",
+   "say": "viajar al extranjero",
+   "line": "Llevo seis años sin viajar al extranjero, y no sabía dónde estaba.",
+   "lineEn": "I haven't travelled abroad for six years, and I didn't know where it was."
+  },
+  "cajon": {
+   "target": true,
+   "lvl": "B1",
+   "w": "el cajón",
+   "en": "drawer",
+   "say": "el cajón",
+   "line": "Por fin lo encontré en un cajón… ¡pero estaba caducado!",
+   "lineEn": "I finally found it in a drawer… but it had expired!"
+  },
+  "pasaporte_caducado": {
+   "target": true,
+   "lvl": "B1",
+   "w": "el pasaporte caducado",
+   "en": "expired passport",
+   "say": "el pasaporte caducado"
+  },
+  "aplicacion": {
+   "target": true,
+   "lvl": "B1",
+   "w": "la aplicación",
+   "en": "app",
+   "say": "la aplicación",
+   "line": "Luego me puse a estudiar italiano con una aplicación.",
+   "lineEn": "Then I started studying Italian with an app."
+  },
+  "pedir_un_cafe": {
+   "target": true,
+   "lvl": "B1",
+   "w": "pedir un café",
+   "en": "to order a coffee",
+   "say": "pedir un café",
+   "line": "A las dos semanas de empezar, ya sabía pedir un café en italiano.",
+   "lineEn": "Two weeks after starting, I could already order a coffee in Italian."
+  },
+  "en_cambio": {
+   "target": true,
+   "lvl": "B1",
+   "w": "en cambio",
+   "en": "on the other hand",
+   "say": "en cambio",
+   "line": "En el hospital, en cambio, todo seguía igual.",
+   "lineEn": "At the hospital, on the other hand, everything was the same."
+  },
+  "coger_vacaciones": {
+   "target": true,
+   "lvl": "B1",
+   "w": "coger vacaciones",
+   "en": "to take a holiday",
+   "say": "coger vacaciones",
+   "line": "Llevo tres meses sin coger vacaciones. ¡Necesito este viaje!",
+   "lineEn": "I haven't taken a holiday for three months. I need this trip!"
+  },
+  "sonar_triste": {
+   "target": true,
+   "lvl": "B1",
+   "w": "sonar triste",
+   "en": "to sound sad",
+   "say": "sonar triste"
+  },
+  "proyecto": {
+   "target": true,
+   "lvl": "B1",
+   "w": "el proyecto",
+   "en": "project",
+   "say": "el proyecto",
+   "line": "Mi jefe me necesita para un proyecto muy importante.",
+   "lineEn": "My boss needs me for a very important project."
+  },
+  "llorar": {
+   "target": true,
+   "lvl": "B1",
+   "w": "llorar",
+   "en": "to cry",
+   "say": "llorar",
+   "line": "Colgué el teléfono y me puse a llorar un poco.",
+   "lineEn": "I hung up the phone and started to cry a little."
+  },
+  "videollamada": {
+   "target": true,
+   "lvl": "B1",
+   "w": "la videollamada",
+   "en": "video call",
+   "say": "la videollamada",
+   "line": "Esa noche, Marta me hizo una videollamada. Iker estaba con ella, en la cocina.",
+   "lineEn": "That night, Marta video-called me. Iker was with her, in the kitchen."
+  },
+  "quemar": {
+   "target": true,
+   "lvl": "B1",
+   "w": "quemar",
+   "en": "to burn",
+   "say": "quemar",
+   "line": "¡Hola, Lucía! Llevo un mes sin quemar nada. ¡Mira mi paella!",
+   "lineEn": "Hi, Lucía! I haven't burnt anything for a month. Look at my paella!"
+  },
+  "tener_buena_pinta": {
+   "target": true,
+   "lvl": "B1",
+   "w": "tener buena pinta",
+   "en": "to look good",
+   "say": "tener buena pinta"
+  },
+  "que_alivio": {
+   "target": true,
+   "lvl": "B1",
+   "w": "¡Qué alivio!",
+   "en": "What a relief!",
+   "say": "¡Qué alivio!",
+   "line": "Solo eran dos semanas más tarde. ¡Qué alivio!",
+   "lineEn": "It was only two weeks later. What a relief!"
+  },
+  "valer_la_pena": {
+   "target": true,
+   "lvl": "B1",
+   "w": "valer la pena",
+   "en": "to be worth it",
+   "say": "valer la pena"
+  }
+ },
+ "grammar": [
+  {
+   "lvl": "Gramática",
+   "title": "llevar + tiempo + sin + infinitivo",
+   "body": "<b>Llevo seis años sin viajar</b> al extranjero. <span class='pair'>I haven't travelled abroad for six years.</span><br>Llevo seis años <b>trabajando</b>. · Llevo seis años <b>sin viajar</b>.<span class='pair'>I've been working… · I haven't travelled…</span><br>¿<b>Cuánto tiempo llevas sin</b> viajar?<span class='pair'>How long haven't you travelled?</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "a los / al / a la + tiempo + de",
+   "body": "<b>A los dos días de vernos</b>, Marta me llamó. <span class='pair'>Two days after seeing each other, Marta called me.</span><br><b>al</b> día de · <b>al</b> mes de · <b>al</b> año de<span class='pair'>one day / month / year after…</span><br><b>a la semana de</b> comprar los billetes<span class='pair'>a week after buying the tickets</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "ponerse a · volver a",
+   "body": "Me <b>puse a</b> llorar. · Marta <b>volvió a</b> llamarme. <span class='pair'>I started to cry. · Marta called me again.</span><br><b>Empecé a</b> estudiar italiano.<span class='pair'>I started studying Italian.</span><br>No <b>dejé de</b> practicar.<span class='pair'>I didn't stop practising.</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "desde · desde hace · dentro de",
+   "body": "Estudio italiano <b>desde hace</b> dos semanas. <span class='pair'>I've been studying Italian for two weeks.</span><br><b>desde</b> mayo · <b>desde</b> 2020<span class='pair'>since May · since 2020</span><br><b>¡Dentro de</b> dos meses, Roma!<span class='pair'>In two months' time, Rome!</span>"
+  },
+  {
+   "lvl": "Gramática",
+   "title": "¡Cuánto…! · ¡Cómo…! · Siento no poder",
+   "body": "<b>¡Cuánto</b> me alegro! · <b>¡Cómo</b> ha cambiado Iker! <span class='pair'>I'm so happy! · How Iker has changed!</span><br><b>Siento no poder</b> ir.<span class='pair'>I'm sorry I can't go.</span><br>¿A que no sabes…? · ¡Qué me dices! · De momento, no.<span class='pair'>Guess what…? · No way! · Not for now.</span>"
+  },
+  {
+   "lvl": "Preguntas",
+   "title": "Preguntas del vídeo",
+   "body": "¿Por qué tiene que volver a hacer el pasaporte Lucía? <span class='pair'>Why does Lucía have to get her passport made again? · Answer: Porque su pasaporte estaba caducado.</span><br>¿Qué enseña Iker en la videollamada? <span class='pair'>What does Iker show on the video call? · Answer: Enseña una paella perfecta.</span><br>Y tú, ¿cuánto tiempo llevas sin viajar? <span class='pair'>And you, how long haven't you travelled? · Answer in the YouTube comments.</span>"
+  }
+ ],
+ "challenge": [
+  {
+   "prompt": "Llevo dos años ___ fumar.",
+   "hint": "sin",
+   "answer": "sin",
+   "full": "Llevo dos años sin fumar.",
+   "en": "I haven't smoked for two years."
+  },
+  {
+   "prompt": "___ dos días de llegar, me llamó.",
+   "hint": "a + los",
+   "answer": "A los",
+   "full": "A los dos días de llegar, me llamó.",
+   "en": "Two days after arriving, she called me."
+  },
+  {
+   "prompt": "Cuando vio la foto, se ___ a reír.",
+   "hint": "ponerse (pasado)",
+   "answer": "puso",
+   "full": "Cuando vio la foto, se puso a reír.",
+   "en": "When she saw the photo, she started laughing."
+  },
+  {
+   "prompt": "Marta ___ a llamarme por la noche.",
+   "hint": "volver (pasado)",
+   "answer": "volvió",
+   "full": "Marta volvió a llamarme por la noche.",
+   "en": "Marta called me again at night."
+  },
+  {
+   "prompt": "Estudio italiano ___ un mes.",
+   "hint": "desde hace",
+   "answer": "desde hace",
+   "full": "Estudio italiano desde hace un mes.",
+   "en": "I've been studying Italian for a month."
+  },
+  {
+   "prompt": "___ dos semanas, nos vamos a Roma.",
+   "hint": "dentro de",
+   "answer": "Dentro de",
+   "full": "Dentro de dos semanas, nos vamos a Roma.",
+   "en": "In two weeks, we're going to Rome."
+  },
+  {
+   "prompt": "¡___ me alegro!",
+   "hint": "exclamación",
+   "answer": "Cuánto",
+   "full": "¡Cuánto me alegro!",
+   "en": "I'm so happy!"
+  },
+  {
+   "prompt": "Siento no ___ ir a tu fiesta.",
+   "hint": "poder",
+   "answer": "poder",
+   "full": "Siento no poder ir a tu fiesta.",
+   "en": "I'm sorry I can't come to your party."
+  },
+  {
+   "prompt": "___ mes de mudarme, conocí a Iker.",
+   "hint": "a + el",
+   "answer": "Al",
+   "full": "Al mes de mudarme, conocí a Iker.",
+   "en": "A month after moving, I met Iker."
+  },
+  {
+   "prompt": "¿Cuánto tiempo llevas ___ ver a tu familia?",
+   "hint": "sin",
+   "answer": "sin",
+   "full": "¿Cuánto tiempo llevas sin ver a tu familia?",
+   "en": "How long haven't you seen your family?"
+  }
+ ],
+ "quiz": [
+  {
+   "lvl": "B1",
+   "q": "¿Qué significa «viajar al extranjero»?",
+   "o": [
+    "to look good",
+    "to burn",
+    "to travel abroad"
+   ],
+   "a": 2,
+   "tag": "viajar al extranjero"
+  },
+  {
+   "lvl": "B1",
+   "q": "¿Qué significa «pedir un café»?",
+   "o": [
+    "to travel abroad",
+    "to order a coffee",
+    "to be worth it"
+   ],
+   "a": 1,
+   "tag": "pedir un café"
+  },
+  {
+   "lvl": "B1",
+   "q": "¿Qué significa «la aplicación»?",
+   "o": [
+    "app",
+    "expired passport",
+    "to burn"
+   ],
+   "a": 0,
+   "tag": "la aplicación"
+  }
+ ],
+ "next": {
+  "title": "Siguiente historia →",
+  "teaser": "Lucía and Marta's story continues.",
+  "url": "../e03/"
+ }
+}

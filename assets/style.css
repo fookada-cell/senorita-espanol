@@ -99,3 +99,15 @@ footer{font-size:12.5px;color:var(--muted);text-align:center}
 .video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .watch.alt{font-size:14px;color:var(--rosa)}
+
+/* Grammar Stories: scored challenge */
+.chal{display:grid;gap:10px}
+.chal h3{font-family:var(--display);font-size:20px}
+.chal-q p{line-height:2}
+.chal-q input{font:inherit;width:9.5em;max-width:100%;margin:0 4px;padding:3px 8px;border-radius:7px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.chal-q input.right{border-color:var(--teal);background:var(--teal-soft)}
+.chal-q input.wrong{border-color:var(--rosa);background:var(--rosa-soft)}
+.chal-q .hint{font-size:12.5px;color:var(--muted)}
+.chal-q .fb{font-size:13.5px;color:var(--muted)}
+.score-big{font-family:var(--display);font-size:22px;font-weight:800}
+.gram .pair{display:block;font-size:13.5px;color:var(--muted)}

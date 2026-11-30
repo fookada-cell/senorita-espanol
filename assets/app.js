@@ -95,8 +95,45 @@
   }
   function addMistake(tag){ const id = "ep" + D.episode + ":" + tag; if(!mistakes.some(m => m.id === id)){ mistakes.push({id, tag, ep:D.episode}); store.set(MISS, mistakes); } }
 
+  const fold = t => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[¡!¿?.,;:«»"“”…]/g, "").replace(/\s+/g, " ").trim();
+  const tidy = t => String(t).toLowerCase().replace(/[¡!¿?.,;:«»"“”…]/g, "").replace(/\s+/g, " ").trim();
+  function renderChallenge(box){
+    const C = D.challenge; if(!C || !C.length) return;
+    const wrap = document.createElement("div"); wrap.className = "chal";
+    wrap.innerHTML = '<h3>' + esc(D.challengeTitle || "Desafío") + '</h3><p class="status">' + esc(D.challengeIntro || "Fill in each gap, then check your score.") + "</p>";
+    C.forEach((c, i) => {
+      const row = document.createElement("div"); row.className = "q chal-q";
+      const parts = String(c.prompt).split(/_{3}(?:\s*_{3})*/);
+      row.innerHTML = '<p><span class="lvl">' + (i + 1) + "</span>" + esc(parts[0]) + '<input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap ' + (i + 1) + '" id="chal-' + i + '">' + esc(parts.slice(1).join("___")) + "</p>" +
+        (c.hint ? '<span class="hint">' + esc(c.hint) + "</span>" : "") + '<span class="fb" id="chal-fb-' + i + '"></span>';
+      wrap.appendChild(row);
+    });
+    const btn = document.createElement("button"); btn.className = "btn primary"; btn.textContent = "Comprobar · Check my score";
+    const again = document.createElement("button"); again.className = "btn"; again.textContent = "Otra vez"; again.hidden = true;
+    const score = document.createElement("p"); score.className = "score-big"; score.hidden = true;
+    btn.addEventListener("click", () => {
+      let ok = 0;
+      C.forEach((c, i) => {
+        const inp = $("chal-" + i), fb = $("chal-fb-" + i), v = inp.value;
+        const exact = (c.accept || [c.answer]).some(a => tidy(a) === tidy(v));
+        const near = !exact && (c.accept || [c.answer]).some(a => fold(a) === fold(v));
+        inp.classList.toggle("right", exact || near); inp.classList.toggle("wrong", !(exact || near));
+        if(exact || near) ok++; else addMistake(c.answer);
+        fb.innerHTML = (exact ? "✓ " : near ? "✓ Mind the accents: <b>" + esc(c.answer) + "</b> · " : "✗ <b>" + esc(c.answer) + "</b> · ") + esc(c.en || "");
+      });
+      score.hidden = false; again.hidden = false;
+      score.textContent = ok === C.length ? "🏆 " + ok + " / " + C.length + " · ¡Perfecto! Perfect score!" : ok + " / " + C.length + (ok >= C.length * 0.7 ? " · ¡Muy bien!" : " · Read the story again and try once more.");
+      track("challenge/" + ok + "-of-" + C.length);
+    });
+    again.addEventListener("click", () => { renderQuiz(); });
+    const row = document.createElement("div"); row.className = "row"; row.append(btn, again);
+    wrap.append(row, score);
+    box.appendChild(wrap);
+  }
   function renderQuiz(){
     const box = $("quiz"); box.innerHTML = ""; let done = 0, right = 0;
+    renderChallenge(box);
+    if(D.challenge && D.quiz.length){ const h = document.createElement("h3"); h.textContent = "Vocabulario rápido"; h.style.marginTop = "18px"; box.appendChild(h); }
     D.quiz.forEach((item, i) => {
       const q = document.createElement("div"); q.className = "q";
       q.innerHTML = '<p><span class="lvl ' + esc(item.lvl) + '">' + esc(item.lvl) + "</span>" + (i + 1) + ". " + esc(item.q) + "</p>";
@@ -176,7 +213,10 @@
       $("watch").before(f);
     }
     (D.extraLinks || []).slice().reverse().forEach(l => { const a = document.createElement("a"); a.className = "watch alt"; a.href = l.url; a.textContent = l.label; $("watch").after(a); });
+    if(D.quizLabel){ const t = document.querySelector('.tab[data-tab="quiz"]'); if(t) t.textContent = D.quizLabel; }
     renderChapter(); renderQuiz(); renderGame(); renderBank();
+    const openChal = () => { if(location.hash === "#desafio" && D.challenge){ showTab("quiz"); const q = $("quiz"); if(q && q.scrollIntoView) q.scrollIntoView({block: "start"}); } };
+    openChal(); window.addEventListener("hashchange", openChal);
     document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => showTab(t.dataset.tab)));
     $("opt-en").addEventListener("change", e => { prefs.en = e.target.checked; store.set(PREF, prefs); applyPrefs(); });
     $("opt-a2").addEventListener("change", e => { prefs.a2only = e.target.checked; store.set(PREF, prefs); applyPrefs(); });
