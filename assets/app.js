@@ -214,6 +214,7 @@
     }
     (D.extraLinks || []).slice().reverse().forEach(l => { const a = document.createElement("a"); a.className = "watch alt"; a.href = l.url; a.textContent = l.label; $("watch").after(a); });
     if(D.quizLabel){ const t = document.querySelector('.tab[data-tab="quiz"]'); if(t) t.textContent = D.quizLabel; }
+    if(D.banner){ const bn = document.createElement("a"); bn.className = "upsell"; bn.href = D.banner.url; bn.innerHTML = "<b>" + esc(D.banner.title) + "</b><span>" + esc(D.banner.text) + "</span>"; $("watch").before(bn); }
     renderChapter(); renderQuiz(); renderGame(); renderBank();
     const openChal = () => { if(location.hash === "#desafio" && D.challenge){ showTab("quiz"); const q = $("quiz"); if(q && q.scrollIntoView) q.scrollIntoView({block: "start"}); } };
     openChal(); window.addEventListener("hashchange", openChal);

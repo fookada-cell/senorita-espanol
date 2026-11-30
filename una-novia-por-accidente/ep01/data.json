@@ -422,7 +422,12 @@
   ],
   "next": {
     "title": "Capítulo 2 · No confíes en él",
-    "teaser": "Who is Valeria?",
-    "url": "../ep02/"
+    "teaser": "Who is Valeria? Continue with a membership.",
+    "url": "../../#precio"
+  },
+  "banner": {
+    "title": "🎁 Free episode",
+    "text": "This is how every page works. Unlock all episodes of all four series for $1.99/month →",
+    "url": "../../#precio"
   }
 }
