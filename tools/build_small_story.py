@@ -10,11 +10,11 @@
 import json, re, os, unicodedata, random
 
 SERIES = "Small Story Español"
-PLAYLIST = "https://youtube.com/playlist?list=PLKwKE3jX8DWzjYAM_4OSd71BynvgZ9guG"
+PLAYLIST = "https://www.youtube.com/playlist?list=PLKwKE3jX8DWzjYAM_4OSd71BynvgZ9guG"
 EPS = {
   1: dict(title="Mi semana en Madrid", en="My Week in Madrid", who="Elena", story_vid="8Snx4RInMRY", conv_vid="NHUq5zUHrHM"),
-  2: dict(title="Mi primer viaje en tren a Toledo", en="My First Train Trip to Toledo", who="Elena", story_vid="AnBuvDNf9Hg"),
-  3: dict(title="Mi semana de lluvia en Sevilla", en="My Rainy Week in Seville", who="Elena"),
+  2: dict(title="Mi primer viaje en tren a Toledo", en="My First Train Trip to Toledo", who="Elena", story_vid="AnBuvDNf9Hg", conv_vid="80LbrMyOARo"),
+  3: dict(title="Mi semana de lluvia en Sevilla", en="My Rainy Week in Seville", who="Elena", story_vid="prTkoY7aZ_Q", conv_vid="0zjMf9TcdeA"),
   4: dict(title="Mi primera clase de cocina española", en="My First Spanish Cooking Class", who="Marina"),
   5: dict(title="De compras en el mercado", en="Shopping at a Madrid Market", who="Marina", dele=True),
   6: dict(title="Una cena para Laura", en="Dinner for Laura at Home", who="Marina", dele=True),

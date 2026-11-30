@@ -1,0 +1,1266 @@
+{
+ "series": "Slow Spanish Conversations",
+ "seriesSlug": "slow",
+ "trackPrefix": "slow-pavo-",
+ "episode": 1,
+ "pageTitle": "El pavo desaparecido",
+ "chapterTitle": "El pavo desaparecido",
+ "chipLabel": "Misterios de cada día",
+ "levels": "A1–A2",
+ "wordLabel": "frases clave",
+ "lineAudio": true,
+ "lineLabel": "En el vídeo",
+ "watch": {
+  "label": "Ver el vídeo en YouTube",
+  "url": "https://youtu.be/lThuGhT4-1w",
+  "videoId": "lThuGhT4-1w"
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "es": "Gancho",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿[[donde_esta_el_pavo|Dónde está el pavo]]? ¡Estaba aquí!",
+   "en": "Where's the turkey? It was here!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Es para el jueves!",
+   "en": "It's for Thursday!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Lo veis vosotros?",
+   "en": "Can you see it?"
+  },
+  {
+   "t": "h",
+   "es": "Promesa",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Hoy vais a aprender a decir: «¿Dónde está el pavo?»",
+   "en": "Today you'll learn to say: \"Where's the turkey?\""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y también: «[[no_esta_aqui|No está aquí]]».",
+   "en": "And also: \"It isn't here.\""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… tengo que decirte algo…",
+   "en": "Lucía… I have to tell you something…"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué pasa? Hoy lo descubrimos.",
+   "en": "What's going on? Today we find out."
+  },
+  {
+   "t": "h",
+   "es": "¡vamos!",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Listos? ¡Vamos!",
+   "en": "Ready? Let's go!"
+  },
+  {
+   "t": "h",
+   "es": "Presentación del barrio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hablamos despacio y claro, para todos.",
+   "en": "We speak slowly and clearly, for everyone."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pero hay un detalle importante. Escuchad bien.",
+   "en": "But there's an important detail. Listen carefully."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Estamos en mi piso, en Lavapiés. Es un barrio muy bonito.",
+   "en": "We're in my flat, in Lavapiés. It's a very nice neighbourhood."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y hay mucho ruido por la noche.",
+   "en": "And it's very noisy at night."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí, pero me encanta. Tiene mucha vida.",
+   "en": "Yes, but I love it. It's full of life."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Es el mejor barrio de Madrid, cariño.",
+   "en": "It's the best neighbourhood in Madrid, darling."
+  },
+  {
+   "t": "h",
+   "es": "El plan",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Este jueves hacemos una cena muy especial.",
+   "en": "This Thursday we're having a very special dinner."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué cena? ¿Es una fiesta?",
+   "en": "What dinner? Is it a party?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es el Día de Acción de Gracias. ¡Vamos a comer pavo!",
+   "en": "It's Thanksgiving. We're going to eat turkey!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué se come en el Día de Acción de Gracias?",
+   "en": "What do you eat at Thanksgiving?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pavo, relleno y puré de calabaza. Y tarta de calabaza.",
+   "en": "Turkey, stuffing and pumpkin purée. And pumpkin pie."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Qué rico! En mi casa, el relleno es de pan.",
+   "en": "Yummy! At my house, the stuffing is made with bread."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Quién compra el pavo?",
+   "en": "Who's buying the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo lo compré en la carnicería. Pesa cinco kilos.",
+   "en": "I bought it at the butcher's. It weighs five kilos."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Cinco kilos! Muy bien, Marcos.",
+   "en": "Five kilos! Very good, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Cinco kilos? Es muy grande. ¿Cabe en el horno?",
+   "en": "Five kilos? It's very big. Does it fit in the oven?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Cabe en mi horno. El tuyo es muy pequeño, cariño.",
+   "en": "It fits in my oven. Yours is very small, darling."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Abuela! Mi horno es normal. Es bonito.",
+   "en": "Grandma! My oven is normal. It's nice."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Tranquila. Vamos a cocinar aquí, en tu piso.",
+   "en": "Don't worry. We'll cook here, in your flat."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Bueno, vale. Pero yo traigo el postre.",
+   "en": "Well, OK. But I'll bring dessert."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Tú traes el postre? ¡Qué bien!",
+   "en": "You're bringing dessert? Great!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Yo pongo la mesa.",
+   "en": "OK. I'll set the table."
+  },
+  {
+   "t": "h",
+   "es": "El pavo en la bandeja",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lo he dejado en la cocina, en una bandeja grande.",
+   "en": "I left it in the kitchen, on a big tray."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Está bajo una toalla para descansar.",
+   "en": "It's under a towel, resting."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Descansar? El pavo no duerme, Marcos.",
+   "en": "Resting? A turkey doesn't sleep, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sí, duerme un poco. Así está más tierno.",
+   "en": "Yes, it sleeps a little. That way it's more tender."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Ah, vale. Es muy importante.",
+   "en": "Ah, OK. That's very important."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Voy a mirar.",
+   "en": "I'm going to look."
+  },
+  {
+   "t": "h",
+   "es": "La bandeja vacía",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Ay, no! La bandeja está vacía.",
+   "en": "Oh no! The tray is empty."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Solo hay una pluma dorada. ¿Qué es?",
+   "en": "There's only a golden feather. What is it?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Es una pluma del pavo! ¿Dónde está el pavo?",
+   "en": "It's a turkey feather! Where's the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿[[quien_lo_tiene|Quién lo tiene]]?",
+   "en": "Who has it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Voy a mirar en la nevera. Y en el balcón.",
+   "en": "I'll look in the fridge. And on the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "No está en la nevera. Es muy grande.",
+   "en": "It isn't in the fridge. It's very big."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y en el balcón tampoco. ¿Dónde está?",
+   "en": "And it isn't on the balcony either. Where is it?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Churro está en el sofá. Mira.",
+   "en": "Churro is on the sofa. Look."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Qué misterio, cariño. Yo no sé nada.",
+   "en": "What a mystery, darling. I don't know anything."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Qué misterio! Parece una película.",
+   "en": "What a mystery! It's like a film."
+  },
+  {
+   "t": "h",
+   "es": "Pistas",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, ¿tú has visto el pavo?",
+   "en": "Grandma, have you seen the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "No, cariño. Yo estoy aquí con el café.",
+   "en": "No, darling. I'm here with my coffee."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Marcos, ¿y tú qué has hecho?",
+   "en": "Marcos, and what have you done?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo compré el pavo y lo dejé. Nada más.",
+   "en": "I bought the turkey and left it. That's all."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hay una pluma, pero no hay pavo.",
+   "en": "There's a feather, but there's no turkey."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "[[tengo_una_idea|Tengo una idea]]. Tenemos que buscar pistas.",
+   "en": "I have an idea. We have to look for clues."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale. Yo miro en el salón.",
+   "en": "OK. I'll look in the living room."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y yo miro en la terraza.",
+   "en": "And I'll look on the terrace."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Son las seis. Tengo mucha hambre.",
+   "en": "It's six o'clock. I'm very hungry."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Yo también. Pero primero, las pistas.",
+   "en": "Me too. But first, the clues."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale. El misterio es muy grande.",
+   "en": "OK. The mystery is very big."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí. Y el pavo es muy, muy importante.",
+   "en": "Yes. And the turkey is very, very important."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Cariño, tranquilos. Todo va a salir bien.",
+   "en": "Darling, calm down. Everything is going to be fine."
+  },
+  {
+   "t": "h",
+   "es": "¿qué crees tú?",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tenemos dos pistas: una pluma y una bandeja vacía.",
+   "en": "We have two clues: a feather and an empty tray."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Y quién es?",
+   "en": "So who is it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Eso es. Vamos a ver las opciones.",
+   "en": "That's it. Let's look at the options."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hay dos posibilidades.",
+   "en": "There are two possibilities."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Opción A: Churro. Opción B: Marcos.",
+   "en": "Option A: Churro. Option B: Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué crees tú? Escribidlo en los comentarios.",
+   "en": "What do you think? Write it in the comments."
+  },
+  {
+   "t": "h",
+   "es": "Primer giro",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Churro! Tiene una pluma en la nariz.",
+   "en": "Churro! He has a feather on his nose."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "No. Churro estaba durmiendo en el sofá.",
+   "en": "No. Churro was sleeping on the sofa."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Churro, no. Otra vez: ¿Dónde está el pavo?",
+   "en": "OK. Not Churro. Again: where's the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Churro es un perro muy bueno, Lucía.",
+   "en": "Churro is a very good dog, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Lo sé, abuela. Pero tiene una pluma.",
+   "en": "I know, Grandma. But he has a feather."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Churro, ¿tú has comido el pavo?",
+   "en": "Churro, have you eaten the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Ves, Lucía. Churro dice que no.",
+   "en": "See, Lucía. Churro says no."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Churro es muy simpático, pero no es ladrón.",
+   "en": "OK. Churro is very sweet, but he isn't a thief."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hay que buscar más pistas.",
+   "en": "We need to look for more clues."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale. ¿Dónde buscamos ahora?",
+   "en": "OK. Where do we look now?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "En la cocina. Y en la terraza.",
+   "en": "In the kitchen. And on the terrace."
+  },
+  {
+   "t": "h",
+   "es": "Marcos bajo sospecha",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Marcos? ¿Te has comido el pavo?",
+   "en": "Marcos? Have you eaten the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡No! Tengo hambre, pero no.",
+   "en": "No! I'm hungry, but no."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es verdad. Estoy muy triste. Es mi pavo.",
+   "en": "It's true. I'm very sad. It's my turkey."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Lo sé, Marcos. Tenemos que encontrarlo.",
+   "en": "I know, Marcos. We have to find it."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. No es Marcos. Otra vez.",
+   "en": "OK. It isn't Marcos. Again."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Entonces, ¿quién lo tiene?",
+   "en": "So who has it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "[[huele_a_canela|Huele a canela]]. ¿Lo hueles tú?",
+   "en": "It smells of cinnamon. Can you smell it?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sí. Huele a canela y a pavo.",
+   "en": "Yes. It smells of cinnamon and turkey."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Viene de abajo. ¿Del piso de Abuela?",
+   "en": "It's coming from downstairs. From Grandma's flat?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Abuela Carmen? Ella dice que no sabe nada.",
+   "en": "Grandma Carmen? She says she doesn't know anything."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Eso es raro. Ella es muy buena cocinera.",
+   "en": "That's strange. She's a very good cook."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sí, es verdad. Su cocina es enorme.",
+   "en": "Yes, that's true. Her kitchen is huge."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Ay, qué drama! Yo quiero mi pavo.",
+   "en": "Oh, what a drama! I want my turkey."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tranquilo. Vamos a ver.",
+   "en": "Calm down. Let's go and see."
+  },
+  {
+   "t": "h",
+   "es": "Bajar",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "La abuela ya no está. Vamos a bajar. Tengo una idea.",
+   "en": "Grandma isn't here any more. Let's go down. I have an idea."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Marcos, lleva el café. Churro, ven con nosotros.",
+   "en": "Marcos, bring the coffee. Churro, come with us."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale. Y tú lleva las galletas.",
+   "en": "OK. And you bring the biscuits."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía, ¿y si el pavo está en el bar de Paco?",
+   "en": "Lucía, what if the turkey is at Paco's bar?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "No, Marcos. El bar no tiene horno para pavos.",
+   "en": "No, Marcos. The bar doesn't have an oven for turkeys."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Tienes razón. Vamos abajo.",
+   "en": "You're right. Let's go downstairs."
+  },
+  {
+   "t": "h",
+   "es": "Segundo giro: el secreto",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pasad, pasad, Lucía. Os espero.",
+   "en": "Come in, come in, Lucía. I've been waiting for you."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, ¿sabes dónde está el pavo?",
+   "en": "Grandma, do you know where the turkey is?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí, cariño. El pavo está conmigo.",
+   "en": "Yes, darling. The turkey is with me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y Marcos también lo sabe?",
+   "en": "And does Marcos know too?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Claro, cariño. Todo el barrio lo sabe.",
+   "en": "Of course, darling. The whole neighbourhood knows."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… tengo que decirte algo…",
+   "en": "Lucía… I have to tell you something…"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "La cena es en casa de Abuela Carmen.",
+   "en": "The dinner is at Grandma Carmen's house."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿En casa de Abuela? ¿Y por qué?",
+   "en": "At Grandma's? But why?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Mi horno es más grande. El [[pavo_esta_en_el_horno|pavo está en el horno]].",
+   "en": "My oven is bigger. The turkey is in the oven."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Es una sorpresa. Vienen todos los vecinos.",
+   "en": "It's a surprise. All the neighbours are coming."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Qué significa «vecinos»?",
+   "en": "What does \"vecinos\" mean?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Los vecinos viven cerca de ti. ¡[[que_sorpresa|Qué sorpresa]]!",
+   "en": "Neighbours are people who live near you. What a surprise!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Gracias, Abuela. Eres muy traviesa.",
+   "en": "Thank you, Grandma. You're very naughty."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Traviesa, sí. Pero con mucho amor.",
+   "en": "Naughty, yes. But with lots of love."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía, la cena es el jueves a las dos.",
+   "en": "Lucía, the dinner is on Thursday at two."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿A las dos? Es la hora de la comida.",
+   "en": "At two? That's lunchtime."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí, a las dos. Como en España.",
+   "en": "Yes, at two. Like in Spain."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Entonces, ¡a cocinar!",
+   "en": "OK. Then, let's cook!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, ¿y cuántas personas vienen?",
+   "en": "Grandma, how many people are coming?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Somos muchos. Veinte personas, más o menos.",
+   "en": "There are lots of us. About twenty people."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Veinte? ¡Mi pavo es de cinco kilos!",
+   "en": "Twenty? My turkey is five kilos!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Por eso necesito un horno grande, cariño.",
+   "en": "That's why I need a big oven, darling."
+  },
+  {
+   "t": "h",
+   "es": "Poner la mesa",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "De nada, cariño. Tú pones la mesa.",
+   "en": "You're welcome, darling. You set the table."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿El pavo está en el horno ya?",
+   "en": "Is the turkey in the oven already?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Todavía no. Necesita dos horas más.",
+   "en": "Not yet. It needs two more hours."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Entonces, ¡a poner la mesa!",
+   "en": "OK. Then let's set the table!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo pongo las copas. Tenemos vino y agua.",
+   "en": "I'll put out the glasses. We have wine and water."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y yo pongo los platos. Son muy bonitos.",
+   "en": "And I'll put out the plates. They're very pretty."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Qué significa «relleno», Abuela?",
+   "en": "What does \"relleno\" mean, Grandma?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Es pan con cebolla y mantequilla.",
+   "en": "It's bread with onion and butter."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué rico! Lo quiero probar.",
+   "en": "Yummy! I want to try it."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo quiero comer el pavo ya.",
+   "en": "I want to eat the turkey now."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Paciencia, Marcos. Primero, el horno.",
+   "en": "Patience, Marcos. First, the oven."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Muy bien. Después, la tarta de calabaza.",
+   "en": "Very good. Then, the pumpkin pie."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Me encanta la tarta de calabaza.",
+   "en": "I love pumpkin pie."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Abuela, ¿puedo ayudar con el puré?",
+   "en": "Grandma, can I help with the purée?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí, cariño. Tú haces el puré.",
+   "en": "Yes, darling. You make the purée."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y yo hago la salsa.",
+   "en": "And I'll make the sauce."
+  },
+  {
+   "t": "h",
+   "es": "Repite conmigo",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Ahora, repite conmigo. Vamos despacio.",
+   "en": "Now, repeat with me. Let's go slowly."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Dónde está el pavo?",
+   "en": "Where's the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "No está aquí.",
+   "en": "It isn't here."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "El pavo está en el horno.",
+   "en": "The turkey is in the oven."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Quién lo tiene?",
+   "en": "Who has it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Huele a canela.",
+   "en": "It smells of cinnamon."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tengo una idea.",
+   "en": "I have an idea."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué sorpresa!",
+   "en": "What a surprise!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Feliz Día de Acción de Gracias.",
+   "en": "Happy Thanksgiving."
+  },
+  {
+   "t": "h",
+   "es": "Mini quiz",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pregunta uno: ¿Dónde estaba el pavo?",
+   "en": "Question one: where was the turkey?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Estaba en la bandeja, en la cocina.",
+   "en": "It was on the tray, in the kitchen."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pregunta dos: ¿Qué encontró Lucía en la bandeja?",
+   "en": "Question two: what did Lucía find on the tray?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Una pluma dorada.",
+   "en": "A golden feather."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pregunta tres: ¿Quién tiene el pavo ahora?",
+   "en": "Question three: who has the turkey now?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela Carmen. Está en el horno.",
+   "en": "Grandma Carmen. It's in the oven."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Muy bien, Lucía! Lo sabes todo.",
+   "en": "Very good, Lucía! You know everything."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Gracias, Marcos. Es un buen misterio.",
+   "en": "Thanks, Marcos. It's a good mystery."
+  },
+  {
+   "t": "h",
+   "es": "Moraleja",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Mira, cariño. A veces, el misterio es solo amor.",
+   "en": "Look, darling. Sometimes, the mystery is just love."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "La familia es lo más importante. Y los vecinos también son familia.",
+   "en": "Family is the most important thing. And neighbours are family too."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tienes razón, Abuela. Gracias.",
+   "en": "You're right, Grandma. Thank you."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Gracias a todos. [[feliz_dia_de_accion_de_g|Feliz Día de Acción de Gracias]].",
+   "en": "Thank you, everyone. Happy Thanksgiving."
+  },
+  {
+   "t": "h",
+   "es": "Cierre y próximo misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hoy hemos aprendido mucho. Estoy muy contenta.",
+   "en": "Today we've learnt a lot. I'm very happy."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sí, y hemos aprendido la palabra «vecinos».",
+   "en": "Yes, and we've learnt the word \"vecinos\"."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Eso! Y también «pavo».",
+   "en": "That's right! And also \"pavo\"."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo también. Y tengo mucha hambre.",
+   "en": "Me too. And I'm very hungry."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Venid el jueves. Hay pavo para todos.",
+   "en": "Come on Thursday. There's turkey for everyone."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí, vamos todos. Ya tengo hambre.",
+   "en": "Yes, we're all going. I'm hungry already."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo llevo el vino. Y el pan.",
+   "en": "I'll bring the wine. And the bread."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Muy bien. Y no olvidéis el postre.",
+   "en": "Very good. And don't forget dessert."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué bonito! Gracias por todo, Abuela.",
+   "en": "How lovely! Thanks for everything, Grandma."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y tú, ¿quién tiene el pavo? Escribidlo en los comentarios.",
+   "en": "And you, who has the turkey? Write it in the comments."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Leemos todos vuestros comentarios.",
+   "en": "We read all your comments."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Suscribíos al canal, por favor.",
+   "en": "Please subscribe to the channel."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "El viernes que viene… alguien deja una nota.",
+   "en": "Next Friday… someone leaves a note."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "En mi buzón. ¿De quién es?",
+   "en": "In my letterbox. Who is it from?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Nos vemos el viernes! Un abrazo.",
+   "en": "See you on Friday! Big hug."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Hasta el viernes, vecinos!",
+   "en": "See you Friday, neighbours!"
+  },
+  {
+   "t": "v",
+   "es": "Frases clave"
+  }
+ ],
+ "words": {
+  "donde_esta_el_pavo": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Dónde está el pavo?",
+   "en": "Where's the turkey?",
+   "say": "¿Dónde está el pavo?",
+   "line": "¿Dónde está el pavo? ¡Estaba aquí!",
+   "lineEn": "Where's the turkey? It was here!"
+  },
+  "no_esta_aqui": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "No está aquí.",
+   "en": "It isn't here.",
+   "say": "No está aquí.",
+   "line": "Y también: «No está aquí».",
+   "lineEn": "And also: \"It isn't here.\""
+  },
+  "pavo_esta_en_el_horno": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "El pavo está en el horno.",
+   "en": "The turkey is in the oven.",
+   "say": "El pavo está en el horno.",
+   "line": "Mi horno es más grande. El pavo está en el horno.",
+   "lineEn": "My oven is bigger. The turkey is in the oven."
+  },
+  "quien_lo_tiene": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Quién lo tiene?",
+   "en": "Who has it?",
+   "say": "¿Quién lo tiene?",
+   "line": "¿Quién lo tiene?",
+   "lineEn": "Who has it?"
+  },
+  "huele_a_canela": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Huele a canela.",
+   "en": "It smells of cinnamon.",
+   "say": "Huele a canela.",
+   "line": "Huele a canela. ¿Lo hueles tú?",
+   "lineEn": "It smells of cinnamon. Can you smell it?"
+  },
+  "tengo_una_idea": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Tengo una idea.",
+   "en": "I have an idea.",
+   "say": "Tengo una idea.",
+   "line": "Tengo una idea. Tenemos que buscar pistas.",
+   "lineEn": "I have an idea. We have to look for clues."
+  },
+  "que_sorpresa": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¡Qué sorpresa!",
+   "en": "What a surprise!",
+   "say": "¡Qué sorpresa!",
+   "line": "Los vecinos viven cerca de ti. ¡Qué sorpresa!",
+   "lineEn": "Neighbours are people who live near you. What a surprise!"
+  },
+  "feliz_dia_de_accion_de_g": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Feliz Día de Acción de Gracias.",
+   "en": "Happy Thanksgiving.",
+   "say": "Feliz Día de Acción de Gracias.",
+   "line": "Gracias a todos. Feliz Día de Acción de Gracias.",
+   "lineEn": "Thank you, everyone. Happy Thanksgiving."
+  }
+ },
+ "grammar": [
+  {
+   "lvl": "Misterio",
+   "title": "Opción A u opción B",
+   "body": "Before the answer, the video asks: who did it? Read Part 1, make your guess, then read on."
+  },
+  {
+   "lvl": "Mini quiz",
+   "title": "Las preguntas del vídeo",
+   "body": "Pregunta uno: ¿Dónde estaba el pavo? <span class='pair'>Question one: where was the turkey?</span><br>Estaba en la bandeja, en la cocina. <span class='pair'>It was on the tray, in the kitchen.</span><br>Pregunta dos: ¿Qué encontró Lucía en la bandeja? <span class='pair'>Question two: what did Lucía find on the tray?</span><br>Una pluma dorada. <span class='pair'>A golden feather.</span><br>Pregunta tres: ¿Quién tiene el pavo ahora? <span class='pair'>Question three: who has the turkey now?</span><br>Abuela Carmen. Está en el horno. <span class='pair'>Grandma Carmen. It's in the oven.</span><br>¡Muy bien, Lucía! Lo sabes todo. <span class='pair'>Very good, Lucía! You know everything.</span><br>Gracias, Marcos. Es un buen misterio. <span class='pair'>Thanks, Marcos. It's a good mystery.</span>"
+  }
+ ],
+ "quiz": [
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «No está aquí.»?",
+   "o": [
+    "Happy Thanksgiving.",
+    "It isn't here.",
+    "Who has it?"
+   ],
+   "a": 1,
+   "tag": "No está aquí."
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «¡Qué sorpresa!»?",
+   "o": [
+    "What a surprise!",
+    "Happy Thanksgiving.",
+    "Who has it?"
+   ],
+   "a": 0,
+   "tag": "¡Qué sorpresa!"
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Tengo una idea.»?",
+   "o": [
+    "I have an idea.",
+    "It isn't here.",
+    "It smells of cinnamon."
+   ],
+   "a": 0,
+   "tag": "Tengo una idea."
+  }
+ ],
+ "next": {
+  "title": "Más conversaciones",
+  "teaser": "All the videos in this series.",
+  "url": "../"
+ }
+}

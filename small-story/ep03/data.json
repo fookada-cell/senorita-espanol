@@ -11,9 +11,9 @@
  "lineAudio": true,
  "lineLabel": "En la historia",
  "watch": {
-  "label": "Ver la lista en YouTube",
-  "url": "https://youtube.com/playlist?list=PLKwKE3jX8DWzjYAM_4OSd71BynvgZ9guG",
-  "videoId": ""
+  "label": "Ver la historia en YouTube",
+  "url": "https://youtu.be/prTkoY7aZ_Q",
+  "videoId": "prTkoY7aZ_Q"
  },
  "extraLinks": [
   {

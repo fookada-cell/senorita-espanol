@@ -1,0 +1,1239 @@
+{
+ "series": "Slow Spanish Conversations",
+ "seriesSlug": "slow",
+ "trackPrefix": "slow-turron-",
+ "episode": 1,
+ "pageTitle": "El turrón desaparecido",
+ "chapterTitle": "El turrón desaparecido",
+ "chipLabel": "Misterios de cada día",
+ "levels": "A1–A2",
+ "wordLabel": "frases clave",
+ "lineAudio": true,
+ "lineLabel": "En el vídeo",
+ "watch": {
+  "label": "Ver el vídeo en YouTube",
+  "url": "https://youtu.be/teSJO4mDoZg",
+  "videoId": "teSJO4mDoZg"
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "es": "Gancho",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡El [[turron_estaba_aqui|turrón! Estaba aquí]], en la mesa.",
+   "en": "The nougat! It was here, on the table."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿[[quien_se_lo_ha_comido|Quién se lo ha comido]]?",
+   "en": "Who ate it?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Yo no!",
+   "en": "Not me!"
+  },
+  {
+   "t": "h",
+   "es": "Promesa",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hoy vais a decir: «[[no_esta_aqui|No está aquí]]» y «¿Quién ha sido?»",
+   "en": "Today you'll say: \"It isn't here\" and \"Who did it?\""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… [[tengo_que_decirte_una_co|tengo que decirte una cosa]]…",
+   "en": "Lucía… I have to tell you something…"
+  },
+  {
+   "t": "h",
+   "es": "¡vamos!",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿Listos? ¡Vamos!",
+   "en": "Ready? Let's go!"
+  },
+  {
+   "t": "h",
+   "es": "Bienvenida",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Hola a todos! Bienvenidos a Misterios de cada día.",
+   "en": "Hi everyone! Welcome to Everyday Mysteries."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Hablamos despacio y claro.",
+   "en": "We speak slowly and clearly."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pero hay un detalle importante. Escuchad bien.",
+   "en": "But there's an important detail. Listen carefully."
+  },
+  {
+   "t": "h",
+   "es": "Parte 1 – el misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Es veinticinco de diciembre. Es Navidad.",
+   "en": "It's the twenty-fifth of December. It's Christmas."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hoy todos descansan. Nada de prisas.",
+   "en": "Today everyone rests. No rushing."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hoy no abren las tiendas. Todo está cerrado.",
+   "en": "The shops don't open today. Everything is closed."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Perfecto para mí. Solo sofá y turrón.",
+   "en": "Perfect for me. Just the sofa and nougat."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Marcos, tú siempre comes otra vez.",
+   "en": "Marcos, you're always eating again."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es Navidad. Es normal.",
+   "en": "It's Christmas. It's normal."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Anoche cenamos mucho. Hay sobras en la nevera.",
+   "en": "We had a big dinner last night. There are leftovers in the fridge."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Cordero y sopa de ajo. ¡Qué rica estaba!",
+   "en": "Lamb and garlic soup. It was delicious!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y después, turrón. Y más turrón.",
+   "en": "And afterwards, nougat. And more nougat."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y después, siesta. Sin ruido.",
+   "en": "And afterwards, a nap. No noise."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Perfecto. Yo duermo en el sofá.",
+   "en": "Perfect. I'll sleep on the sofa."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Otra vez el sofá? Eres un oso.",
+   "en": "The sofa again? You're a bear."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Un oso muy feliz.",
+   "en": "A very happy bear."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Voy a hacer un café. ¿Queréis?",
+   "en": "I'm going to make coffee. Do you want some?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Sí! Un café con leche, por favor.",
+   "en": "Yes! A white coffee, please."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y un trozo de turrón, por favor.",
+   "en": "And a piece of nougat, please."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Ah… el turrón. ¿Dónde está?",
+   "en": "OK. Oh… the nougat. Where is it?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Lucía, ¿dónde está mi turrón?",
+   "en": "Lucía, where's my nougat?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Estaba aquí, en la mesa. Ahora no está aquí.",
+   "en": "It was here, on the table. Now it isn't here."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Cómo que no está? Yo no he visto nada.",
+   "en": "What do you mean it isn't here? I haven't seen anything."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pues alguien lo ha comido. ¡Qué fuerte!",
+   "en": "Well, someone has eaten it. Unbelievable!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es el turrón de Jijona. El mejor.",
+   "en": "It's nougat from Jijona. The best."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Del mejor, para Navidad. Siempre.",
+   "en": "The best, for Christmas. Always."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y la caja? ¿Dónde está la caja bonita?",
+   "en": "And the box? Where's the pretty box?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ay, mi caja de Jijona. Muy bonita.",
+   "en": "Oh, my box from Jijona. Very pretty."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Con una foto de un pueblo. Muy bonito.",
+   "en": "With a photo of a village. Very pretty."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Un pueblo? ¿Qué pueblo?",
+   "en": "A village? Which village?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Jijona, cariño. Está en Alicante.",
+   "en": "Jijona, darling. It's in Alicante."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Soy la detective de la casa. Yo lo resuelvo.",
+   "en": "I'm the detective of the house. I'll solve it."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía, es un turrón, no un crimen.",
+   "en": "Lucía, it's nougat, not a crime."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Un crimen dulce.",
+   "en": "A sweet crime."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Pregunto a todos. Marcos, ¿dónde estabas?",
+   "en": "OK. I'll ask everyone. Marcos, where were you?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "En el sofá, con Churro. Viendo una película.",
+   "en": "On the sofa, with Churro. Watching a film."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿Otra vez esa película de Navidad?",
+   "en": "That Christmas film again?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es muy buena. Y muy larga.",
+   "en": "It's very good. And very long."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y tú, Abuela? ¿Dónde dormiste?",
+   "en": "And you, Grandma? Where did you sleep?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Yo duermo como un bebé, cariño.",
+   "en": "I sleep like a baby, darling."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y yo como un oso. Muy tranquilo.",
+   "en": "And I sleep like a bear. Very peacefully."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Mirad. Hay un papel dorado en el suelo.",
+   "en": "Look. There's a gold paper on the floor."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es papel de turrón. Muy dorado.",
+   "en": "It's nougat paper. Very golden."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y hay almendras en el balcón. ¡Qué raro!",
+   "en": "And there are almonds on the balcony. How strange!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Almendras en el balcón? Vamos a mirar.",
+   "en": "Almonds on the balcony? Let's go and look."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Churro, ¿tú has sido?",
+   "en": "Churro, was it you?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Churro tiene azúcar en la nariz. ¡Mira!",
+   "en": "Churro has sugar on his nose. Look!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ay, Churro, ¿qué has hecho?",
+   "en": "Oh, Churro, what have you done?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Churro no sabe abrir cajas. Es imposible.",
+   "en": "Churro can't open boxes. It's impossible."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Churro es muy listo. Mira sus ojos.",
+   "en": "Churro is very clever. Look at his eyes."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Churro, di la verdad. ¿Comiste turrón?",
+   "en": "Churro, tell the truth. Did you eat nougat?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "No habla, Lucía. Es un perro.",
+   "en": "He can't talk, Lucía. He's a dog."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pero mira su cara. Tiene culpa.",
+   "en": "But look at his face. He's guilty."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tiene cara de culpable, sí.",
+   "en": "He does look guilty, yes."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Cara de culpable no es prueba.",
+   "en": "A guilty face isn't proof."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pues para mí, es una prueba.",
+   "en": "Well, for me, it's proof."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Quizás. Pero el perro no come turrón. ¿O sí?",
+   "en": "Maybe. But dogs don't eat nougat. Or do they?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Opción A: Marcos. Opción B: Abuela Carmen.",
+   "en": "Option A: Marcos. Option B: Grandma Carmen."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué creéis vosotros? Escribidlo en los comentarios.",
+   "en": "What do you think? Write it in the comments."
+  },
+  {
+   "t": "h",
+   "es": "Parte 2 – primer giro",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Qué? ¿Yo?",
+   "en": "What? Me?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tienes almendras en la barba.",
+   "en": "You've got almonds in your beard."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Eso es del café. No he sido yo.",
+   "en": "That's from the coffee. It wasn't me."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Demasiado raro. Otra vez, Marcos.",
+   "en": "Too strange. Again, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale. No he sido yo.",
+   "en": "OK. It wasn't me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Seguro? Eres muy goloso.",
+   "en": "Are you sure? You've got a sweet tooth."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Un poco, sí. Pero no he sido yo.",
+   "en": "A bit, yes. But it wasn't me."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Demasiado raro. Otra vez, Lucía.",
+   "en": "Too strange. Again, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale, vale. Vamos a mirar la nevera.",
+   "en": "OK, OK. Let's look in the fridge."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "No hay turrón en la nevera. Lo siento.",
+   "en": "There's no nougat in the fridge. Sorry."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ay, Marcos, tú siempre tienes hambre.",
+   "en": "Oh, Marcos, you're always hungry."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Tengo hambre siempre. Es normal.",
+   "en": "I'm always hungry. It's normal."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, ¿tú comiste turrón esta mañana?",
+   "en": "Grandma, did you eat nougat this morning?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Yo no. Yo tengo muy buena memoria.",
+   "en": "Not me. I have a very good memory."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo tengo mala memoria. Y mucho sueño.",
+   "en": "I have a bad memory. And I'm very sleepy."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Anoche no dormiste bien?",
+   "en": "Didn't you sleep well last night?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Dormí poco. Hablé con el perro.",
+   "en": "I slept a little. I talked to the dog."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Ja! Qué raro eres, Marcos.",
+   "en": "Ha! You're so strange, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "El turrón de Jijona es el mejor. Es blando.",
+   "en": "Jijona nougat is the best. It's soft."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "No, el de Alicante es mejor. Es duro.",
+   "en": "No, the Alicante one is better. It's hard."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Pues yo quiero los dos. Ahora mismo.",
+   "en": "Well, I want both. Right now."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pues no hay. Alguien se lo ha comido.",
+   "en": "Well, there isn't any. Someone has eaten it."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vamos a pensar. ¿Quién come turrón?",
+   "en": "Let's think. Who eats nougat?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo. Abuela. Y el perro, quizás.",
+   "en": "Me. Grandma. And the dog, maybe."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y la persona más lista de Madrid: yo.",
+   "en": "And the cleverest person in Madrid: me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, eres muy divertida.",
+   "en": "Grandma, you're very funny."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Lo sé, cariño.",
+   "en": "I know, darling."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y ahora, una cosa importante. ¿Qué cenamos?",
+   "en": "And now, something important. What are we having for dinner?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Cenamos sopa, pescado y ensalada.",
+   "en": "We're having soup, fish and salad."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Pero es Navidad! Hay más turrón, ¿no?",
+   "en": "But it's Christmas! There's more nougat, isn't there?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hay turrón, pero ya no hay mucho.",
+   "en": "There's nougat, but not much any more."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Hay mucho turrón… en mi estómago.",
+   "en": "There's lots of nougat… in my stomach."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Ahora miramos el cubo de la basura.",
+   "en": "OK. Now let's look in the bin."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hay una caja de turrón… ¡vacía!",
+   "en": "There's a nougat box… empty!"
+  },
+  {
+   "t": "h",
+   "es": "Parte 3 – segundo giro y solución",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Pues vamos al Bar Paco. Paco ve todo.",
+   "en": "Then let's go to Bar Paco. Paco sees everything."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Está cerrado. Es Navidad, Lucía.",
+   "en": "It's closed. It's Christmas, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Ah, claro! Bar Paco cierra hoy.",
+   "en": "Oh, of course! Bar Paco is closed today."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Paco está en su pueblo con la familia.",
+   "en": "Paco is in his village with his family."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Entonces, ¿quién se llevó el turrón?",
+   "en": "So who took the nougat?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… tengo que decirte una cosa…",
+   "en": "Lucía… I have to tell you something…"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué pasa, Marcos?",
+   "en": "What's going on, Marcos?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Anoche comí dos trozos. Dos. Con café.",
+   "en": "Last night I ate two pieces. Two. With coffee."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Marcos! ¿Y el resto del turrón?",
+   "en": "Marcos! And the rest of the nougat?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Lo sabía! Pero no es todo.",
+   "en": "I knew it! But that's not all."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué quiere decir eso, Abuela?",
+   "en": "What does that mean, Grandma?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Esta mañana lo he llevado a casa de Pilar.",
+   "en": "This morning I took it to Pilar's house."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Pilar? ¿La vecina del piso de abajo?",
+   "en": "Pilar? The neighbour from the flat downstairs?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí. Ella vive sola en Navidad.",
+   "en": "Yes. She lives alone at Christmas."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué significa «sola»?",
+   "en": "What does \"sola\" mean?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sola significa sin nadie.",
+   "en": "alone"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pilar está sola hoy, en Navidad.",
+   "en": "Pilar is alone today, at Christmas."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué pena! ¿Y sus hijos?",
+   "en": "What a shame! And her children?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Viven en Barcelona. Hoy no vienen.",
+   "en": "They live in Barcelona. They aren't coming today."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Pilar es muy simpática. Siempre saluda.",
+   "en": "Pilar is very nice. She always says hello."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y siempre trae flores.",
+   "en": "And she always brings flowers."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y siempre trae turrón.",
+   "en": "And she always brings nougat."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Pilar tiene un gato y una planta enorme.",
+   "en": "Pilar has a cat and an enormous plant."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Su planta es más grande que el balcón.",
+   "en": "Her plant is bigger than the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo compro turrón para Pilar el año que viene.",
+   "en": "Next year I'll buy nougat for Pilar."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué buena idea! Yo también.",
+   "en": "What a good idea! Me too."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Eso es Navidad, chicos. Compartir.",
+   "en": "That's Christmas, guys. Sharing."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y yo llevo el café para Pilar.",
+   "en": "And I'll take the coffee for Pilar."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y yo llevo una tarjeta de Navidad.",
+   "en": "And I'll take a Christmas card."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Qué bonito! Dibujas muy bien, Lucía.",
+   "en": "How lovely! You draw really well, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Gracias, Abuela. Dibujo un árbol.",
+   "en": "Thank you, Grandma. I'm drawing a tree."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué bonito, Abuela! Vamos todos a verla.",
+   "en": "How lovely, Grandma! Let's all go and see her."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí. [[hoy_es_navidad|Hoy es Navidad]]. Nadie está solo.",
+   "en": "Yes. Today is Christmas. Nobody is alone."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y Churro solo tiene azúcar en la nariz.",
+   "en": "And Churro only has sugar on his nose."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Feliz Navidad, Pilar!",
+   "en": "Merry Christmas, Pilar!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ya está. Pilar tiene turrón y compañía.",
+   "en": "There we go. Pilar has nougat and company."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y nosotros, un poco de café.",
+   "en": "And we have a little coffee."
+  },
+  {
+   "t": "h",
+   "es": "Repite conmigo",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Ahora, repetid conmigo.",
+   "en": "Now, repeat with me."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale. Pero despacio, por favor.",
+   "en": "OK. But slowly, please."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡El turrón! Estaba aquí.",
+   "en": "The nougat! It was here."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Quién se lo ha comido?",
+   "en": "Who ate it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "No está aquí.",
+   "en": "It's not here."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Quién ha sido?",
+   "en": "Who did it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Yo no he sido.",
+   "en": "It wasn't me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tengo que decirte una cosa.",
+   "en": "I have to tell you something."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Pilar vive sola.",
+   "en": "Pilar lives alone."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hoy es Navidad.",
+   "en": "Today is Christmas."
+  },
+  {
+   "t": "h",
+   "es": "Mini quiz",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ahora, tres preguntas. ¡Atentos!",
+   "en": "Now, three questions. Pay attention!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Quién comió dos trozos de turrón?",
+   "en": "Who ate two pieces of nougat?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Marcos. Anoche, con café.",
+   "en": "Marcos. Last night, with coffee."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Dónde vive Pilar?",
+   "en": "Where does Pilar live?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "[[pilar_vive_sola|Pilar vive sola]], en el piso de abajo.",
+   "en": "Pilar lives alone, in the flat downstairs."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Muy bien! Eres muy listo, Marcos.",
+   "en": "Very good! You're very clever, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué día es hoy?",
+   "en": "What day is it today?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hoy es veinticinco de diciembre. Es Navidad.",
+   "en": "Today is the twenty-fifth of December. It's Christmas."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Muy bien! Ya sabéis todo.",
+   "en": "Very good! Now you know everything."
+  },
+  {
+   "t": "h",
+   "es": "La moraleja",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "A veces, el misterio es solo amor.",
+   "en": "Sometimes, the mystery is just love."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y un poco de turrón.",
+   "en": "And a little nougat."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y un poco de siesta, también.",
+   "en": "And a little nap, too."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Eso es lo mejor de Navidad.",
+   "en": "That's the best thing about Christmas."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y la próxima vez, compartimos el turrón.",
+   "en": "And next time, we share the nougat."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Con todos. Sin esconderlo.",
+   "en": "With everyone. Without hiding it."
+  },
+  {
+   "t": "h",
+   "es": "Cierre y próximo misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Gracias por ver Misterios de cada día.",
+   "en": "Thanks for watching Everyday Mysteries."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Leemos todos vuestros comentarios.",
+   "en": "We read all your comments."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Suscribíos al canal. ¡Hala!",
+   "en": "Subscribe to the channel. Come on!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y la semana que viene, más misterios.",
+   "en": "And next week, more mysteries."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí, y más turrón… ¡no! Menos turrón.",
+   "en": "Yes, and more nougat… no! Less nougat."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ja, ja. Menos turrón, Lucía.",
+   "en": "Ha ha. Less nougat, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y escribid la opción que creéis.",
+   "en": "And write the option you think."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y si tenéis turrón, compartidlo.",
+   "en": "And if you have nougat, share it."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "El viernes que viene… alguien deja una nota en el buzón.",
+   "en": "Next Friday… someone leaves a note in the letterbox."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿De quién es esa nota?",
+   "en": "Who is that note from?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Nos vemos el viernes! Un abrazo.",
+   "en": "See you on Friday! Big hug."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Feliz Navidad a todos!",
+   "en": "Merry Christmas, everyone!"
+  },
+  {
+   "t": "v",
+   "es": "Frases clave"
+  }
+ ],
+ "words": {
+  "turron_estaba_aqui": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¡El turrón! Estaba aquí.",
+   "en": "The nougat! It was here.",
+   "say": "¡El turrón! Estaba aquí.",
+   "line": "¡El turrón! Estaba aquí, en la mesa.",
+   "lineEn": "The nougat! It was here, on the table."
+  },
+  "quien_se_lo_ha_comido": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Quién se lo ha comido?",
+   "en": "Who ate it?",
+   "say": "¿Quién se lo ha comido?",
+   "line": "¿Quién se lo ha comido?",
+   "lineEn": "Who ate it?"
+  },
+  "no_esta_aqui": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "No está aquí.",
+   "en": "It's not here.",
+   "say": "No está aquí.",
+   "line": "Hoy vais a decir: «No está aquí» y «¿Quién ha sido?»",
+   "lineEn": "Today you'll say: \"It isn't here\" and \"Who did it?\""
+  },
+  "quien_ha_sido": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Quién ha sido?",
+   "en": "Who did it?",
+   "say": "¿Quién ha sido?"
+  },
+  "yo_no_he_sido": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Yo no he sido.",
+   "en": "It wasn't me.",
+   "say": "Yo no he sido."
+  },
+  "tengo_que_decirte_una_co": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Tengo que decirte una cosa.",
+   "en": "I have to tell you something.",
+   "say": "Tengo que decirte una cosa.",
+   "line": "Lucía… tengo que decirte una cosa…",
+   "lineEn": "Lucía… I have to tell you something…"
+  },
+  "pilar_vive_sola": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Pilar vive sola.",
+   "en": "Pilar lives alone.",
+   "say": "Pilar vive sola.",
+   "line": "Pilar vive sola, en el piso de abajo.",
+   "lineEn": "Pilar lives alone, in the flat downstairs."
+  },
+  "hoy_es_navidad": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Hoy es Navidad.",
+   "en": "Today is Christmas.",
+   "say": "Hoy es Navidad.",
+   "line": "Sí. Hoy es Navidad. Nadie está solo.",
+   "lineEn": "Yes. Today is Christmas. Nobody is alone."
+  }
+ },
+ "grammar": [
+  {
+   "lvl": "Misterio",
+   "title": "Opción A u opción B",
+   "body": "Before the answer, the video asks: who did it? Read Part 1, make your guess, then read on."
+  },
+  {
+   "lvl": "Mini quiz",
+   "title": "Las preguntas del vídeo",
+   "body": "Ahora, tres preguntas. ¡Atentos! <span class='pair'>Now, three questions. Pay attention!</span><br>¿Quién comió dos trozos de turrón? <span class='pair'>Who ate two pieces of nougat?</span><br>Marcos. Anoche, con café. <span class='pair'>Marcos. Last night, with coffee.</span><br>¿Dónde vive Pilar? <span class='pair'>Where does Pilar live?</span><br>Pilar vive sola, en el piso de abajo. <span class='pair'>Pilar lives alone, in the flat downstairs.</span><br>¡Muy bien! Eres muy listo, Marcos. <span class='pair'>Very good! You're very clever, Marcos.</span><br>¿Qué día es hoy? <span class='pair'>What day is it today?</span><br>Hoy es veinticinco de diciembre. Es Navidad. <span class='pair'>Today is the twenty-fifth of December. It's Christmas.</span><br>¡Muy bien! Ya sabéis todo. <span class='pair'>Very good! Now you know everything.</span>"
+  }
+ ],
+ "quiz": [
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Tengo que decirte una cosa.»?",
+   "o": [
+    "Who did it?",
+    "I have to tell you something.",
+    "Who ate it?"
+   ],
+   "a": 1,
+   "tag": "Tengo que decirte una cosa."
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Hoy es Navidad.»?",
+   "o": [
+    "Who did it?",
+    "Today is Christmas.",
+    "I have to tell you something."
+   ],
+   "a": 1,
+   "tag": "Hoy es Navidad."
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Pilar vive sola.»?",
+   "o": [
+    "Who did it?",
+    "It wasn't me.",
+    "Pilar lives alone."
+   ],
+   "a": 2,
+   "tag": "Pilar vive sola."
+  }
+ ],
+ "next": {
+  "title": "Más conversaciones",
+  "teaser": "All the videos in this series.",
+  "url": "../"
+ }
+}

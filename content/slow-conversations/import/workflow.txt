@@ -1,0 +1,88 @@
+# MP3 Workflow — "Misterios de cada día" (Señorita Christina Español)
+
+How the episode mp3s were made with ElevenLabs. Give this file to Claude in a new session and say:
+"Follow this workflow to make the mp3 for the attached script."
+
+## 1. What the user sends
+- A script `.txt` (es-ES, A1–A2), lines like `Lucía: texto…`
+- The output name, e.g. `12/30 las luces de Navidad (30 de diciembre).mp3`
+- Speed (default **0.7×**, the ElevenLabs minimum)
+
+## 2. Fixed settings
+| Character | ElevenLabs voice | Voice ID |
+|---|---|---|
+| Lucía | Valeria – Casual, Friendly and Chatty | `JddqVF50ZSIR7SRbJE6u` |
+| Marcos | Andrés | `uPc5TJmLHicJAPs7qpif` |
+| Abuela Carmen | Estela – Conversacional peninsular | `iuYybvSfclFoJ9ab2Im6` |
+| Paco (bar owner, when present) | Pablo Profesional | `dabBScGPxrhZRE621vIm` |
+| Christina (older episodes only) | Serene | `qqTINV9edzRuH2zqZGSV` |
+
+- Model: `eleven_multilingual_v2`
+- voice_settings: `stability 0.5, similarity_boost 0.75, speed 0.7` (same speed for every character unless told otherwise)
+- Generate as `mp3_44100_128` (Starter plan can't do 192 directly), final export **192 kbps mono 44.1 kHz**
+- Exception done once: 12/08 at 0.8×. 12/24 (first Nochebuena) had the 2nd "Repite conmigo" repeat slowed to 85% with ffmpeg `atempo=0.85` because the script's production note asked for it.
+
+## 3. Accounts / connections (via Composio MCP)
+- **ElevenLabs** connected through Composio. Two accounts:
+  - Account 1 `elevenlabs_selva-crine` (Starter, 30k/month, resets ~13th of month) — nearly empty in Nov 2026
+  - Account 2 `elevenlabs_hewn-yeard` alias `account2` (Starter, ~40k) — **current default**
+  - Free plan CANNOT use Voice Library voices via API (402). Account must be paid (Starter+).
+- **Google Drive** connected through Composio (needs full read/write scope — tick all boxes on Google consent).
+- Drive destination folder ID: `1IzRX7rSIwwzWFVrvs98VDSriPVJdJTUt`
+
+## 4. Script parsing rules
+- Speak only lines `Lucía:`, `Marcos:`, `Abuela Carmen:`, `Paco:` (strip optional `L12 ` prefixes).
+- Remove inline `[EN: …]`, `[SONIDO: …]` and any other `[…]` from spoken text.
+- `[PAUSA 5 s]` → 5 s of silence.
+- Section headers (`[0. GANCHO…]`, `[2. PARTE 1…]`, `=== ESCENA … ===`, `2. PARTE 1 – …`) → 1.2 s gap.
+- Skip: header/metadata lines, `[ESCENA n]`, `[TÍTULO EN PANTALLA]`, `[SONIDO]`, `[END SCREEN]`, everything after a `---` or second `=====` line (timing tables, subtitles, checklists).
+- New character without a voice → pick a spare es-ES voice, test it, tell the user.
+
+## 5. Audio assembly
+1. Generate each line separately: `POST /v1/text-to-speech/{voice_id}/with-timestamps` (JSON with `audio_base64`; the plain endpoint returns binary that the Composio proxy drops).
+2. Trim leading/trailing silence of each line (ffmpeg `silenceremove … areverse …`).
+3. Join: 0.3 s lead-in · **0.5 s** between lines · **1.2 s** at section changes · **5 s** at `[PAUSA 5 s]` · 1 s tail (5 s if the script ends with a PAUSA).
+4. `loudnorm=I=-16:TP=-1.5:LRA=11`, export mp3 192 kbps mono, ID3 title = name with `/`, artist = `Señorita Christina Español`.
+5. File name uses `-` instead of `/` (e.g. `12-30 …mp3`); title tag keeps `12/30`.
+6. Upload to Drive folder with `GOOGLEDRIVE_UPLOAD_FROM_URL` (stage the file with `upload_local_file` first). Download links from Composio expire in ~1 day — Drive is the permanent copy.
+
+## 6. Lessons learned (avoid repeats)
+- Composio workbench cells time out after ~60 s from the client side and background threads pause between calls → generate in **foreground batches of ~45 s, 3 parallel requests** (more → 429 rate limit).
+- The workbench sandbox resets often and wipes `/tmp` (and sometimes `/mnt/files`) → finish an episode in one go, upload to Drive immediately. Don't interrupt mid-episode (12/30 had to be redone).
+- Credits: an episode (~150–180 lines, ~5–6k chars) costs about **2,000–2,500** credits on the meter. Check `GET /v1/user/subscription` before starting.
+- If credits run out mid-episode: keep finished lines, finish later with another account.
+
+## 7. Episodes made (all in the Drive folder)
+| Date | File | Speed | Length |
+|---|---|---|---|
+| 11/26 | 11-26 Episodio 27 Misterios de Thanksgiving.mp3 | 0.7 | 11:01 |
+| 12/01 | 12-01 Misterios de Christmas Shopping.mp3 | 0.7 | 10:50 |
+| 12/08 | 12-08 La Inmaculada Concepción.mp3 | 0.8 | 9:42 |
+| 12/22 | 12-22 El Gordo lottery.mp3 | 0.7 | 9:12 |
+| 12/24 | 12-24 Nochebuena Christmas Eve dinner.mp3 | 0.7 (+slow repeats) | 8:57 |
+| 12/25 | 12-25 Navidad (Christmas Day) observance.mp3 | 0.7 | 10:45 |
+| 12/26 | 12-26 San Esteban holiday.mp3 | 0.7 | 11:03 |
+| 12/28 | 12-28 Día de los Santos Inocentes.mp3 | 0.7 | 9:43 |
+| 12/30 | 12-30 las luces de Navidad (30 de diciembre).mp3 | 0.7 (Paco = Pablo) | 9:52 |
+| 12/31 | 12-31 Nochebuena (Christmas Eve).mp3 | 0.7 | 9:50 |
+
+Note: the 12/31 script's story is set on Dec 24 (Nochebuena), not Nochevieja.
+
+## 8. Core code (run inside Composio REMOTE_WORKBENCH)
+```python
+# ev = list of ["s"] | ["p"] | ["l", idx, voice_id, text]  (built from the script by the rules above)
+import os,glob,base64,subprocess,wave,io,contextlib,time
+from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
+W='/tmp/w_job'; os.makedirs(W,exist_ok=True); SPEED=0.7
+def tts(x):
+    q=f"{W}/l{x[1]:03d}.mp3"
+    if os.path.exists(q) and os.path.getsize(q)>1000: return None
+    b={"text":x[3],"model_id":"eleven_multilingual_v2","voice_settings":{"stability":0.5,"similarity_boost":0.75,"speed":SPEED}}
+    r,e=proxy_execute('POST',f'/v1/text-to-speech/{x[2]}/with-timestamps','elevenlabs',query_params={"output_format":"mp3_44100_128"},body=b)
+    if e: return str(e)[:200]
+    open(q,'wb').write(base64.b64decode(r['audio_base64']))
+# run tts over all lines in ~45 s batches with ThreadPoolExecutor(3), repeat until all exist
+# then: ffmpeg trim each -> wav, join with gaps (0.5/1.2/5 s), loudnorm, libmp3lame 192k mono, ID3 title/artist
+# then: r,_=upload_local_file(final); run_composio_tool('GOOGLEDRIVE_UPLOAD_FROM_URL',{"source_url":r['s3_url'],"name":FILE,"mime_type":"audio/mpeg","parent_folder_id":"1IzRX7rSIwwzWFVrvs98VDSriPVJdJTUt"})
+# ffmpeg: pip install imageio-ffmpeg ; FF=imageio_ffmpeg.get_ffmpeg_exe()
+```

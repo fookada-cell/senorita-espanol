@@ -1,0 +1,1076 @@
+[
+{
+"sec": "GANCHO",
+"who": "Lucía",
+"es": "¿Dónde está el pavo? ¡Estaba aquí!",
+"en": ""
+},
+{
+"sec": "GANCHO",
+"who": "Marcos",
+"es": "¡Es para el jueves!",
+"en": ""
+},
+{
+"sec": "GANCHO",
+"who": "Lucía",
+"es": "¿Lo veis vosotros?",
+"en": ""
+},
+{
+"sec": "PROMESA",
+"who": "Marcos",
+"es": "Hoy vais a aprender a decir: «¿Dónde está el pavo?»",
+"en": ""
+},
+{
+"sec": "PROMESA",
+"who": "Lucía",
+"es": "Y también: «No está aquí».",
+"en": ""
+},
+{
+"sec": "PROMESA",
+"who": "Marcos",
+"es": "Lucía… tengo que decirte algo…",
+"en": ""
+},
+{
+"sec": "PROMESA",
+"who": "Lucía",
+"es": "¿Qué pasa? Hoy lo descubrimos.",
+"en": ""
+},
+{
+"sec": "¡VAMOS!",
+"who": "Lucía",
+"es": "¿Listos? ¡Vamos!",
+"en": ""
+},
+{
+"sec": "PRESENTACIÓN DEL BARRIO",
+"who": "Abuela Carmen",
+"es": "Hablamos despacio y claro, para todos.",
+"en": ""
+},
+{
+"sec": "PRESENTACIÓN DEL BARRIO",
+"who": "Abuela Carmen",
+"es": "Pero hay un detalle importante. Escuchad bien.",
+"en": ""
+},
+{
+"sec": "PRESENTACIÓN DEL BARRIO",
+"who": "Lucía",
+"es": "Estamos en mi piso, en Lavapiés. Es un barrio muy bonito.",
+"en": ""
+},
+{
+"sec": "PRESENTACIÓN DEL BARRIO",
+"who": "Marcos",
+"es": "Y hay mucho ruido por la noche.",
+"en": ""
+},
+{
+"sec": "PRESENTACIÓN DEL BARRIO",
+"who": "Lucía",
+"es": "Sí, pero me encanta. Tiene mucha vida.",
+"en": ""
+},
+{
+"sec": "PRESENTACIÓN DEL BARRIO",
+"who": "Abuela Carmen",
+"es": "Es el mejor barrio de Madrid, cariño.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Marcos",
+"es": "Este jueves hacemos una cena muy especial.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Lucía",
+"es": "¿Qué cena? ¿Es una fiesta?",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Marcos",
+"es": "Es el Día de Acción de Gracias. ¡Vamos a comer pavo!",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Lucía",
+"es": "¿Qué se come en el Día de Acción de Gracias?",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Marcos",
+"es": "Pavo, relleno y puré de calabaza. Y tarta de calabaza.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Abuela Carmen",
+"es": "¡Qué rico! En mi casa, el relleno es de pan.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Lucía",
+"es": "¿Quién compra el pavo?",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Marcos",
+"es": "Yo lo compré en la carnicería. Pesa cinco kilos.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Abuela Carmen",
+"es": "¡Cinco kilos! Muy bien, Marcos.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Lucía",
+"es": "¿Cinco kilos? Es muy grande. ¿Cabe en el horno?",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Abuela Carmen",
+"es": "Cabe en mi horno. El tuyo es muy pequeño, cariño.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Lucía",
+"es": "¡Abuela! Mi horno es normal. Es bonito.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Marcos",
+"es": "Tranquila. Vamos a cocinar aquí, en tu piso.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Abuela Carmen",
+"es": "Bueno, vale. Pero yo traigo el postre.",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Marcos",
+"es": "¿Tú traes el postre? ¡Qué bien!",
+"en": ""
+},
+{
+"sec": "EL PLAN",
+"who": "Lucía",
+"es": "Vale. Yo pongo la mesa.",
+"en": ""
+},
+{
+"sec": "EL PAVO EN LA BANDEJA",
+"who": "Marcos",
+"es": "Lo he dejado en la cocina, en una bandeja grande.",
+"en": ""
+},
+{
+"sec": "EL PAVO EN LA BANDEJA",
+"who": "Marcos",
+"es": "Está bajo una toalla para descansar.",
+"en": ""
+},
+{
+"sec": "EL PAVO EN LA BANDEJA",
+"who": "Lucía",
+"es": "¿Descansar? El pavo no duerme, Marcos.",
+"en": ""
+},
+{
+"sec": "EL PAVO EN LA BANDEJA",
+"who": "Marcos",
+"es": "Sí, duerme un poco. Así está más tierno.",
+"en": ""
+},
+{
+"sec": "EL PAVO EN LA BANDEJA",
+"who": "Lucía",
+"es": "Ah, vale. Es muy importante.",
+"en": ""
+},
+{
+"sec": "EL PAVO EN LA BANDEJA",
+"who": "Lucía",
+"es": "Voy a mirar.",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Lucía",
+"es": "¡Ay, no! La bandeja está vacía.",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Lucía",
+"es": "Solo hay una pluma dorada. ¿Qué es?",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Marcos",
+"es": "¡Es una pluma del pavo! ¿Dónde está el pavo?",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Lucía",
+"es": "¿Quién lo tiene?",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Lucía",
+"es": "Voy a mirar en la nevera. Y en el balcón.",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Marcos",
+"es": "No está en la nevera. Es muy grande.",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Lucía",
+"es": "Y en el balcón tampoco. ¿Dónde está?",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Abuela Carmen",
+"es": "Churro está en el sofá. Mira.",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Abuela Carmen",
+"es": "Qué misterio, cariño. Yo no sé nada.",
+"en": ""
+},
+{
+"sec": "LA BANDEJA VACÍA",
+"who": "Marcos",
+"es": "¡Qué misterio! Parece una película.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Lucía",
+"es": "Abuela, ¿tú has visto el pavo?",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Abuela Carmen",
+"es": "No, cariño. Yo estoy aquí con el café.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Lucía",
+"es": "Marcos, ¿y tú qué has hecho?",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Marcos",
+"es": "Yo compré el pavo y lo dejé. Nada más.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Lucía",
+"es": "Hay una pluma, pero no hay pavo.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Lucía",
+"es": "Tengo una idea. Tenemos que buscar pistas.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Marcos",
+"es": "Vale. Yo miro en el salón.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Abuela Carmen",
+"es": "Y yo miro en la terraza.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Marcos",
+"es": "Son las seis. Tengo mucha hambre.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Lucía",
+"es": "Yo también. Pero primero, las pistas.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Marcos",
+"es": "Vale. El misterio es muy grande.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Lucía",
+"es": "Sí. Y el pavo es muy, muy importante.",
+"en": ""
+},
+{
+"sec": "PISTAS",
+"who": "Abuela Carmen",
+"es": "Cariño, tranquilos. Todo va a salir bien.",
+"en": ""
+},
+{
+"sec": "¿QUÉ CREES TÚ?",
+"who": "Lucía",
+"es": "Tenemos dos pistas: una pluma y una bandeja vacía.",
+"en": ""
+},
+{
+"sec": "¿QUÉ CREES TÚ?",
+"who": "Marcos",
+"es": "¿Y quién es?",
+"en": ""
+},
+{
+"sec": "¿QUÉ CREES TÚ?",
+"who": "Lucía",
+"es": "Eso es. Vamos a ver las opciones.",
+"en": ""
+},
+{
+"sec": "¿QUÉ CREES TÚ?",
+"who": "Lucía",
+"es": "Hay dos posibilidades.",
+"en": ""
+},
+{
+"sec": "¿QUÉ CREES TÚ?",
+"who": "Lucía",
+"es": "Opción A: Churro. Opción B: Marcos.",
+"en": ""
+},
+{
+"sec": "¿QUÉ CREES TÚ?",
+"who": "Lucía",
+"es": "¿Qué crees tú? Escribidlo en los comentarios.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Lucía",
+"es": "¡Churro! Tiene una pluma en la nariz.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Marcos",
+"es": "No. Churro estaba durmiendo en el sofá.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Lucía",
+"es": "Vale. Churro, no. Otra vez: ¿Dónde está el pavo?",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Churro es un perro muy bueno, Lucía.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Lucía",
+"es": "Lo sé, abuela. Pero tiene una pluma.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Marcos",
+"es": "Churro, ¿tú has comido el pavo?",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Marcos",
+"es": "Ves, Lucía. Churro dice que no.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Lucía",
+"es": "Vale. Churro es muy simpático, pero no es ladrón.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Lucía",
+"es": "Hay que buscar más pistas.",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Marcos",
+"es": "Vale. ¿Dónde buscamos ahora?",
+"en": ""
+},
+{
+"sec": "PRIMER GIRO",
+"who": "Lucía",
+"es": "En la cocina. Y en la terraza.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "¿Marcos? ¿Te has comido el pavo?",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "¡No! Tengo hambre, pero no.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "Es verdad. Estoy muy triste. Es mi pavo.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "Lo sé, Marcos. Tenemos que encontrarlo.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "Vale. No es Marcos. Otra vez.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "Entonces, ¿quién lo tiene?",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "Huele a canela. ¿Lo hueles tú?",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "Sí. Huele a canela y a pavo.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "Viene de abajo. ¿Del piso de Abuela?",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "¿Abuela Carmen? Ella dice que no sabe nada.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "Eso es raro. Ella es muy buena cocinera.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "Sí, es verdad. Su cocina es enorme.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Marcos",
+"es": "¡Ay, qué drama! Yo quiero mi pavo.",
+"en": ""
+},
+{
+"sec": "MARCOS BAJO SOSPECHA",
+"who": "Lucía",
+"es": "Tranquilo. Vamos a ver.",
+"en": ""
+},
+{
+"sec": "BAJAR",
+"who": "Lucía",
+"es": "La abuela ya no está. Vamos a bajar. Tengo una idea.",
+"en": ""
+},
+{
+"sec": "BAJAR",
+"who": "Lucía",
+"es": "Marcos, lleva el café. Churro, ven con nosotros.",
+"en": ""
+},
+{
+"sec": "BAJAR",
+"who": "Marcos",
+"es": "Vale. Y tú lleva las galletas.",
+"en": ""
+},
+{
+"sec": "BAJAR",
+"who": "Marcos",
+"es": "Lucía, ¿y si el pavo está en el bar de Paco?",
+"en": ""
+},
+{
+"sec": "BAJAR",
+"who": "Lucía",
+"es": "No, Marcos. El bar no tiene horno para pavos.",
+"en": ""
+},
+{
+"sec": "BAJAR",
+"who": "Marcos",
+"es": "Tienes razón. Vamos abajo.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Pasad, pasad, Lucía. Os espero.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "Abuela, ¿sabes dónde está el pavo?",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Sí, cariño. El pavo está conmigo.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "¿Y Marcos también lo sabe?",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Claro, cariño. Todo el barrio lo sabe.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Marcos",
+"es": "Lucía… tengo que decirte algo…",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Marcos",
+"es": "La cena es en casa de Abuela Carmen.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "¿En casa de Abuela? ¿Y por qué?",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Mi horno es más grande. El pavo está en el horno.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Es una sorpresa. Vienen todos los vecinos.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Marcos",
+"es": "¿Qué significa «vecinos»?",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "Los vecinos viven cerca de ti. ¡Qué sorpresa!",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "Gracias, Abuela. Eres muy traviesa.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Traviesa, sí. Pero con mucho amor.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Marcos",
+"es": "Lucía, la cena es el jueves a las dos.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "¿A las dos? Es la hora de la comida.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Sí, a las dos. Como en España.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "Vale. Entonces, ¡a cocinar!",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Lucía",
+"es": "Abuela, ¿y cuántas personas vienen?",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Somos muchos. Veinte personas, más o menos.",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Marcos",
+"es": "¿Veinte? ¡Mi pavo es de cinco kilos!",
+"en": ""
+},
+{
+"sec": "SEGUNDO GIRO: EL SECRETO",
+"who": "Abuela Carmen",
+"es": "Por eso necesito un horno grande, cariño.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Abuela Carmen",
+"es": "De nada, cariño. Tú pones la mesa.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Marcos",
+"es": "¿El pavo está en el horno ya?",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Abuela Carmen",
+"es": "Todavía no. Necesita dos horas más.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Lucía",
+"es": "Vale. Entonces, ¡a poner la mesa!",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Marcos",
+"es": "Yo pongo las copas. Tenemos vino y agua.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Lucía",
+"es": "Y yo pongo los platos. Son muy bonitos.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Marcos",
+"es": "¿Qué significa «relleno», Abuela?",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Abuela Carmen",
+"es": "Es pan con cebolla y mantequilla.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Lucía",
+"es": "¡Qué rico! Lo quiero probar.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Marcos",
+"es": "Yo quiero comer el pavo ya.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Abuela Carmen",
+"es": "Paciencia, Marcos. Primero, el horno.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Abuela Carmen",
+"es": "Muy bien. Después, la tarta de calabaza.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Lucía",
+"es": "Me encanta la tarta de calabaza.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Marcos",
+"es": "Abuela, ¿puedo ayudar con el puré?",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Abuela Carmen",
+"es": "Sí, cariño. Tú haces el puré.",
+"en": ""
+},
+{
+"sec": "PONER LA MESA",
+"who": "Lucía",
+"es": "Y yo hago la salsa.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "Ahora, repite conmigo. Vamos despacio.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "¿Dónde está el pavo?",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "¿Dón-de… es-tá… el… pa-vo?",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "No está aquí.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "No… es-tá… a-quí.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "El pavo está en el horno.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "El… pa-vo… es-tá… en… el… ho-rno.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "¿Quién lo tiene?",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "¿Quién… lo… tie-ne?",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "Huele a canela.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "Hue-le… a… ca-ne-la.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "Tengo una idea.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "Ten-go… u-na… i-de-a.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "¡Qué sorpresa!",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "¡Qué… sor-pre-sa!",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Lucía",
+"es": "Feliz Día de Acción de Gracias.",
+"en": ""
+},
+{
+"sec": "REPITE CONMIGO",
+"who": "Marcos",
+"es": "Fe-liz… Día… de… Ac-ción… de… Gra-cias.",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Marcos",
+"es": "Pregunta uno: ¿Dónde estaba el pavo?",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Lucía",
+"es": "Estaba en la bandeja, en la cocina.",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Marcos",
+"es": "Pregunta dos: ¿Qué encontró Lucía en la bandeja?",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Lucía",
+"es": "Una pluma dorada.",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Marcos",
+"es": "Pregunta tres: ¿Quién tiene el pavo ahora?",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Lucía",
+"es": "Abuela Carmen. Está en el horno.",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Marcos",
+"es": "¡Muy bien, Lucía! Lo sabes todo.",
+"en": ""
+},
+{
+"sec": "MINI QUIZ",
+"who": "Lucía",
+"es": "Gracias, Marcos. Es un buen misterio.",
+"en": ""
+},
+{
+"sec": "MORALEJA",
+"who": "Abuela Carmen",
+"es": "Mira, cariño. A veces, el misterio es solo amor.",
+"en": ""
+},
+{
+"sec": "MORALEJA",
+"who": "Abuela Carmen",
+"es": "La familia es lo más importante. Y los vecinos también son familia.",
+"en": ""
+},
+{
+"sec": "MORALEJA",
+"who": "Lucía",
+"es": "Tienes razón, Abuela. Gracias.",
+"en": ""
+},
+{
+"sec": "MORALEJA",
+"who": "Abuela Carmen",
+"es": "Gracias a todos. Feliz Día de Acción de Gracias.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Hoy hemos aprendido mucho. Estoy muy contenta.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "Sí, y hemos aprendido la palabra «vecinos».",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "¡Eso! Y también «pavo».",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "Yo también. Y tengo mucha hambre.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Abuela Carmen",
+"es": "Venid el jueves. Hay pavo para todos.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Sí, vamos todos. Ya tengo hambre.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "Yo llevo el vino. Y el pan.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Abuela Carmen",
+"es": "Muy bien. Y no olvidéis el postre.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "¡Qué bonito! Gracias por todo, Abuela.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Y tú, ¿quién tiene el pavo? Escribidlo en los comentarios.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "Leemos todos vuestros comentarios.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Suscribíos al canal, por favor.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "El viernes que viene… alguien deja una nota.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "En mi buzón. ¿De quién es?",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "¡Nos vemos el viernes! Un abrazo.",
+"en": ""
+},
+{
+"sec": "CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "¡Hasta el viernes, vecinos!",
+"en": ""
+}
+]

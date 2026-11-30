@@ -11,9 +11,9 @@
  "lineAudio": true,
  "lineLabel": "En la conversación",
  "watch": {
-  "label": "Ver la lista en YouTube",
-  "url": "https://youtube.com/playlist?list=PLKwKE3jX8DWzjYAM_4OSd71BynvgZ9guG",
-  "videoId": ""
+  "label": "Ver las conversaciones en YouTube",
+  "url": "https://youtu.be/0zjMf9TcdeA",
+  "videoId": "0zjMf9TcdeA"
  },
  "extraLinks": [
   {

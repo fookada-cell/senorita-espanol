@@ -1,0 +1,927 @@
+{
+ "series": "Slow Spanish Conversations",
+ "seriesSlug": "slow",
+ "trackPrefix": "slow-uvas-",
+ "episode": 1,
+ "pageTitle": "¿Y las uvas?",
+ "chapterTitle": "¿Y las uvas?",
+ "chipLabel": "Misterios de cada día",
+ "levels": "A1–A2",
+ "wordLabel": "frases clave",
+ "lineAudio": true,
+ "lineLabel": "En el vídeo",
+ "watch": {
+  "label": "Ver el vídeo en YouTube",
+  "url": "https://youtu.be/g0ZmY9r0hwU",
+  "videoId": "g0ZmY9r0hwU"
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "es": "El misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿[[y_las_uvas|Y las uvas]]? ¡Solo queda una uva!",
+   "en": "And the grapes? There's only one grape left!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Cómo? ¡Esta noche son las campanadas!",
+   "en": "What? Tonight is the New Year's chimes!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hoy vais a aprender a decir: «¿Y las uvas?».",
+   "en": "Today you'll learn to say: \"And the grapes?\""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y también: «¡[[que_mala_suerte|Qué mala suerte]]!».",
+   "en": "And also: \"What bad luck!\""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… [[tengo_que_decirte_una_co|tengo que decirte una cosa]].",
+   "en": "Lucía… I have to tell you something."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Listos? ¡Vamos!",
+   "en": "Ready? Let's go!"
+  },
+  {
+   "t": "h",
+   "es": "Bienvenida",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Hola a todos! Bienvenidos a Misterios de cada día.",
+   "en": "Hi everyone! Welcome to Everyday Mysteries."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Hoy hablamos despacio y claro.",
+   "en": "Today we speak slowly and clearly."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Pero hay un detalle importante. Escuchad bien.",
+   "en": "But there's an important detail. Listen carefully."
+  },
+  {
+   "t": "h",
+   "es": "Parte 1 – El misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Hoy es treinta y uno de diciembre. Es Nochevieja.",
+   "en": "Today is the thirty-first of December. It's New Year's Eve."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Esta noche cenamos en casa y vemos las campanadas en la tele.",
+   "en": "Tonight we have dinner at home and watch the chimes on TV."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "En España, a las doce, comemos doce uvas.",
+   "en": "In Spain, at midnight, we eat twelve grapes."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Una [[uva_con_cada_campanada|uva con cada campanada]]. ¡Es muy rápido!",
+   "en": "One grape with each chime. It's very fast!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Si comes las doce uvas, tienes un año de buena suerte.",
+   "en": "If you eat all twelve grapes, you have a year of good luck."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo nunca termino a tiempo. Siempre me quedan tres uvas.",
+   "en": "I never finish in time. I always have three grapes left."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Por eso tienes mala suerte, Marcos.",
+   "en": "That's why you have bad luck, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Esta mañana he comprado las uvas en el mercado.",
+   "en": "This morning I bought the grapes at the market."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Treinta y seis uvas: doce para cada uno.",
+   "en": "Thirty-six grapes: twelve for each of us."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Muy bien. Yo las lavo y las pongo en el plato azul.",
+   "en": "Very good. I'll wash them and put them on the blue plate."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Y dónde está el plato azul?",
+   "en": "And where is the blue plate?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "En el salón, al lado de la ventana.",
+   "en": "In the living room, next to the window."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Voy a ver las uvas… ¿Y las uvas?",
+   "en": "I'm going to check the grapes… And the grapes?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡El plato está vacío! Solo queda una uva.",
+   "en": "The plate is empty! There's only one grape left."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Cómo que está vacío? ¡Qué mala suerte!",
+   "en": "What do you mean, empty? What bad luck!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Imposible. Las he lavado a las cuatro.",
+   "en": "Impossible. I washed them at four o'clock."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y ahora son las cinco y media.",
+   "en": "And now it's half past five."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Mirad, Churro está en el sofá. Está dormido.",
+   "en": "Look, Churro is on the sofa. He's asleep."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Churro no come uvas. Las uvas son malas para los perros.",
+   "en": "Churro doesn't eat grapes. Grapes are bad for dogs."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es verdad. Churro es inocente.",
+   "en": "That's true. Churro is innocent."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Hay que investigar. Primero miramos. Después pensamos.",
+   "en": "OK. We have to investigate. First we look. Then we think."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo soy el detective. Tengo una lupa.",
+   "en": "I'm the detective. I have a magnifying glass."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Y yo tengo mi cuaderno.",
+   "en": "And I have my notebook."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vamos al patio. La ventana del salón está abierta.",
+   "en": "Let's go to the courtyard. The living-room window is open."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Mira, Lucía. Aquí hay una uva en el suelo.",
+   "en": "Look, Lucía. There's a grape here on the ground."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Una uva verde, debajo del naranjo. Es una pista.",
+   "en": "A green grape, under the orange tree. It's a clue."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y aquí hay otra. ¡Qué raro!",
+   "en": "And here's another one. How strange!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Lo escribo en el cuaderno: dos uvas en el patio.",
+   "en": "I'll write it in my notebook: two grapes in the courtyard."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Quién lleva uvas al patio?",
+   "en": "Who takes grapes to the courtyard?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Alguien con prisa. Y con mucha hambre.",
+   "en": "Someone in a hurry. And very hungry."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿Y qué habéis encontrado, detectives?",
+   "en": "So what have you found, detectives?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Dos uvas en el patio, abuela.",
+   "en": "Two grapes in the courtyard, Grandma."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y la mesa está mojada. Hay agua.",
+   "en": "And the table is wet. There's water."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Claro, porque he lavado las uvas.",
+   "en": "Of course, because I washed the grapes."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y este cuenco pequeño? ¿Para qué es?",
+   "en": "And this little bowl? What's it for?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Es para las pepitas. Nada más.",
+   "en": "It's for the pips. That's all."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, ¿por qué hablas tan rápido?",
+   "en": "Grandma, why are you talking so fast?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Yo siempre hablo rápido. Es mi estilo.",
+   "en": "I always talk fast. It's my style."
+  },
+  {
+   "t": "h",
+   "es": "¿Qué crees tú?",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Vamos a pensar con calma.",
+   "en": "OK. Let's think calmly."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Opción A: Marcos. Opción B: alguien de fuera.",
+   "en": "Option A: Marcos. Option B: someone from outside."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué creéis vosotros? Escribid vuestra respuesta en los comentarios.",
+   "en": "What do you think? Write your answer in the comments."
+  },
+  {
+   "t": "h",
+   "es": "Parte 2 – Primer giro",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Marcos, mírame. Tienes la boca morada.",
+   "en": "Marcos, look at me. Your mouth is purple."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Morada? No, no. Es el café.",
+   "en": "Purple? No, no. It's the coffee."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "El café no es morado, Marcos.",
+   "en": "Coffee isn't purple, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Marcos, ¿has comido uvas?",
+   "en": "Marcos, have you eaten grapes?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "[[yo_no_he_sido|Yo no he sido]].",
+   "en": "It wasn't me."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Demasiado rápido, Marcos. Muy sospechoso.",
+   "en": "Too fast, Marcos. Very suspicious."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale, vale. Tengo que decirte una cosa, Lucía.",
+   "en": "OK, OK. I have to tell you something, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "He comido tres uvas. Solo tres. Lo siento.",
+   "en": "I ate three grapes. Only three. I'm sorry."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Tres? Pero faltan treinta y cinco uvas.",
+   "en": "Three? But thirty-five grapes are missing."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Treinta y cinco no! Solo tres, de verdad.",
+   "en": "Not thirty-five! Only three, really."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y las uvas son verdes, Marcos. Tu boca está morada.",
+   "en": "And the grapes are green, Marcos. Your mouth is purple."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Ah… El morado es del vino tinto de la comida.",
+   "en": "Ah… The purple is from the red wine at lunch."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Entonces Marcos no es el gran culpable.",
+   "en": "So Marcos isn't the big culprit."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Un culpable pequeño. Muy pequeño.",
+   "en": "A small culprit. Very small."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale. Hago una lista de sospechosos.",
+   "en": "OK. I'm making a list of suspects."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Uno: Marcos. Solo tres uvas.",
+   "en": "One: Marcos. Only three grapes."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Dos: Churro. Inocente. Está dormido.",
+   "en": "Two: Churro. Innocent. He's asleep."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Tres: ¿alguien de fuera?",
+   "en": "Three: someone from outside?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "La ventana del salón está abierta, Lucía.",
+   "en": "The living-room window is open, Lucía."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Entonces, alguien entra por la ventana. ¿Pero quién?",
+   "en": "So someone comes in through the window. But who?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Escuchad. ¿Oís eso? Pío, pío.",
+   "en": "Listen. Do you hear that? Tweet, tweet."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Viene del balcón.",
+   "en": "It's coming from the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Mirad! Un gorrión. ¡Está comiendo una uva!",
+   "en": "Look! A sparrow. It's eating a grape!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Y hay más gorriones en el tejado!",
+   "en": "And there are more sparrows on the roof!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Los pájaros entran y salen por el balcón.",
+   "en": "The birds come in and out through the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Los gorriones son los ladrones de uvas!",
+   "en": "The sparrows are the grape thieves!"
+  },
+  {
+   "t": "h",
+   "es": "Parte 3 – Segundo giro y solución",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Lucía… yo también tengo que decirte una cosa.",
+   "en": "Lucía… I have to tell you something too."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué pasa, abuela?",
+   "en": "What's wrong, Grandma?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Después de lavar las uvas, he puesto el plato en el balcón.",
+   "en": "After washing the grapes, I put the plate on the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Quería las uvas fresquitas para esta noche.",
+   "en": "I wanted the grapes nice and cool for tonight."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Abuela! ¿En el balcón, con los pájaros?",
+   "en": "Grandma! On the balcony, with the birds?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ya lo sé. ¡Qué mala suerte!",
+   "en": "I know. What bad luck!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Entonces la culpable eres tú, abuela.",
+   "en": "So you're the culprit, Grandma."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí, soy culpable. Pero los gorriones también celebran la Nochevieja.",
+   "en": "Yes, I'm guilty. But the sparrows celebrate New Year's Eve too."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y las dos uvas del patio?",
+   "en": "And the two grapes in the courtyard?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Los gorriones vuelan con las uvas, y algunas caen.",
+   "en": "The sparrows fly off with the grapes, and some fall."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Todo tiene sentido. ¡[[misterio_resuelto|Misterio resuelto]]!",
+   "en": "It all makes sense. Mystery solved!"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sí, pero ahora no tenemos uvas para las campanadas.",
+   "en": "Yes, but now we don't have grapes for the chimes."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Son las seis. El mercado cierra a las siete.",
+   "en": "It's six o'clock. The market closes at seven."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Vamos rápido al mercado!",
+   "en": "Let's go to the market, quickly!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Buenas tardes. Un [[kilo_de_uvas_por_favor|kilo de uvas, por favor]].",
+   "en": "Good afternoon. A kilo of grapes, please."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Mejor dos kilos. Por si hay más gorriones.",
+   "en": "Better make it two kilos. In case there are more sparrows."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y esta vez, las uvas se quedan dentro de casa.",
+   "en": "And this time, the grapes stay inside the house."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Ya estamos en casa. Treinta y seis uvas en el plato azul.",
+   "en": "We're home now. Thirty-six grapes on the blue plate."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y el plato está en la mesa, lejos del balcón.",
+   "en": "And the plate is on the table, far from the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y la ventana está cerrada.",
+   "en": "And the window is closed."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Faltan cinco minutos para las campanadas.",
+   "en": "Five minutes to go until the chimes."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Esta vez voy a comer las doce uvas a tiempo.",
+   "en": "This time I'm going to eat all twelve grapes in time."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡[[feliz_ano_nuevo|Feliz Año Nuevo]], familia!",
+   "en": "Happy New Year, family!"
+  },
+  {
+   "t": "h",
+   "es": "Repite conmigo",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ahora, repetid conmigo.",
+   "en": "Now, repeat after me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y las uvas?",
+   "en": "And the grapes?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Qué mala suerte!",
+   "en": "What bad luck!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Yo no he sido.",
+   "en": "It wasn't me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tengo que decirte una cosa.",
+   "en": "I have to tell you something."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Una uva con cada campanada.",
+   "en": "One grape with each chime."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Un kilo de uvas, por favor.",
+   "en": "A kilo of grapes, please."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Misterio resuelto!",
+   "en": "Mystery solved!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Feliz Año Nuevo!",
+   "en": "Happy New Year!"
+  },
+  {
+   "t": "h",
+   "es": "Mini quiz",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Ahora, un quiz. ¿Cuántas uvas come cada persona en Nochevieja?",
+   "en": "Now, a quiz. How many grapes does each person eat on New Year's Eve?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Doce uvas.",
+   "en": "Twelve grapes."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Dónde pone la abuela las uvas?",
+   "en": "Where does Grandma put the grapes?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "En el balcón.",
+   "en": "On the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Quién se come las uvas?",
+   "en": "Who eats the grapes?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Los gorriones. ¡Y Marcos, tres!",
+   "en": "The sparrows. And Marcos, three!"
+  },
+  {
+   "t": "h",
+   "es": "Moraleja y cierre",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "A veces, el culpable tiene alas.",
+   "en": "Sometimes, the culprit has wings."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y un pequeño error puede ser una aventura en familia.",
+   "en": "And a small mistake can be a family adventure."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y una visita al mercado en Nochevieja.",
+   "en": "And a trip to the market on New Year's Eve."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Gracias por escuchar. Leo todos vuestros comentarios.",
+   "en": "Thanks for listening. I read all your comments."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Opción A: Marcos. Opción B: alguien de fuera. ¿Qué creíais vosotros?",
+   "en": "Option A: Marcos. Option B: someone from outside. What did you think?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Suscribíos al canal, por favor.",
+   "en": "Please subscribe to the channel."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y el año que viene, más misterios.",
+   "en": "And next year, more mysteries."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Nos vemos el viernes! ¡Feliz Año Nuevo! Un abrazo.",
+   "en": "See you on Friday! Happy New Year! A big hug."
+  },
+  {
+   "t": "v",
+   "es": "Frases clave"
+  }
+ ],
+ "words": {
+  "y_las_uvas": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Y las uvas?",
+   "en": "And the grapes?",
+   "say": "¿Y las uvas?",
+   "line": "¿Y las uvas? ¡Solo queda una uva!",
+   "lineEn": "And the grapes? There's only one grape left!"
+  },
+  "que_mala_suerte": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¡Qué mala suerte!",
+   "en": "What bad luck!",
+   "say": "¡Qué mala suerte!",
+   "line": "Y también: «¡Qué mala suerte!».",
+   "lineEn": "And also: \"What bad luck!\""
+  },
+  "yo_no_he_sido": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Yo no he sido.",
+   "en": "It wasn't me.",
+   "say": "Yo no he sido.",
+   "line": "Yo no he sido.",
+   "lineEn": "It wasn't me."
+  },
+  "tengo_que_decirte_una_co": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Tengo que decirte una cosa.",
+   "en": "I have to tell you something.",
+   "say": "Tengo que decirte una cosa.",
+   "line": "Lucía… tengo que decirte una cosa.",
+   "lineEn": "Lucía… I have to tell you something."
+  },
+  "uva_con_cada_campanada": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Una uva con cada campanada.",
+   "en": "One grape with each chime.",
+   "say": "Una uva con cada campanada.",
+   "line": "Una uva con cada campanada. ¡Es muy rápido!",
+   "lineEn": "One grape with each chime. It's very fast!"
+  },
+  "kilo_de_uvas_por_favor": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Un kilo de uvas, por favor.",
+   "en": "A kilo of grapes, please.",
+   "say": "Un kilo de uvas, por favor.",
+   "line": "Buenas tardes. Un kilo de uvas, por favor.",
+   "lineEn": "Good afternoon. A kilo of grapes, please."
+  },
+  "misterio_resuelto": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¡Misterio resuelto!",
+   "en": "Mystery solved!",
+   "say": "¡Misterio resuelto!",
+   "line": "Todo tiene sentido. ¡Misterio resuelto!",
+   "lineEn": "It all makes sense. Mystery solved!"
+  },
+  "feliz_ano_nuevo": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¡Feliz Año Nuevo!",
+   "en": "Happy New Year!",
+   "say": "¡Feliz Año Nuevo!",
+   "line": "¡Feliz Año Nuevo, familia!",
+   "lineEn": "Happy New Year, family!"
+  }
+ },
+ "grammar": [
+  {
+   "lvl": "Misterio",
+   "title": "Opción A u opción B",
+   "body": "Before the answer, the video asks: who did it? Read Part 1, make your guess, then read on."
+  },
+  {
+   "lvl": "Mini quiz",
+   "title": "Las preguntas del vídeo",
+   "body": "Ahora, un quiz. ¿Cuántas uvas come cada persona en Nochevieja? <span class='pair'>Now, a quiz. How many grapes does each person eat on New Year's Eve?</span><br>Doce uvas. <span class='pair'>Twelve grapes.</span><br>¿Dónde pone la abuela las uvas? <span class='pair'>Where does Grandma put the grapes?</span><br>En el balcón. <span class='pair'>On the balcony.</span><br>¿Quién se come las uvas? <span class='pair'>Who eats the grapes?</span><br>Los gorriones. ¡Y Marcos, tres! <span class='pair'>The sparrows. And Marcos, three!</span>"
+  }
+ ],
+ "quiz": [
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «¡Qué mala suerte!»?",
+   "o": [
+    "A kilo of grapes, please.",
+    "What bad luck!",
+    "One grape with each chime."
+   ],
+   "a": 1,
+   "tag": "¡Qué mala suerte!"
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «¡Misterio resuelto!»?",
+   "o": [
+    "Mystery solved!",
+    "A kilo of grapes, please.",
+    "What bad luck!"
+   ],
+   "a": 0,
+   "tag": "¡Misterio resuelto!"
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Un kilo de uvas, por favor.»?",
+   "o": [
+    "A kilo of grapes, please.",
+    "Happy New Year!",
+    "I have to tell you something."
+   ],
+   "a": 0,
+   "tag": "Un kilo de uvas, por favor."
+  }
+ ],
+ "next": {
+  "title": "Más conversaciones",
+  "teaser": "All the videos in this series.",
+  "url": "../"
+ }
+}

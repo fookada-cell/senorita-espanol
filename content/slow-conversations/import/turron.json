@@ -1,0 +1,1088 @@
+[
+{
+"sec": "0. GANCHO",
+"who": "Lucía",
+"es": "¡El turrón! Estaba aquí, en la mesa.",
+"en": ""
+},
+{
+"sec": "0. GANCHO",
+"who": "Abuela Carmen",
+"es": "¿Quién se lo ha comido?",
+"en": ""
+},
+{
+"sec": "0. GANCHO",
+"who": "Marcos",
+"es": "¡Yo no!",
+"en": ""
+},
+{
+"sec": "0b. PROMESA",
+"who": "Lucía",
+"es": "Hoy vais a decir: «No está aquí» y «¿Quién ha sido?»",
+"en": ""
+},
+{
+"sec": "0b. PROMESA",
+"who": "Marcos",
+"es": "Lucía… tengo que decirte una cosa…",
+"en": ""
+},
+{
+"sec": "0c. ¡VAMOS!",
+"who": "Abuela Carmen",
+"es": "¿Listos? ¡Vamos!",
+"en": ""
+},
+{
+"sec": "1. BIENVENIDA",
+"who": "Lucía",
+"es": "¡Hola a todos! Bienvenidos a Misterios de cada día.",
+"en": ""
+},
+{
+"sec": "1. BIENVENIDA",
+"who": "Marcos",
+"es": "Hablamos despacio y claro.",
+"en": ""
+},
+{
+"sec": "1. BIENVENIDA",
+"who": "Abuela Carmen",
+"es": "Pero hay un detalle importante. Escuchad bien.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Es veinticinco de diciembre. Es Navidad.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Hoy todos descansan. Nada de prisas.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Hoy no abren las tiendas. Todo está cerrado.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Perfecto para mí. Solo sofá y turrón.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Marcos, tú siempre comes otra vez.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Es Navidad. Es normal.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Anoche cenamos mucho. Hay sobras en la nevera.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Cordero y sopa de ajo. ¡Qué rica estaba!",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Y después, turrón. Y más turrón.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Y después, siesta. Sin ruido.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Perfecto. Yo duermo en el sofá.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "¿Otra vez el sofá? Eres un oso.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Un oso muy feliz.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Voy a hacer un café. ¿Queréis?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "¡Sí! Un café con leche, por favor.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Y un trozo de turrón, por favor.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Vale. Ah… el turrón. ¿Dónde está?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Lucía, ¿dónde está mi turrón?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Estaba aquí, en la mesa. Ahora no está aquí.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "¿Cómo que no está? Yo no he visto nada.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Pues alguien lo ha comido. ¡Qué fuerte!",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Es el turrón de Jijona. El mejor.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Del mejor, para Navidad. Siempre.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "¿Y la caja? ¿Dónde está la caja bonita?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Ay, mi caja de Jijona. Muy bonita.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Con una foto de un pueblo. Muy bonito.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "¿Un pueblo? ¿Qué pueblo?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Jijona, cariño. Está en Alicante.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Soy la detective de la casa. Yo lo resuelvo.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Lucía, es un turrón, no un crimen.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Un crimen dulce.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Vale. Pregunto a todos. Marcos, ¿dónde estabas?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "En el sofá, con Churro. Viendo una película.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "¿Otra vez esa película de Navidad?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Es muy buena. Y muy larga.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "¿Y tú, Abuela? ¿Dónde dormiste?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Yo duermo como un bebé, cariño.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Y yo como un oso. Muy tranquilo.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Mirad. Hay un papel dorado en el suelo.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Es papel de turrón. Muy dorado.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Y hay almendras en el balcón. ¡Qué raro!",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "¿Almendras en el balcón? Vamos a mirar.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Churro, ¿tú has sido?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Churro tiene azúcar en la nariz. ¡Mira!",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Ay, Churro, ¿qué has hecho?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Churro no sabe abrir cajas. Es imposible.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Churro es muy listo. Mira sus ojos.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Churro, di la verdad. ¿Comiste turrón?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "No habla, Lucía. Es un perro.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Pero mira su cara. Tiene culpa.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Tiene cara de culpable, sí.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Marcos",
+"es": "Cara de culpable no es prueba.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Abuela Carmen",
+"es": "Pues para mí, es una prueba.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Quizás. Pero el perro no come turrón. ¿O sí?",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "Opción A: Marcos. Opción B: Abuela Carmen.",
+"en": ""
+},
+{
+"sec": "2. PARTE 1 – EL MISTERIO",
+"who": "Lucía",
+"es": "¿Qué creéis vosotros? Escribidlo en los comentarios.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "¿Qué? ¿Yo?",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Tienes almendras en la barba.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Eso es del café. No he sido yo.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Demasiado raro. Otra vez, Marcos.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Vale. No he sido yo.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "¿Seguro? Eres muy goloso.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Un poco, sí. Pero no he sido yo.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Demasiado raro. Otra vez, Lucía.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Vale, vale. Vamos a mirar la nevera.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "No hay turrón en la nevera. Lo siento.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Ay, Marcos, tú siempre tienes hambre.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Tengo hambre siempre. Es normal.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Abuela, ¿tú comiste turrón esta mañana?",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Yo no. Yo tengo muy buena memoria.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Yo tengo mala memoria. Y mucho sueño.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "¿Anoche no dormiste bien?",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Dormí poco. Hablé con el perro.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "¡Ja! Qué raro eres, Marcos.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "El turrón de Jijona es el mejor. Es blando.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "No, el de Alicante es mejor. Es duro.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Pues yo quiero los dos. Ahora mismo.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Pues no hay. Alguien se lo ha comido.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Vamos a pensar. ¿Quién come turrón?",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Yo. Abuela. Y el perro, quizás.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Y la persona más lista de Madrid: yo.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Abuela, eres muy divertida.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Lo sé, cariño.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Y ahora, una cosa importante. ¿Qué cenamos?",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Cenamos sopa, pescado y ensalada.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "¡Pero es Navidad! Hay más turrón, ¿no?",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Abuela Carmen",
+"es": "Hay turrón, pero ya no hay mucho.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Marcos",
+"es": "Hay mucho turrón… en mi estómago.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Vale. Ahora miramos el cubo de la basura.",
+"en": ""
+},
+{
+"sec": "4. PARTE 2 – PRIMER GIRO",
+"who": "Lucía",
+"es": "Hay una caja de turrón… ¡vacía!",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Pues vamos al Bar Paco. Paco ve todo.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Está cerrado. Es Navidad, Lucía.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¡Ah, claro! Bar Paco cierra hoy.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Paco está en su pueblo con la familia.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Entonces, ¿quién se llevó el turrón?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Lucía… tengo que decirte una cosa…",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¿Qué pasa, Marcos?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Anoche comí dos trozos. Dos. Con café.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¡Marcos! ¿Y el resto del turrón?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "¡Lo sabía! Pero no es todo.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¿Qué quiere decir eso, Abuela?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Esta mañana lo he llevado a casa de Pilar.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "¿Pilar? ¿La vecina del piso de abajo?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Sí. Ella vive sola en Navidad.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¿Qué significa «sola»?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Sola significa sin nadie.",
+"en": "alone"
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Pilar está sola hoy, en Navidad.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¡Qué pena! ¿Y sus hijos?",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Viven en Barcelona. Hoy no vienen.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Pilar es muy simpática. Siempre saluda.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Y siempre trae flores.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Y siempre trae turrón.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Pilar tiene un gato y una planta enorme.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Su planta es más grande que el balcón.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Yo compro turrón para Pilar el año que viene.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¡Qué buena idea! Yo también.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Eso es Navidad, chicos. Compartir.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Y yo llevo el café para Pilar.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Y yo llevo una tarjeta de Navidad.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "¡Qué bonito! Dibujas muy bien, Lucía.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Gracias, Abuela. Dibujo un árbol.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "¡Qué bonito, Abuela! Vamos todos a verla.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Sí. Hoy es Navidad. Nadie está solo.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "Y Churro solo tiene azúcar en la nariz.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Marcos",
+"es": "¡Feliz Navidad, Pilar!",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Abuela Carmen",
+"es": "Ya está. Pilar tiene turrón y compañía.",
+"en": ""
+},
+{
+"sec": "5. PARTE 3 – SEGUNDO GIRO Y SOLUCIÓN",
+"who": "Lucía",
+"es": "Y nosotros, un poco de café.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "Ahora, repetid conmigo.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "Vale. Pero despacio, por favor.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "¡El turrón! Estaba aquí.",
+"en": "The nougat! It was here."
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "¡El… turrón! Es-ta-ba a-quí.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "¿Quién se lo ha comido?",
+"en": "Who ate it?"
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "¿Quién… se… lo… ha… comido?",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "No está aquí.",
+"en": "It's not here."
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "No… es-tá… a-quí.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "¿Quién ha sido?",
+"en": "Who did it?"
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "¿Quién… ha… si-do?",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "Yo no he sido.",
+"en": "It wasn't me."
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "Yo… no… he… si-do.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "Tengo que decirte una cosa.",
+"en": "I have to tell you something."
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "Ten-go… que… de-cir-te… u-na… co-sa.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "Pilar vive sola.",
+"en": "Pilar lives alone."
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "Pi-lar… vi-ve… so-la.",
+"en": ""
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Lucía",
+"es": "Hoy es Navidad.",
+"en": "Today is Christmas."
+},
+{
+"sec": "6. REPITE CONMIGO",
+"who": "Marcos",
+"es": "Hoy… es… Na-vi-dad.",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Abuela Carmen",
+"es": "Ahora, tres preguntas. ¡Atentos!",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Marcos",
+"es": "¿Quién comió dos trozos de turrón?",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Abuela Carmen",
+"es": "Marcos. Anoche, con café.",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Lucía",
+"es": "¿Dónde vive Pilar?",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Marcos",
+"es": "Pilar vive sola, en el piso de abajo.",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Abuela Carmen",
+"es": "¡Muy bien! Eres muy listo, Marcos.",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Lucía",
+"es": "¿Qué día es hoy?",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Abuela Carmen",
+"es": "Hoy es veinticinco de diciembre. Es Navidad.",
+"en": ""
+},
+{
+"sec": "7. MINI QUIZ",
+"who": "Lucía",
+"es": "¡Muy bien! Ya sabéis todo.",
+"en": ""
+},
+{
+"sec": "8. LA MORALEJA",
+"who": "Abuela Carmen",
+"es": "A veces, el misterio es solo amor.",
+"en": ""
+},
+{
+"sec": "8. LA MORALEJA",
+"who": "Marcos",
+"es": "Y un poco de turrón.",
+"en": ""
+},
+{
+"sec": "8. LA MORALEJA",
+"who": "Lucía",
+"es": "Y un poco de siesta, también.",
+"en": ""
+},
+{
+"sec": "8. LA MORALEJA",
+"who": "Abuela Carmen",
+"es": "Eso es lo mejor de Navidad.",
+"en": ""
+},
+{
+"sec": "8. LA MORALEJA",
+"who": "Lucía",
+"es": "Y la próxima vez, compartimos el turrón.",
+"en": ""
+},
+{
+"sec": "8. LA MORALEJA",
+"who": "Marcos",
+"es": "Con todos. Sin esconderlo.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Gracias por ver Misterios de cada día.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Leemos todos vuestros comentarios.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "Suscribíos al canal. ¡Hala!",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "Y la semana que viene, más misterios.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Sí, y más turrón… ¡no! Menos turrón.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Abuela Carmen",
+"es": "Ja, ja. Menos turrón, Lucía.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "Y escribid la opción que creéis.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Abuela Carmen",
+"es": "Y si tenéis turrón, compartidlo.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Abuela Carmen",
+"es": "El viernes que viene… alguien deja una nota en el buzón.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Lucía",
+"es": "¿De quién es esa nota?",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Abuela Carmen",
+"es": "¡Nos vemos el viernes! Un abrazo.",
+"en": ""
+},
+{
+"sec": "9. CIERRE Y PRÓXIMO MISTERIO",
+"who": "Marcos",
+"es": "¡Feliz Navidad a todos!",
+"en": ""
+}
+]

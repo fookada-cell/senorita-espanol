@@ -1,0 +1,1003 @@
+{
+ "series": "Slow Spanish Conversations",
+ "seriesSlug": "slow",
+ "trackPrefix": "slow-gordo-",
+ "episode": 1,
+ "pageTitle": "¿Dónde está mi décimo?",
+ "chapterTitle": "¿Dónde está mi décimo?",
+ "chipLabel": "Misterios de cada día",
+ "levels": "A1–A2",
+ "wordLabel": "frases clave",
+ "lineAudio": true,
+ "lineLabel": "En el vídeo",
+ "watch": {
+  "label": "Ver el vídeo en YouTube",
+  "url": "https://youtu.be/E_Ik7W67fwE",
+  "videoId": "E_Ik7W67fwE"
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "es": "Gancho",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Marcos! ¿[[donde_esta_mi_decimo|Dónde está mi décimo]]?",
+   "en": "Marcos! Where's my lottery ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿El del Gordo? Yo no lo he visto.",
+   "en": "The one for El Gordo? I haven't seen it."
+  },
+  {
+   "t": "h",
+   "es": "Promesa",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hoy vais a aprender a decir: «¿Dónde está mi décimo?»",
+   "en": "Today you'll learn to say: \"Where's my lottery ticket?\""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y también: «[[tengo_un_decimo|Tengo un décimo]]».",
+   "en": "And also: \"I have a lottery ticket.\""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… tengo que decirte una cosa…",
+   "en": "Lucía… I have to tell you something…"
+  },
+  {
+   "t": "h",
+   "es": "¡vamos!",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Listos? ¡Vamos!",
+   "en": "Ready? Let's go!"
+  },
+  {
+   "t": "h",
+   "es": "Parte 1 – el misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Mira la calle. Hay un vendedor de lotería.",
+   "en": "Look at the street. There's a lottery seller."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Sí. Vende muchos décimos hoy.",
+   "en": "Yes. He's selling lots of tickets today."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "[[hoy_es_el_sorteo|Hoy es el sorteo]]. Y mi décimo ha desaparecido.",
+   "en": "Today is the draw. And my ticket has disappeared."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Tu décimo? ¿Dónde lo pusiste?",
+   "en": "Your ticket? Where did you put it?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Anoche lo puse aquí. Al lado de la cafetera.",
+   "en": "Last night I put it here. Next to the coffee maker."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Estás segura?",
+   "en": "Are you sure?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí. Tengo un décimo. Estoy segura.",
+   "en": "Yes. I have a ticket. I'm sure."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Cada año compramos un décimo juntos. ¿Te acuerdas?",
+   "en": "Every year we buy a ticket together. Remember?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Claro. Es nuestra tradición. Un décimo para la familia.",
+   "en": "Of course. It's our tradition. One ticket for the family."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Un décimo es pequeño. Tiene que estar aquí.",
+   "en": "A ticket is small. It has to be here."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "[[no_esta_aqui|No está aquí]]. Ya miré en la mesa.",
+   "en": "It isn't here. I've already looked on the table."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Y en el balcón? A veces hay cosas en el balcón.",
+   "en": "And on the balcony? Sometimes there are things on the balcony."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Miré en el balcón. Solo hay geranios.",
+   "en": "I looked on the balcony. There are only geraniums."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Los geranios no hablan. Pero son muy bonitos.",
+   "en": "Geraniums don't talk. But they're very pretty."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Marcos, por favor. Esto es serio.",
+   "en": "Marcos, please. This is serious."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Vale, vale. Primero mi café. Después buscamos.",
+   "en": "OK, OK. First my coffee. Then we look."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡No! Ahora. Es muy importante.",
+   "en": "No! Now. It's very important."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Lucía! ¿Qué buscas con tanta prisa?",
+   "en": "Lucía! What are you looking for in such a hurry?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Mi décimo. No está aquí.",
+   "en": "My lottery ticket. It isn't here."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿Lo has buscado en el bolso?",
+   "en": "Have you looked in your bag?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí. Y en el abrigo. Y en el libro de cocina.",
+   "en": "Yes. And in my coat. And in the cookbook."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿Y en la nevera? A veces pones cosas raras allí.",
+   "en": "And in the fridge? Sometimes you put strange things there."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Abuela! Yo no pongo décimos en la nevera.",
+   "en": "Grandma! I don't put lottery tickets in the fridge."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo puse el móvil en la nevera. Una vez.",
+   "en": "I put my phone in the fridge. Once."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Eso es muy raro, Marcos.",
+   "en": "That's very strange, Marcos."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pero es verdad. Tenía mucho calor.",
+   "en": "But it's true. I was very hot."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Los niños de San Ildefonso cantan los números hoy. ¡Precioso!",
+   "en": "The children of San Ildefonso sing the numbers today. Lovely!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Sí, lo sé. Pero primero mi décimo.",
+   "en": "Yes, I know. But first my ticket."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Vale. [[vamos_a_buscar|Vamos a buscar]]. Tengo muy buena vista.",
+   "en": "OK. Let's look. I have very good eyesight."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Nada en el cajón. Y el sofá está lleno de Churro.",
+   "en": "Nothing in the drawer. And the sofa is full of Churro."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Churro no busca décimos, cariño. Él duerme.",
+   "en": "Churro doesn't look for lottery tickets, darling. He sleeps."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Mira la mesa, Lucía. Hay azúcar aquí.",
+   "en": "Look at the table, Lucía. There's sugar here."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Azúcar? Hoy no hemos comido nada dulce.",
+   "en": "Sugar? We haven't eaten anything sweet today."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y hay un papel. Es un papel de churros.",
+   "en": "And there's a piece of paper. It's churro paper."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Churros? Ayer comimos tostadas. Solo tostadas.",
+   "en": "Churros? Yesterday we had toast. Only toast."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y si alguien ha entrado en casa? ¿Quién viene aquí?",
+   "en": "What if someone has come into the flat? Who comes here?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Solo tú, yo, tu abuela y Churro.",
+   "en": "Only you, me, your grandma and Churro."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Entonces, ¿quién lo tiene?",
+   "en": "So who has it?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Pues ha sido Churro, seguro. Mira su cara.",
+   "en": "Well, it was Churro, for sure. Look at his face."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Churro tiene cara de inocente. Pero también de culpable.",
+   "en": "Churro has an innocent face. But a guilty one too."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Churro no sabe leer. Pero sí sabe comer.",
+   "en": "Churro can't read. But he can eat."
+  },
+  {
+   "t": "h",
+   "es": "¿qué crees tú?",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vamos a pensar. ¿Quién tiene mi décimo?",
+   "en": "Let's think. Who has my ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Opción A: Churro, el perro.",
+   "en": "Option A: Churro, the dog."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Opción B: Marcos, tu mejor amigo. ¡Eh! ¡Yo no!",
+   "en": "Option B: Marcos, your best friend. Hey! Not me!"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué creéis vosotros? Escribid la opción en los comentarios.",
+   "en": "What do you think? Write the option in the comments."
+  },
+  {
+   "t": "h",
+   "es": "Parte 2 – primer giro",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Marcos, ¿y esa bolsa? Parece muy interesante.",
+   "en": "Marcos, and that bag? It looks very interesting."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Qué bolsa? Es mi bolsa. Nada más.",
+   "en": "What bag? It's my bag. That's all."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Esa bolsa con un marco dorado dentro. ¿Qué es?",
+   "en": "That bag with a gold frame inside. What is it?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Es un marco. Para la foto de mi madre.",
+   "en": "It's a frame. For my mother's photo."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Y por qué lo llevas hoy a la calle?",
+   "en": "And why are you taking it out today?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Porque esta mañana he ido a la tienda de Julián.",
+   "en": "Because this morning I went to Julián's shop."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Cuánto cuesta un marco así?",
+   "en": "How much does a frame like that cost?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Muchos euros. Pero es para mi madre.",
+   "en": "A lot of euros. But it's for my mother."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Yo tengo un marco en casa. Está vacío. Como mi mesa hoy.",
+   "en": "I have a frame at home. It's empty. Like my table today."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Y qué pones en un marco vacío?",
+   "en": "And what do you put in an empty frame?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Un sueño. Pero hoy quiero mi décimo.",
+   "en": "A dream. But today I want my ticket."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿[[lo_tienes_tu|Lo tienes tú]]? ¿Te lo has llevado?",
+   "en": "Do you have it? Did you take it?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡No! [[lo_siento|Lo siento]], Lucía. Yo no lo he tocado.",
+   "en": "No! I'm sorry, Lucía. I haven't touched it."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "No está aquí. Ni en la bolsa. Ni en el marco.",
+   "en": "It isn't here. Not in the bag. Not in the frame."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Ya lo sé. Yo solo he tocado el marco.",
+   "en": "I know. I've only touched the frame."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Eso es muy raro. Y tú estás muy nervioso.",
+   "en": "That's very strange. And you're very nervous."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo siempre estoy nervioso con los marcos.",
+   "en": "I'm always nervous with frames."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo soy inocente. Mira mis manos.",
+   "en": "I'm innocent. Look at my hands."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Tus manos tienen pegamento. ¿Qué has hecho?",
+   "en": "Your hands have glue on them. What have you done?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Pegamento para el marco de mi madre. Es un secreto.",
+   "en": "Glue for my mother's frame. It's a secret."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Dónde está tu décimo?",
+   "en": "Where's your ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "No. Otra vez. ¿Dónde está mi décimo?",
+   "en": "No. Again. Where's my ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Demasiado raro. Otra vez, Lucía. ¿Dónde está mi décimo?",
+   "en": "Too strange. Again, Lucía. Where's my ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¿Quién quiere churros? Están calientes.",
+   "en": "Who wants churros? They're hot."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Yo! Yo quiero dos.",
+   "en": "Me! I want two."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Marcos, ahora no. Tenemos un misterio.",
+   "en": "Marcos, not now. We have a mystery."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Abuela, ¿qué suena en tu bolsillo?",
+   "en": "Grandma, what's that noise in your pocket?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Nada, cariño. Son caramelos. Tengo muchos.",
+   "en": "Nothing, darling. They're sweets. I have lots."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Abuela, ¿qué significa «[[me_ha_tocado|me ha tocado]]»?",
+   "en": "Grandma, what does \"me ha tocado\" mean?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Significa que ganas el premio.",
+   "en": "\"me ha tocado\" = it fell to me, I won"
+  },
+  {
+   "t": "h",
+   "es": "Parte 3 – segundo giro y solución",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lucía… tengo que decirte una cosa…",
+   "en": "Lucía… I have to tell you something…"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué? ¿Lo sabes tú?",
+   "en": "What? Do you know?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "No sé dónde está. Pero creo que lo sabe Abuela.",
+   "en": "I don't know where it is. But I think Grandma knows."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Lo tienes tú? ¿Abuela, qué has hecho?",
+   "en": "Do you have it? Grandma, what have you done?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Anoche no dormí. Quería algo especial para la suerte.",
+   "en": "I didn't sleep last night. I wanted something special for luck."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Me levanté a las seis. Y fui a la tienda de Julián.",
+   "en": "I got up at six. And I went to Julián's shop."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Julián, el del marco? ¿Mi décimo está allí?",
+   "en": "Julián, the frame man? Is my ticket there?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí. Está en un marco dorado. Muy bonito.",
+   "en": "Yes. It's in a gold frame. Very pretty."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Cómo es la tienda?",
+   "en": "What's the shop like?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Es pequeña. Tiene muchos marcos en la pared. Y un gato.",
+   "en": "It's small. It has lots of frames on the wall. And a cat."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿Un gato? Yo quiero ver el gato.",
+   "en": "A cat? I want to see the cat."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y tiene una nota escrita a mano.",
+   "en": "And it has a handwritten note."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Qué dice la nota?",
+   "en": "What does the note say?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Dice: «¡Me ha tocado!». Es para el premio.",
+   "en": "It says: \"I've won!\" It's for the prize."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¡Hala! Tu abuela es más rápida que yo.",
+   "en": "Wow! Your grandma is faster than me."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Por qué no me lo dijiste, Abuela?",
+   "en": "Why didn't you tell me, Grandma?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Quería una sorpresa. Y tú siempre pierdes cosas.",
+   "en": "I wanted a surprise. And you're always losing things."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡No es verdad! Solo pierdo las llaves.",
+   "en": "That's not true! I only lose my keys."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Y el paraguas. Y el móvil.",
+   "en": "And your umbrella. And your phone."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Vale, vale. Pero yo quiero mi décimo en la mano.",
+   "en": "OK, OK. But I want my ticket in my hand."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hoy es el sorteo. Y hay que tener suerte.",
+   "en": "Today is the draw. And you need luck."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y el papel de churros es mío. Compré churros para ti.",
+   "en": "And the churro paper is mine. I bought churros for you."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¿Churros para mí? ¡Abuela!",
+   "en": "Churros for me? Grandma!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Sí. Y Churro también comió uno. Un poquito.",
+   "en": "Yes. And Churro ate one too. Just a little bit."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Lo siento, Lucía. Yo también tengo culpa.",
+   "en": "I'm sorry, Lucía. It's my fault too."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Julián abre a las diez. Vale. Vamos a buscar.",
+   "en": "Julián opens at ten. OK. Let's go and look."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y después, a ver el sorteo. Con churros, claro.",
+   "en": "And afterwards, let's watch the draw. With churros, of course."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Yo también quiero ver el gato.",
+   "en": "I want to see the cat too."
+  },
+  {
+   "t": "h",
+   "es": "Repite conmigo",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Ahora, repetid conmigo.",
+   "en": "Now, repeat with me."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«¿Dónde está mi décimo?»",
+   "en": "Where is my ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«Tengo un décimo.»",
+   "en": "I have a ticket."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«No está aquí.»",
+   "en": "It isn't here."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«¿Lo tienes tú?»",
+   "en": "Do you have it?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«¡Me ha tocado!»",
+   "en": "I won!"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«Lo siento.»",
+   "en": "I'm sorry."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "«Lo… siento.»",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«Hoy es el sorteo.»",
+   "en": "Today is the draw."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "«Vamos a buscar.»",
+   "en": "Let's go look for it."
+  },
+  {
+   "t": "h",
+   "es": "Mini quiz",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Ahora, tres preguntas. Primera: ¿Dónde está el décimo?",
+   "en": "Now, three questions. First: where is the ticket?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "En la tienda de Julián. En un marco dorado.",
+   "en": "In Julián's shop. In a gold frame."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Segunda: ¿Qué hace Churro?",
+   "en": "Second: what does Churro do?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Duerme en el sofá. Y come churros.",
+   "en": "He sleeps on the sofa. And eats churros."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Tercera: ¿Qué día es hoy?",
+   "en": "Third: what day is it today?"
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Hoy es el veintidós de diciembre.",
+   "en": "Today is the twenty-second of December."
+  },
+  {
+   "t": "h",
+   "es": "La moraleja",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "A veces, un misterio es solo amor.",
+   "en": "Sometimes, a mystery is just love."
+  },
+  {
+   "t": "h",
+   "es": "Cierre y próximo misterio",
+   "en": ""
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "Leo todos vuestros comentarios. Y la pregunta de hoy: ¿Churro o Marcos?",
+   "en": "I read all your comments. And today's question: Churro or Marcos?"
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "Escribid la opción en los comentarios. Y suscribíos al canal.",
+   "en": "Write the option in the comments. And subscribe to the channel."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "Y dad like, que a mí me gusta mucho.",
+   "en": "And give it a like, because I really like that."
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "El viernes que viene… alguien deja una nota en el buzón.",
+   "en": "Next Friday… someone leaves a note in the letterbox."
+  },
+  {
+   "t": "d",
+   "who": "Marcos",
+   "es": "¿De quién es la nota?",
+   "en": "Who is the note from?"
+  },
+  {
+   "t": "d",
+   "who": "Lucía",
+   "es": "¡Nos vemos el viernes! Un abrazo.",
+   "en": "See you on Friday! Big hug."
+  },
+  {
+   "t": "d",
+   "who": "Abuela Carmen",
+   "es": "¡Y comed churros!",
+   "en": "And eat churros!"
+  },
+  {
+   "t": "v",
+   "es": "Frases clave"
+  }
+ ],
+ "words": {
+  "donde_esta_mi_decimo": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Dónde está mi décimo?",
+   "en": "Where is my ticket?",
+   "say": "¿Dónde está mi décimo?",
+   "line": "¡Marcos! ¿Dónde está mi décimo?",
+   "lineEn": "Marcos! Where's my lottery ticket?"
+  },
+  "tengo_un_decimo": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Tengo un décimo.",
+   "en": "I have a ticket.",
+   "say": "Tengo un décimo.",
+   "line": "Y también: «Tengo un décimo».",
+   "lineEn": "And also: \"I have a lottery ticket.\""
+  },
+  "no_esta_aqui": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "No está aquí.",
+   "en": "It isn't here.",
+   "say": "No está aquí.",
+   "line": "No está aquí. Ya miré en la mesa.",
+   "lineEn": "It isn't here. I've already looked on the table."
+  },
+  "lo_tienes_tu": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¿Lo tienes tú?",
+   "en": "Do you have it?",
+   "say": "¿Lo tienes tú?",
+   "line": "¿Lo tienes tú? ¿Te lo has llevado?",
+   "lineEn": "Do you have it? Did you take it?"
+  },
+  "me_ha_tocado": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "¡Me ha tocado!",
+   "en": "I won!",
+   "say": "¡Me ha tocado!",
+   "line": "Abuela, ¿qué significa «me ha tocado»?",
+   "lineEn": "Grandma, what does \"me ha tocado\" mean?"
+  },
+  "lo_siento": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Lo siento.",
+   "en": "I'm sorry.",
+   "say": "Lo siento.",
+   "line": "¡No! Lo siento, Lucía. Yo no lo he tocado.",
+   "lineEn": "No! I'm sorry, Lucía. I haven't touched it."
+  },
+  "hoy_es_el_sorteo": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Hoy es el sorteo.",
+   "en": "Today is the draw.",
+   "say": "Hoy es el sorteo.",
+   "line": "Hoy es el sorteo. Y mi décimo ha desaparecido.",
+   "lineEn": "Today is the draw. And my ticket has disappeared."
+  },
+  "vamos_a_buscar": {
+   "target": true,
+   "lvl": "A1–A2",
+   "w": "Vamos a buscar.",
+   "en": "Let's go look for it.",
+   "say": "Vamos a buscar.",
+   "line": "Vale. Vamos a buscar. Tengo muy buena vista.",
+   "lineEn": "OK. Let's look. I have very good eyesight."
+  }
+ },
+ "grammar": [
+  {
+   "lvl": "Misterio",
+   "title": "Opción A u opción B",
+   "body": "Before the answer, the video asks: who did it? Read Part 1, make your guess, then read on."
+  },
+  {
+   "lvl": "Mini quiz",
+   "title": "Las preguntas del vídeo",
+   "body": "Ahora, tres preguntas. Primera: ¿Dónde está el décimo? <span class='pair'>Now, three questions. First: where is the ticket?</span><br>En la tienda de Julián. En un marco dorado. <span class='pair'>In Julián's shop. In a gold frame.</span><br>Segunda: ¿Qué hace Churro? <span class='pair'>Second: what does Churro do?</span><br>Duerme en el sofá. Y come churros. <span class='pair'>He sleeps on the sofa. And eats churros.</span><br>Tercera: ¿Qué día es hoy? <span class='pair'>Third: what day is it today?</span><br>Hoy es el veintidós de diciembre. <span class='pair'>Today is the twenty-second of December.</span>"
+  }
+ ],
+ "quiz": [
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Hoy es el sorteo.»?",
+   "o": [
+    "Do you have it?",
+    "Today is the draw.",
+    "Let's go look for it."
+   ],
+   "a": 1,
+   "tag": "Hoy es el sorteo."
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «¿Lo tienes tú?»?",
+   "o": [
+    "Do you have it?",
+    "It isn't here.",
+    "I'm sorry."
+   ],
+   "a": 0,
+   "tag": "¿Lo tienes tú?"
+  },
+  {
+   "lvl": "A1–A2",
+   "q": "¿Qué significa «Tengo un décimo.»?",
+   "o": [
+    "Do you have it?",
+    "Let's go look for it.",
+    "I have a ticket."
+   ],
+   "a": 2,
+   "tag": "Tengo un décimo."
+  }
+ ],
+ "next": {
+  "title": "Más conversaciones",
+  "teaser": "All the videos in this series.",
+  "url": "../"
+ }
+}
