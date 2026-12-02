@@ -111,7 +111,7 @@ def draw(e):
         for l in le: d.text(((W - d.textlength(l, font=fe)) / 2, y), l, font=fe, fill=(255, 255, 255)); y += 68
         for l in ln: d.text(((W - d.textlength(l, font=fn)) / 2, y + 4), l, font=fn, fill=(255, 222, 150)); y += 50
     pill = e.get("pill")
-    if e.get("opts"): pill = "Opción A: Marcos  ·  Opción B: alguien de fuera"
+    if e.get("opts"): pill = CFG.get("options", "Opción A: Marcos  ·  Opción B: alguien de fuera")
     if pill:
         f = mont(42, "Bold"); pw = d.textlength(pill, font=f) + 80
         d.rounded_rectangle([(W - pw) / 2, 50, (W + pw) / 2, 128], radius=39, fill=(181, 52, 42, 240))
