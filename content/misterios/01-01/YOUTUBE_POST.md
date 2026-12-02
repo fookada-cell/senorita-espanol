@@ -1,50 +1,52 @@
 # YouTube post · Misterios de cada día · 01/01 · ¿Dónde está la toalla? (Año Nuevo)
 
-Files: `01-01 Donde esta la toalla (Ano Nuevo).mp4` (7:05) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-01.jpg` (IMG_20)
-Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
+Files: `01-01 Donde esta la toalla (Ano Nuevo).mp4` (7:31) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-01.jpg` (IMG_20)
+Script: owner's script, 113 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
-**Where Is the Towel? in Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story for New Year's Day**
+**Where Is My Towel? in Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story for New Year's Day**
 
-Alternative 1: ¿Dónde está la toalla? Learn Spanish with a New Year Mystery (A1–A2) | Everyday Mysteries
-Alternative 2: Who Took the Lucky Red Towel? Slow Spanish Story (A1–A2) | Everyday Mysteries
+Alternative 1: ¿Dónde está la toalla? The First Swim of the Year in Spanish (A1–A2) | Everyday Mysteries
+Alternative 2: Who Hid the Red Towel? Learn Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story
 
 ## Description
 ---
-Learn Spain Spanish with a slow, funny mystery story for beginners (A1–A2): on New Year's Day, Lucía's lucky red towel has disappeared!
+Learn Spain Spanish with a slow, funny mystery story for beginners (A1–A2): on New Year's Day, the red towel and the swimsuit have disappeared!
 
-¡Hola! Es uno de enero y en el tendedero solo queda una pinza roja. Hay harina en el balcón, un folleto en el buzón y una nota en la puerta. ¿Quién se ha llevado la toalla? ¿Lo descubres antes que Lucía?
+¡Hola! Es uno de enero. La toalla roja y el bañador no están, hay arena en el balcón y en el buzón hay un folleto: «Primer baño del año, Cádiz, a las doce». ¿Quién lo ha escondido? ¿Lo descubres antes que Lucía?
 
 Misterios de cada día · Everyday Mysteries – Año Nuevo
 
-🎯 Preparing for the DELE A2? This story uses everyday DELE A2 vocabulary (the home, food, times, notes and messages, festivals in Spain) and the perfect tense (he cogido, te has duchado, se ha ido) in a real situation.
+🎯 Preparing for the DELE A2? This story uses everyday DELE A2 vocabulary (the home, the weather, notes and leaflets, traditions in Spain) and the perfect tense (no la he visto, ha desaparecido, he inscrito) in a real situation.
 
 🗣️ Aprenderás / You'll learn:
-✅ ¿Dónde está la toalla? – Where is the towel?
-✅ ¡No toques nada! – Don't touch anything!
-✅ Es una pista. – It's a clue.
-✅ Yo no he sido. – It wasn't me.
-✅ Hay una nota en la puerta. – There's a note on the door.
-✅ La toalla la he cogido yo. – I took the towel.
-✅ ¡Misterio resuelto! – Mystery solved!
-✅ ¡Feliz Año Nuevo! – Happy New Year!
+✅ ¿Dónde está mi toalla? – Where's my towel?
+✅ ¡Qué frío! – It's so cold!
+✅ Churro lo escondió. – Churro hid it.
+✅ Tengo que confesaros algo. – I have to confess something to you.
+✅ No he sido yo. – It wasn't me.
+✅ ¡Qué fuerte! – No way! / Wow!
+✅ Escuchad bien. – Listen carefully.
+✅ Vamos todos. – We're all going.
+✅ valiente – brave
 
-👑 Did you know? On 6 January (Día de Reyes), families in Spain eat the roscón de Reyes, a sweet ring-shaped bread with a surprise hidden inside.
+🌊 Did you know? On 1 January, in many Spanish beach towns, people celebrate the New Year with the "primer baño del año": a swim in the cold sea!
 
-💡 Practice tip: Pause the video at "¿Qué creéis vosotros?" and say your answer out loud in Spanish.
+💡 Practice tip: Pause the video at "¿Qué crees tú?" and say your answer out loud in Spanish.
 
-💬 Tu turno: Opción A: Churro. Opción B: Marcos. ¿Qué crees tú? (What do you think?)
+💬 Tu turno: Opción A: Churro lo escondió. Opción B: Abuela Carmen lo tiene. ¿Qué crees tú? (What do you think?)
 
 ⏱️ Chapters:
 0:00 El misterio
-0:25 Bienvenida
-0:37 Parte 1 – El misterio
-2:12 ¿Qué crees tú?
-2:31 Parte 2 – Primer giro
-3:30 Parte 3 – Segundo giro y solución
-4:44 Repite conmigo
-6:01 Mini quiz
-6:32 Moraleja y cierre
+0:31 Bienvenida
+0:41 Parte 1 – El misterio
+2:53 ¿Qué crees tú?
+3:16 Parte 2 – Primer giro
+4:00 Parte 3 – Segundo giro y solución
+5:06 Moraleja
+5:12 Repite conmigo
+6:37 Mini quiz
+7:11 Cierre y próximo misterio
 
 📄 Free PDF with the full story and vocabulary: [PDF LINK]
 ▶️ Next mystery: [NEXT MYSTERY LINK]
@@ -52,20 +54,20 @@ Misterios de cada día · Everyday Mysteries – Año Nuevo
 
 🔔 Subscribe: https://www.youtube.com/@SenioritaChristina?sub_confirmation=1
 
-¡Feliz Año Nuevo y nos vemos pronto con un nuevo misterio! Un abrazo, Christina 💛
+¡Feliz Año Nuevo y nos vemos el viernes con un nuevo misterio! Un abrazo, Christina 💛
 
 #LearnSpanish #SpainSpanish #SpanishStories #SlowSpanish #AñoNuevo #DELEA2
 ---
 
 ## Pinned comment
-💬 Tu turno: Opción A: Churro. Opción B: Marcos. ¿Qué crees tú? (What do you think?)
+💬 Tu turno: Opción A: Churro lo escondió. Opción B: Abuela Carmen lo tiene. ¿Qué crees tú?
 Escribe tu respuesta en español 👇 (Write your answer in Spanish!)
-👑 Y tú, ¿comes roscón de Reyes el 6 de enero?
+🌊 Y tú, ¿eres valiente? ¿Te tiras al mar el uno de enero?
 Leo todos vuestros comentarios 💛
 
 ## Tags (15)
-señorita christina español, spain spanish, learn spanish, spanish story for beginners, slow spanish, spanish listening practice, a1 spanish, a2 spanish, everyday mysteries, misterios de cada día, año nuevo, new year in spain, roscón de reyes, spanish mystery story, DELE A2
+señorita christina español, spain spanish, learn spanish, spanish story for beginners, slow spanish, spanish listening practice, a1 spanish, a2 spanish, everyday mysteries, misterios de cada día, año nuevo, new year in spain, primer baño del año, spanish mystery story, DELE A2
 
-## Scene order (image → part)
-IMG_01 gancho · IMG_02 promesa · IMG_20 title card · IMG_18 bienvenida · IMG_03, 05, 06, 04, 09 parte 1 · IMG_09 ¿qué crees tú? · IMG_10, 07, 08 parte 2 · IMG_12, 13, 14, 15 parte 3 · IMG_17 repite + quiz · IMG_16 moraleja · IMG_19 cierre.
-Not used: IMG_11 (same as IMG_10).
+## Scene index (ESCENA → image)
+1 IMG_01 · 2 IMG_02 · title card IMG_20 · 3 IMG_03 · 4 IMG_04 · 5 IMG_05 · 6 IMG_06 · 7 IMG_07 · 8 IMG_08 · 9 IMG_09 · 10 IMG_10 · 11 IMG_12 · 12 IMG_13 · 13 IMG_14 · 14 IMG_15 · 15 IMG_16 · 16 IMG_17 · 17 IMG_18 · 18 IMG_19
+Not used: IMG_11 (same picture as IMG_10).
