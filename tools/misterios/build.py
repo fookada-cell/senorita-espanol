@@ -45,7 +45,13 @@ for x in S:
     k = x[0]
     if k == "sec": CH.append((t, x[1])); t += 0 if first else 0.7; first = False
     elif k == "img": img = x[1]
-    elif k == "pause": add(x[1], pill=EV[-1].get("pill_after", "Tu turno · Your turn"), sub=EV[-1].get("sub") if EV[-1].get("keep") else None)
+    elif k == "pause":   # keep the last line on screen during the pause, as in 12/31 (without "Más despacio:" and quotes)
+        ps = EV[-1].get("sub")
+        if ps:
+            import re as _re
+            clean = lambda s, pre: _re.sub(r'^' + pre + r'\s*', '', s).strip('«»"').strip()
+            ps = ("", clean(ps[1], "Más despacio:"), clean(ps[2], "More slowly:"))
+        add(x[1], pill=EV[-1].get("pill_after", "Tu turno · Your turn"), sub=ps)
     elif k == "card":
         if x[1] == "title": add(3.5, title=True)
         else: EV[-1]["opts"] = True; EV[-1]["keep"] = True; EV[-1]["pill_after"] = "¿Qué crees tú? · Escríbelo en los comentarios"
@@ -55,8 +61,9 @@ for x in S:
             add(d + 0.5, sub=("Abuela Carmen", x[1], x[2]), pill="Repite conmigo")
         add(5.0, sub=("", x[1], x[2]), pill="Tu turno · Your turn")
     elif k in SPEAK:
-        n += 1; w = tts(n, k, x[1]); CLIPS.append((t, w)); d = len(read(w)) / SR
-        add(d + 0.5, sub=(k, x[1], x[2]))
+        o = x[3] if len(x) > 3 else {}   # optional per-line: {"pill": "...", "slow": 0.85}
+        n += 1; w = tts(n, k, x[1], o.get("slow", 1.0)); CLIPS.append((t, w)); d = len(read(w)) / SR
+        add(d + 0.5, sub=(k, x[1], x[2]), pill=o.get("pill"))
 TOTAL = t + 1.0
 def mmss(s): return f"{int(s // 60)}:{int(s % 60):02d}"
 print("lines", n, "length", mmss(TOTAL))
