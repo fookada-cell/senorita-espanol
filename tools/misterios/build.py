@@ -99,7 +99,7 @@ def draw(e):
     if e.get("title"): return fr
     lay = Image.new("RGBA", fr.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     if e.get("sub"):
-        who, es, en = e["sub"]; fe, fn, fw = mont(54), mont(38, "Medium"), mont(32, "Bold")
+        who, es, en = e["sub"]; who = "" if not CFG.get("show_speaker", False) else who; fe, fn, fw = mont(54), mont(38, "Medium"), mont(32, "Bold")
         le, ln = wrap(d, es, fe, 1560), wrap(d, en, fn, 1560)
         h = 30 + (44 if who else 0) + 68 * len(le) + 50 * len(ln) + 20
         bw = max([d.textlength(l, font=fe) for l in le] + [d.textlength(l, font=fn) for l in ln] + [d.textlength(who, font=fw)]) + 90
