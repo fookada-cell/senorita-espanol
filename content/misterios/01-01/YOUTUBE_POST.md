@@ -1,6 +1,6 @@
 # YouTube post · Misterios de cada día · 01/01 · ¿Dónde está la toalla? (Año Nuevo)
 
-Files: `01-01 Donde esta la toalla (Ano Nuevo).mp4` (7:31) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-01.jpg` (IMG_20)
+Files: `01-01 Donde esta la toalla (Ano Nuevo).mp4` (7:36) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-01.jpg` (IMG_20)
 Script: owner's script, 113 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
