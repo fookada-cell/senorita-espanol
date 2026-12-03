@@ -1,6 +1,6 @@
 # YouTube post · Misterios de cada día · 01/02 · ¿Dónde está la carta? (Pajes reales)
 
-Files: `01-02 Donde esta la carta (Pajes reales).mp4` + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-02.jpg` (IMG_18)
+Files: `01-02 Donde esta la carta (Pajes reales).mp4` (10:34) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-02.jpg` (IMG_18)
 Script: owner's script v4, 148 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
