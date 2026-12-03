@@ -49,7 +49,7 @@ for x in S:
         ps = EV[-1].get("sub")
         if ps:
             import re as _re
-            clean = lambda s, pre: _re.sub(r'^' + pre + r'\s*', '', s).strip('«»"').strip()
+            clean = lambda s, pre: _re.sub(r'^' + pre + r'\s*', '', s).replace('… ', ' ').replace('...', '').strip('«»"').strip()
             ps = ("", clean(ps[1], "Más despacio:"), clean(ps[2], "More slowly:"))
         add(x[1], pill=EV[-1].get("pill_after", "Tu turno · Your turn"), sub=ps)
     elif k == "card":
