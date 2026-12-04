@@ -1,6 +1,6 @@
 # YouTube post · Misterios de cada día · 01/05 · ¿Dónde están los caramelos? (Cabalgata de Reyes)
 
-Files: `01-05 Donde estan los caramelos (Cabalgata).mp4` + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-05.jpg` (IMG_19)
+Files: `01-05 Donde estan los caramelos (Cabalgata).mp4` (10:40) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-05.jpg` (IMG_19)
 Script: owner's script (EP##_cabalgata_guion), 149 lines. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
