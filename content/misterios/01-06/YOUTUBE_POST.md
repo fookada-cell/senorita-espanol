@@ -1,6 +1,6 @@
 # YouTube post · Misterios de cada día · 01/06 · ¿Dónde está el roscón? (Día de Reyes)
 
-Files: `01-06 Donde esta el roscon (Dia de Reyes).mp4` + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-06.jpg` (IMG_19)
+Files: `01-06 Donde esta el roscon (Dia de Reyes).mp4` (9:22) + `.srt` + `.mp3` + thumbnail `out/thumbnail-01-06.jpg` (IMG_19)
 Script: owner's script, 135 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
