@@ -51,7 +51,9 @@ for x in S:
             import re as _re
             clean = lambda s, pre: _re.sub(r'^' + pre + r'\s*', '', s).replace('… ', ' ').replace('...', '').strip('«»"').strip()
             ps = ("", clean(ps[1], "Más despacio:"), clean(ps[2], "More slowly:"))
-        add(x[1], pill=EV[-1].get("pill_after", "Tu turno · Your turn"), sub=ps)
+        if EV[-1].get("plain"): ps = ("",) + tuple(EV[-1]["plain"])
+        pill = x[2] if len(x) > 2 else EV[-1].get("pill_after", "Tu turno · Your turn")   # ("pause", 5, "") = silent story pause, no pill
+        add(x[1], pill=pill or None, sub=ps if pill else EV[-1].get("sub"))
     elif k == "card":
         if x[1] == "title": add(3.5, title=True)
         else: EV[-1]["opts"] = True; EV[-1]["keep"] = True; EV[-1]["pill_after"] = "¿Qué crees tú? · Escríbelo en los comentarios"
@@ -62,8 +64,8 @@ for x in S:
         add(5.0, sub=("", x[1], x[2]), pill="Tu turno · Your turn")
     elif k in SPEAK:
         o = x[3] if len(x) > 3 else {}   # optional per-line: {"pill": "...", "slow": 0.85}
-        n += 1; w = tts(n, k, x[1], o.get("slow", 1.0)); CLIPS.append((t, w)); d = len(read(w)) / SR
-        add(d + 0.5, sub=(k, x[1], x[2]), pill=o.get("pill"))
+        n += 1; w = tts(n, k, o.get("tts", x[1]), o.get("slow", 1.0)); CLIPS.append((t, w)); d = len(read(w)) / SR
+        add(d + 0.5, sub=(k, x[1], x[2]), pill=o.get("pill"), plain=o.get("plain"))   # tts: spoken text if different; plain: (es, en) shown in the next pause
 TOTAL = t + 1.0
 def mmss(s): return f"{int(s // 60)}:{int(s % 60):02d}"
 print("lines", n, "length", mmss(TOTAL))
