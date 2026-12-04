@@ -4,7 +4,7 @@ Files: `01-05 Donde estan los caramelos (Cabalgata).mp4` (10:40) + `.srt` + `.mp
 Script: owner's script (EP##_cabalgata_guion), 149 lines. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
-**Where Are the Sweets? in Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story about the Three Kings Parade**
+**Where Are the Sweets? Three Kings Parade Spanish Story (A1–A2) | Everyday Mysteries**
 
 Alternative 1: ¿Dónde están los caramelos? The Cabalgata de Reyes Mystery (A1–A2) | Everyday Mysteries
 Alternative 2: Who Took the Parade Sweets? Learn Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story

@@ -4,7 +4,7 @@ Files: `01-01 Donde esta la toalla (Ano Nuevo).mp4` (7:40) + `.srt` + `.mp3` + t
 Script: owner's script, 113 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
-**Where Is My Towel? in Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story for New Year's Day**
+**Where Is My Towel? Slow Spanish Story for New Year's Day (A1–A2) | Everyday Mysteries**
 
 Alternative 1: ¿Dónde está la toalla? The First Swim of the Year in Spanish (A1–A2) | Everyday Mysteries
 Alternative 2: Who Hid the Red Towel? Learn Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story

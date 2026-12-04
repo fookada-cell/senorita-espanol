@@ -4,7 +4,7 @@ Files: `01-02 Donde esta la carta (Pajes reales).mp4` (10:34) + `.srt` + `.mp3` 
 Script: owner's script v4, 148 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
-**Where Is the Letter? in Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story about the Three Kings**
+**Where Is the Letter? Slow Spanish Story about the Three Kings (A1–A2) | Everyday Mysteries**
 
 Alternative 1: ¿Dónde está la carta? The Missing Letter to the Three Kings (A1–A2) | Everyday Mysteries
 Alternative 2: Who Took the Letter to the Kings? Learn Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story

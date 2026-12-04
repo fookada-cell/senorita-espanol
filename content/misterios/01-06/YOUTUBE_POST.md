@@ -4,7 +4,7 @@ Files: `01-06 Donde esta el roscon (Dia de Reyes).mp4` (9:22) + `.srt` + `.mp3` 
 Script: owner's script, 135 lines, ESCENA 1–18. Voices: Lucía = Valeria · Marcos = Andrés · Abuela Carmen = Estela · eleven_multilingual_v2, speed 0.7.
 
 ## Title
-**Where Is the Roscón? in Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story for Three Kings' Day**
+**Where Is the Roscón? Slow Spanish Story for Three Kings' Day (A1–A2) | Everyday Mysteries**
 
 Alternative 1: ¿Dónde está el roscón? A Día de Reyes Mystery in Spanish (A1–A2) | Everyday Mysteries
 Alternative 2: Who Ate the Roscón de Reyes? Learn Spanish (A1–A2) | Everyday Mysteries – Slow Spanish Story
