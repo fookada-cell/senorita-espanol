@@ -14,9 +14,9 @@ Voices: Mateo (El Faraon) reads his story in Spanish; Cristina is the English ho
 00:00 Introduction
 00:14 Listen in Spanish with subtitles
 05:55 With English translation
-16:54 Spanish only, no subtitles
+16:53 Spanish only, no subtitles
 22:41 Questions
-23:22 Vocabulary
+23:21 Vocabulary
 24:36 Expressions from Spain
 25:31 Closing
 
