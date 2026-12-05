@@ -1,7 +1,7 @@
 # YouTube post · SUNDAY EP09 · My First Camino de Santiago (Mateo)
 
 Files: `Senorita-SUNDAY-EP09-camino-de-santiago-full-video-subtitled-1080p-v1.mp4` (24:47) + `.srt` + `thumbnail.jpg`
-Voices: Cristina reads the story in Spanish; Daniel is the English host (as EP05–EP06). Eleven v4, slowed 0.7×. Same structure as EP05–EP08.
+Voices: Mateo (El Faraon) reads his story in Spanish; Cristina is the English host (as EP07–EP08). Eleven v4, slowed 0.7×. Same structure as EP05–EP08.
 
 ## Title
 **Learn Spanish with an Easy Story (My First Camino de Santiago) | DELE A2 Vocabulary**
