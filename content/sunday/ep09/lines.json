@@ -481,23 +481,23 @@
  },
  "M001": {
   "voice": "en",
-  "text": "Welcome! In this lesson, you will hear one easy story in Spanish from Spain, three times: first with Spanish subtitles, then with an English translation, and finally without subtitles. Then answer three questions and review DELE A2 phrases. Today, Mateo walks the Camino de Santiago to get his pilgrim certificate."
+  "text": "Welcome! This week Mateo walks the Camino de Santiago to get his pilgrim certificate. Listen first with Spanish subtitles."
  },
  "M002": {
   "voice": "en",
-  "text": "Now listen again, with translation. After each Spanish line, try to repeat it in the pause. Then you will hear the English."
+  "text": "Now listen again. Each Spanish line is followed by its English translation."
  },
  "M003": {
   "voice": "en",
-  "text": "Finally, listen one last time, without subtitles. Then try to answer the questions."
+  "text": "Now listen one last time, without story subtitles."
  },
  "M004": {
   "voice": "en",
-  "text": "Here are three questions. Pause the video and answer them in the comments!"
+  "text": "Here are three questions. Pause the video and answer out loud. You will have five seconds after each one."
  },
  "M005": {
   "voice": "en",
-  "text": "Now, useful phrases from the story, in order. Listen, repeat, then hear the English."
+  "text": "Now, sixteen useful words from the story. Spanish first, then English."
  },
  "M006": {
   "voice": "en",
@@ -526,246 +526,6 @@
  "Q3": {
   "voice": "es",
   "text": "¿Qué le pasa a Mateo en Portomarín y quién le ayuda?"
- },
- "V01": {
-  "voice": "es",
-  "text": "dejar el trabajo"
- },
- "V01e": {
-  "voice": "en",
-  "text": "to leave your job"
- },
- "V02": {
-  "voice": "es",
-  "text": "tener un objetivo"
- },
- "V02e": {
-  "voice": "en",
-  "text": "to have a goal"
- },
- "V03": {
-  "voice": "es",
-  "text": "hacer el Camino"
- },
- "V03e": {
-  "voice": "en",
-  "text": "to walk the Camino"
- },
- "V04": {
-  "voice": "es",
-  "text": "conseguir un certificado"
- },
- "V04e": {
-  "voice": "en",
-  "text": "to get a certificate"
- },
- "V05": {
-  "voice": "es",
-  "text": "coger un tren"
- },
- "V05e": {
-  "voice": "en",
-  "text": "to take a train"
- },
- "V06": {
-  "voice": "es",
-  "text": "llevar una mochila"
- },
- "V06e": {
-  "voice": "en",
-  "text": "to carry a backpack"
- },
- "V07": {
-  "voice": "es",
-  "text": "el chubasquero"
- },
- "V07e": {
-  "voice": "en",
-  "text": "the raincoat"
- },
- "V08": {
-  "voice": "es",
-  "text": "llueve mucho"
- },
- "V08e": {
-  "voice": "en",
-  "text": "it rains a lot"
- },
- "V09": {
-  "voice": "es",
-  "text": "el albergue de peregrinos"
- },
- "V09e": {
-  "voice": "en",
-  "text": "the pilgrims' hostel"
- },
- "V10": {
-  "voice": "es",
-  "text": "la credencial"
- },
- "V10e": {
-  "voice": "en",
-  "text": "the pilgrim passport"
- },
- "V11": {
-  "voice": "es",
-  "text": "poner un sello"
- },
- "V11e": {
-  "voice": "en",
-  "text": "to put a stamp"
- },
- "V12": {
-  "voice": "es",
-  "text": "seguir las flechas"
- },
- "V12e": {
-  "voice": "en",
-  "text": "to follow the arrows"
- },
- "V13": {
-  "voice": "es",
-  "text": "caminar a mi lado"
- },
- "V13e": {
-  "voice": "en",
-  "text": "to walk beside me"
- },
- "V14": {
-  "voice": "es",
-  "text": "tener los pies mojados"
- },
- "V14e": {
-  "voice": "en",
-  "text": "to have wet feet"
- },
- "V15": {
-  "voice": "es",
-  "text": "caminar despacio"
- },
- "V15e": {
-  "voice": "en",
-  "text": "to walk slowly"
- },
- "V16": {
-  "voice": "es",
-  "text": "parar en un bar"
- },
- "V16e": {
-  "voice": "en",
-  "text": "to stop at a bar"
- },
- "V17": {
-  "voice": "es",
-  "text": "pedir una sopa caliente"
- },
- "V17e": {
-  "voice": "en",
-  "text": "to order a hot soup"
- },
- "V18": {
-  "voice": "es",
-  "text": "cruzar un puente"
- },
- "V18e": {
-  "voice": "en",
-  "text": "to cross a bridge"
- },
- "V19": {
-  "voice": "es",
-  "text": "me duele el pie"
- },
- "V19e": {
-  "voice": "en",
-  "text": "my foot hurts"
- },
- "V20": {
-  "voice": "es",
-  "text": "tener una ampolla"
- },
- "V20e": {
-  "voice": "en",
-  "text": "to have a blister"
- },
- "V21": {
-  "voice": "es",
-  "text": "seguir caminando"
- },
- "V21e": {
-  "voice": "en",
-  "text": "to keep walking"
- },
- "V22": {
-  "voice": "es",
-  "text": "las literas"
- },
- "V22e": {
-  "voice": "en",
-  "text": "the bunk beds"
- },
- "V23": {
-  "voice": "es",
-  "text": "lavar los calcetines"
- },
- "V23e": {
-  "voice": "en",
-  "text": "to wash your socks"
- },
- "V24": {
-  "voice": "es",
-  "text": "cenar todos juntos"
- },
- "V24e": {
-  "voice": "en",
-  "text": "to have dinner all together"
- },
- "V25": {
-  "voice": "es",
-  "text": "madrugar"
- },
- "V25e": {
-  "voice": "en",
-  "text": "to get up early"
- },
- "V26": {
-  "voice": "es",
-  "text": "antes del amanecer"
- },
- "V26e": {
-  "voice": "en",
-  "text": "before sunrise"
- },
- "V27": {
-  "voice": "es",
-  "text": "no tener prisa"
- },
- "V27e": {
-  "voice": "en",
-  "text": "not to be in a hurry"
- },
- "V28": {
-  "voice": "es",
-  "text": "subir a una colina"
- },
- "V28e": {
-  "voice": "en",
-  "text": "to climb a hill"
- },
- "V29": {
-  "voice": "es",
-  "text": "darse un abrazo"
- },
- "V29e": {
-  "voice": "en",
-  "text": "to give each other a hug"
- },
- "V30": {
-  "voice": "es",
-  "text": "objetivo cumplido"
- },
- "V30e": {
-  "voice": "en",
-  "text": "goal achieved"
  },
  "S01": {
   "voice": "es",
@@ -806,5 +566,133 @@
  "F-GB": {
   "voice": "es",
   "text": "¡Buen Camino! Hasta la próxima."
+ },
+ "V01": {
+  "voice": "es",
+  "text": "el tren"
+ },
+ "V01e": {
+  "voice": "en",
+  "text": "the train"
+ },
+ "V02": {
+  "voice": "es",
+  "text": "la mochila"
+ },
+ "V02e": {
+  "voice": "en",
+  "text": "the backpack"
+ },
+ "V03": {
+  "voice": "es",
+  "text": "el chubasquero"
+ },
+ "V03e": {
+  "voice": "en",
+  "text": "the raincoat"
+ },
+ "V04": {
+  "voice": "es",
+  "text": "el albergue"
+ },
+ "V04e": {
+  "voice": "en",
+  "text": "the hostel"
+ },
+ "V05": {
+  "voice": "es",
+  "text": "la credencial"
+ },
+ "V05e": {
+  "voice": "en",
+  "text": "the pilgrim passport"
+ },
+ "V06": {
+  "voice": "es",
+  "text": "el sello"
+ },
+ "V06e": {
+  "voice": "en",
+  "text": "the stamp"
+ },
+ "V07": {
+  "voice": "es",
+  "text": "la concha"
+ },
+ "V07e": {
+  "voice": "en",
+  "text": "the scallop shell"
+ },
+ "V08": {
+  "voice": "es",
+  "text": "la flecha"
+ },
+ "V08e": {
+  "voice": "en",
+  "text": "the arrow"
+ },
+ "V09": {
+  "voice": "es",
+  "text": "el barro"
+ },
+ "V09e": {
+  "voice": "en",
+  "text": "the mud"
+ },
+ "V10": {
+  "voice": "es",
+  "text": "el caldo"
+ },
+ "V10e": {
+  "voice": "en",
+  "text": "the broth (soup)"
+ },
+ "V11": {
+  "voice": "es",
+  "text": "el puente"
+ },
+ "V11e": {
+  "voice": "en",
+  "text": "the bridge"
+ },
+ "V12": {
+  "voice": "es",
+  "text": "la ampolla"
+ },
+ "V12e": {
+  "voice": "en",
+  "text": "the blister"
+ },
+ "V13": {
+  "voice": "es",
+  "text": "las literas"
+ },
+ "V13e": {
+  "voice": "en",
+  "text": "the bunk beds"
+ },
+ "V14": {
+  "voice": "es",
+  "text": "madrugar"
+ },
+ "V14e": {
+  "voice": "en",
+  "text": "to get up early"
+ },
+ "V15": {
+  "voice": "es",
+  "text": "la colina"
+ },
+ "V15e": {
+  "voice": "en",
+  "text": "the hill"
+ },
+ "V16": {
+  "voice": "es",
+  "text": "el certificado"
+ },
+ "V16e": {
+  "voice": "en",
+  "text": "the certificate"
  }
 }
