@@ -1,0 +1,810 @@
+{
+ "F001": {
+  "voice": "es",
+  "text": "Hola, soy Mateo. Tengo cuarenta y cinco años."
+ },
+ "M011": {
+  "voice": "en",
+  "text": "Hi, I'm Mateo. I'm forty-five years old."
+ },
+ "F002": {
+  "voice": "es",
+  "text": "Dejé mi trabajo de oficina y ahora pruebo cosas nuevas."
+ },
+ "M012": {
+  "voice": "en",
+  "text": "I left my office job and now I try new things."
+ },
+ "F003": {
+  "voice": "es",
+  "text": "Mi gran objetivo para el año 2028 es hacer el Camino de Santiago."
+ },
+ "M013": {
+  "voice": "en",
+  "text": "My big goal for 2028 is to walk the Camino de Santiago."
+ },
+ "F004": {
+  "voice": "es",
+  "text": "Quiero caminar los últimos cien kilómetros, desde Sarria."
+ },
+ "M014": {
+  "voice": "en",
+  "text": "I want to walk the last hundred kilometres, from Sarria."
+ },
+ "F005": {
+  "voice": "es",
+  "text": "Al final, quiero conseguir la Compostela, el certificado del Camino."
+ },
+ "M015": {
+  "voice": "en",
+  "text": "At the end, I want to get the Compostela, the Camino certificate."
+ },
+ "F006": {
+  "voice": "es",
+  "text": "En mayo, cojo un tren de Madrid a Galicia."
+ },
+ "M016": {
+  "voice": "en",
+  "text": "In May, I take a train from Madrid to Galicia."
+ },
+ "F007": {
+  "voice": "es",
+  "text": "En mi mochila llevo poca ropa, un chubasquero y unas botas buenas."
+ },
+ "M017": {
+  "voice": "en",
+  "text": "In my backpack I carry few clothes, a raincoat and good boots."
+ },
+ "F008": {
+  "voice": "es",
+  "text": "Por la ventana veo colinas muy verdes."
+ },
+ "M018": {
+  "voice": "en",
+  "text": "Through the window I see very green hills."
+ },
+ "F009": {
+  "voice": "es",
+  "text": "En Galicia llueve mucho, por eso todo es verde."
+ },
+ "M019": {
+  "voice": "en",
+  "text": "It rains a lot in Galicia, that's why everything is green."
+ },
+ "F010": {
+  "voice": "es",
+  "text": "Llego a Sarria por la tarde, un poco nervioso."
+ },
+ "M020": {
+  "voice": "en",
+  "text": "I arrive in Sarria in the afternoon, a little nervous."
+ },
+ "F011": {
+  "voice": "es",
+  "text": "Duermo en un albergue de peregrinos."
+ },
+ "M021": {
+  "voice": "en",
+  "text": "I sleep in a pilgrims' hostel."
+ },
+ "F012": {
+  "voice": "es",
+  "text": "El hospitalero, Ramón, me da la credencial."
+ },
+ "M022": {
+  "voice": "en",
+  "text": "The host, Ramón, gives me the pilgrim passport."
+ },
+ "F013": {
+  "voice": "es",
+  "text": "Es un pasaporte del peregrino, con muchos cuadrados vacíos."
+ },
+ "M023": {
+  "voice": "en",
+  "text": "It's a pilgrim passport, with lots of empty squares."
+ },
+ "F014": {
+  "voice": "es",
+  "text": "Ramón pone el primer sello y sonríe: «Necesitas dos sellos cada día»."
+ },
+ "M024": {
+  "voice": "en",
+  "text": "Ramón puts in the first stamp and smiles: \"You need two stamps every day.\""
+ },
+ "F015": {
+  "voice": "es",
+  "text": "También me da una concha, el símbolo del Camino."
+ },
+ "M025": {
+  "voice": "en",
+  "text": "He also gives me a scallop shell, the symbol of the Camino."
+ },
+ "F016": {
+  "voice": "es",
+  "text": "Por la mañana empiezo a caminar a las siete."
+ },
+ "M026": {
+  "voice": "en",
+  "text": "In the morning I start walking at seven."
+ },
+ "F017": {
+  "voice": "es",
+  "text": "Sigo las flechas amarillas por bosques y pueblos pequeños."
+ },
+ "M027": {
+  "voice": "en",
+  "text": "I follow the yellow arrows through forests and small villages."
+ },
+ "F018": {
+  "voice": "es",
+  "text": "Todos los peregrinos dicen: «¡Buen Camino!»."
+ },
+ "M028": {
+  "voice": "en",
+  "text": "All the pilgrims say: \"Buen Camino!\""
+ },
+ "F019": {
+  "voice": "es",
+  "text": "Una mujer de Valencia camina a mi lado. Se llama Sofía."
+ },
+ "M029": {
+  "voice": "en",
+  "text": "A woman from Valencia walks beside me. Her name is Sofía."
+ },
+ "F020": {
+  "voice": "es",
+  "text": "Hablamos de nuestras vidas y el tiempo pasa rápido."
+ },
+ "M030": {
+  "voice": "en",
+  "text": "We talk about our lives and the time goes by quickly."
+ },
+ "F021": {
+  "voice": "es",
+  "text": "El segundo día llueve sin parar."
+ },
+ "M031": {
+  "voice": "en",
+  "text": "On the second day it rains non-stop."
+ },
+ "F022": {
+  "voice": "es",
+  "text": "Me pongo el chubasquero, pero tengo los pies mojados."
+ },
+ "M032": {
+  "voice": "en",
+  "text": "I put on my raincoat, but my feet are wet."
+ },
+ "F023": {
+  "voice": "es",
+  "text": "El camino tiene mucho barro y camino muy despacio."
+ },
+ "M033": {
+  "voice": "en",
+  "text": "The path has a lot of mud and I walk very slowly."
+ },
+ "F024": {
+  "voice": "es",
+  "text": "Después de veinte kilómetros, digo: «¡Estoy hecho polvo!»."
+ },
+ "M034": {
+  "voice": "en",
+  "text": "After twenty kilometres, I say: \"I'm exhausted!\""
+ },
+ "F025": {
+  "voice": "es",
+  "text": "Sofía se ríe: «Yo también, Mateo»."
+ },
+ "M035": {
+  "voice": "en",
+  "text": "Sofía laughs: \"Me too, Mateo.\""
+ },
+ "F026": {
+  "voice": "es",
+  "text": "Paramos en un bar de un pueblo muy pequeño."
+ },
+ "M036": {
+  "voice": "en",
+  "text": "We stop at a bar in a very small village."
+ },
+ "F027": {
+  "voice": "es",
+  "text": "Pedimos caldo gallego, una sopa caliente con verduras."
+ },
+ "M037": {
+  "voice": "en",
+  "text": "We order caldo gallego, a hot soup with vegetables."
+ },
+ "F028": {
+  "voice": "es",
+  "text": "También probamos pulpo con pimentón. ¡Qué rico!"
+ },
+ "M038": {
+  "voice": "en",
+  "text": "We also try octopus with paprika. Delicious!"
+ },
+ "F029": {
+  "voice": "es",
+  "text": "La camarera pone un sello en nuestras credenciales."
+ },
+ "M039": {
+  "voice": "en",
+  "text": "The waitress puts a stamp in our pilgrim passports."
+ },
+ "F030": {
+  "voice": "es",
+  "text": "Ya tengo seis sellos."
+ },
+ "M040": {
+  "voice": "en",
+  "text": "Now I have six stamps."
+ },
+ "F031": {
+  "voice": "es",
+  "text": "En Portomarín cruzamos un puente muy largo sobre un río."
+ },
+ "M041": {
+  "voice": "en",
+  "text": "In Portomarín we cross a very long bridge over a river."
+ },
+ "F032": {
+  "voice": "es",
+  "text": "De repente, me duele mucho el pie."
+ },
+ "M042": {
+  "voice": "en",
+  "text": "Suddenly, my foot hurts a lot."
+ },
+ "F033": {
+  "voice": "es",
+  "text": "Tengo una ampolla grande en el talón."
+ },
+ "M043": {
+  "voice": "en",
+  "text": "I have a big blister on my heel."
+ },
+ "F034": {
+  "voice": "es",
+  "text": "Sofía me da una tirita y dice: «¡Ánimo, Mateo! Tú puedes»."
+ },
+ "M044": {
+  "voice": "en",
+  "text": "Sofía gives me a plaster and says: \"Come on, Mateo! You can do it.\""
+ },
+ "F035": {
+  "voice": "es",
+  "text": "Me pongo calcetines secos y sigo caminando."
+ },
+ "M045": {
+  "voice": "en",
+  "text": "I put on dry socks and keep walking."
+ },
+ "F036": {
+  "voice": "es",
+  "text": "Por la noche, el albergue está lleno de peregrinos."
+ },
+ "M046": {
+  "voice": "en",
+  "text": "At night, the hostel is full of pilgrims."
+ },
+ "F037": {
+  "voice": "es",
+  "text": "Hay literas, una cocina grande y una lavadora."
+ },
+ "M047": {
+  "voice": "en",
+  "text": "There are bunk beds, a big kitchen and a washing machine."
+ },
+ "F038": {
+  "voice": "es",
+  "text": "Lavo mis calcetines y los cuelgo en la ventana."
+ },
+ "M048": {
+  "voice": "en",
+  "text": "I wash my socks and hang them in the window."
+ },
+ "F039": {
+  "voice": "es",
+  "text": "Cenamos todos juntos: pasta, ensalada y pan."
+ },
+ "M049": {
+  "voice": "en",
+  "text": "We all have dinner together: pasta, salad and bread."
+ },
+ "F040": {
+  "voice": "es",
+  "text": "A las diez apagan las luces. ¡Mañana hay que madrugar!"
+ },
+ "M050": {
+  "voice": "en",
+  "text": "At ten they turn off the lights. Tomorrow we have to get up early!"
+ },
+ "F041": {
+  "voice": "es",
+  "text": "Salgo antes del amanecer, con una linterna."
+ },
+ "M051": {
+  "voice": "en",
+  "text": "I leave before sunrise, with a torch."
+ },
+ "F042": {
+  "voice": "es",
+  "text": "Camino por un bosque de eucaliptos con niebla."
+ },
+ "M052": {
+  "voice": "en",
+  "text": "I walk through a eucalyptus forest with fog."
+ },
+ "F043": {
+  "voice": "es",
+  "text": "Huele muy bien, como a menta y a tierra mojada."
+ },
+ "M053": {
+  "voice": "en",
+  "text": "It smells very good, like mint and wet earth."
+ },
+ "F044": {
+  "voice": "es",
+  "text": "Me duelen las piernas, pero estoy muy tranquilo."
+ },
+ "M054": {
+  "voice": "en",
+  "text": "My legs hurt, but I feel very calm."
+ },
+ "F045": {
+  "voice": "es",
+  "text": "Pienso: no tengo prisa. El Camino es el viaje, no la meta."
+ },
+ "M055": {
+  "voice": "en",
+  "text": "I think: I'm not in a hurry. The Camino is the journey, not the goal."
+ },
+ "F046": {
+  "voice": "es",
+  "text": "El último día, subimos a una colina: el Monte do Gozo."
+ },
+ "M056": {
+  "voice": "en",
+  "text": "On the last day, we climb a hill: Monte do Gozo."
+ },
+ "F047": {
+  "voice": "es",
+  "text": "Desde allí, por fin vemos las torres de la catedral."
+ },
+ "M057": {
+  "voice": "en",
+  "text": "From there, we finally see the towers of the cathedral."
+ },
+ "F048": {
+  "voice": "es",
+  "text": "Sofía grita: «¡Mira, Mateo! ¡Santiago!»."
+ },
+ "M058": {
+  "voice": "en",
+  "text": "Sofía shouts: \"Look, Mateo! Santiago!\""
+ },
+ "F049": {
+  "voice": "es",
+  "text": "Solo faltan cinco kilómetros."
+ },
+ "M059": {
+  "voice": "en",
+  "text": "There are only five kilometres to go."
+ },
+ "F050": {
+  "voice": "es",
+  "text": "Caminamos más rápido. ¡Ya no siento la ampolla!"
+ },
+ "M060": {
+  "voice": "en",
+  "text": "We walk faster. I can't feel the blister any more!"
+ },
+ "F051": {
+  "voice": "es",
+  "text": "A las doce llegamos a la plaza del Obradoiro."
+ },
+ "M061": {
+  "voice": "en",
+  "text": "At twelve we arrive at the Plaza del Obradoiro."
+ },
+ "F052": {
+  "voice": "es",
+  "text": "La catedral es enorme y muy bonita."
+ },
+ "M062": {
+  "voice": "en",
+  "text": "The cathedral is huge and very beautiful."
+ },
+ "F053": {
+  "voice": "es",
+  "text": "Muchos peregrinos se sientan en el suelo, cansados y felices."
+ },
+ "M063": {
+  "voice": "en",
+  "text": "Lots of pilgrims sit on the ground, tired and happy."
+ },
+ "F054": {
+  "voice": "es",
+  "text": "Sofía y yo nos damos un abrazo."
+ },
+ "M064": {
+  "voice": "en",
+  "text": "Sofía and I give each other a hug."
+ },
+ "F055": {
+  "voice": "es",
+  "text": "Estoy tan contento que casi lloro."
+ },
+ "M065": {
+  "voice": "en",
+  "text": "I'm so happy that I almost cry."
+ },
+ "F056": {
+  "voice": "es",
+  "text": "Por la tarde vamos a la Oficina del Peregrino."
+ },
+ "M066": {
+  "voice": "en",
+  "text": "In the afternoon we go to the Pilgrim's Office."
+ },
+ "F057": {
+  "voice": "es",
+  "text": "Una chica mira mi credencial: está llena de sellos."
+ },
+ "M067": {
+  "voice": "en",
+  "text": "A girl looks at my pilgrim passport: it's full of stamps."
+ },
+ "F058": {
+  "voice": "es",
+  "text": "Escribe mi nombre en latín y me da la Compostela."
+ },
+ "M068": {
+  "voice": "en",
+  "text": "She writes my name in Latin and gives me the Compostela."
+ },
+ "F059": {
+  "voice": "es",
+  "text": "¡Objetivo cumplido! Mi primer gran reto de 2028."
+ },
+ "M069": {
+  "voice": "en",
+  "text": "Goal achieved! My first big challenge of 2028."
+ },
+ "F060": {
+  "voice": "es",
+  "text": "Sofía me pregunta: «¿Y el año que viene?». Yo sonrío: «¡El Camino del Norte!»."
+ },
+ "M070": {
+  "voice": "en",
+  "text": "Sofía asks me: \"And next year?\" I smile: \"The Northern Way!\""
+ },
+ "M001": {
+  "voice": "en",
+  "text": "Welcome! In this lesson, you will hear one easy story in Spanish from Spain, three times: first with Spanish subtitles, then with an English translation, and finally without subtitles. Then answer three questions and review DELE A2 phrases. Today, Mateo walks the Camino de Santiago to get his pilgrim certificate."
+ },
+ "M002": {
+  "voice": "en",
+  "text": "Now listen again, with translation. After each Spanish line, try to repeat it in the pause. Then you will hear the English."
+ },
+ "M003": {
+  "voice": "en",
+  "text": "Finally, listen one last time, without subtitles. Then try to answer the questions."
+ },
+ "M004": {
+  "voice": "en",
+  "text": "Here are three questions. Pause the video and answer them in the comments!"
+ },
+ "M005": {
+  "voice": "en",
+  "text": "Now, useful phrases from the story, in order. Listen, repeat, then hear the English."
+ },
+ "M006": {
+  "voice": "en",
+  "text": "Now, three expressions you will hear in Spain."
+ },
+ "M008": {
+  "voice": "en",
+  "text": "Tell me in the comments: what is your big goal for this year?"
+ },
+ "M009": {
+  "voice": "en",
+  "text": "Subscribe, so you do not miss Mateo's next adventure."
+ },
+ "M010": {
+  "voice": "en",
+  "text": "Hasta la próxima, and see you next time!"
+ },
+ "Q1": {
+  "voice": "es",
+  "text": "¿Cuál es el gran objetivo de Mateo para 2028?"
+ },
+ "Q2": {
+  "voice": "es",
+  "text": "¿Por qué necesita Mateo sellos en su credencial?"
+ },
+ "Q3": {
+  "voice": "es",
+  "text": "¿Qué le pasa a Mateo en Portomarín y quién le ayuda?"
+ },
+ "V01": {
+  "voice": "es",
+  "text": "dejar el trabajo"
+ },
+ "V01e": {
+  "voice": "en",
+  "text": "to leave your job"
+ },
+ "V02": {
+  "voice": "es",
+  "text": "tener un objetivo"
+ },
+ "V02e": {
+  "voice": "en",
+  "text": "to have a goal"
+ },
+ "V03": {
+  "voice": "es",
+  "text": "hacer el Camino"
+ },
+ "V03e": {
+  "voice": "en",
+  "text": "to walk the Camino"
+ },
+ "V04": {
+  "voice": "es",
+  "text": "conseguir un certificado"
+ },
+ "V04e": {
+  "voice": "en",
+  "text": "to get a certificate"
+ },
+ "V05": {
+  "voice": "es",
+  "text": "coger un tren"
+ },
+ "V05e": {
+  "voice": "en",
+  "text": "to take a train"
+ },
+ "V06": {
+  "voice": "es",
+  "text": "llevar una mochila"
+ },
+ "V06e": {
+  "voice": "en",
+  "text": "to carry a backpack"
+ },
+ "V07": {
+  "voice": "es",
+  "text": "el chubasquero"
+ },
+ "V07e": {
+  "voice": "en",
+  "text": "the raincoat"
+ },
+ "V08": {
+  "voice": "es",
+  "text": "llueve mucho"
+ },
+ "V08e": {
+  "voice": "en",
+  "text": "it rains a lot"
+ },
+ "V09": {
+  "voice": "es",
+  "text": "el albergue de peregrinos"
+ },
+ "V09e": {
+  "voice": "en",
+  "text": "the pilgrims' hostel"
+ },
+ "V10": {
+  "voice": "es",
+  "text": "la credencial"
+ },
+ "V10e": {
+  "voice": "en",
+  "text": "the pilgrim passport"
+ },
+ "V11": {
+  "voice": "es",
+  "text": "poner un sello"
+ },
+ "V11e": {
+  "voice": "en",
+  "text": "to put a stamp"
+ },
+ "V12": {
+  "voice": "es",
+  "text": "seguir las flechas"
+ },
+ "V12e": {
+  "voice": "en",
+  "text": "to follow the arrows"
+ },
+ "V13": {
+  "voice": "es",
+  "text": "caminar a mi lado"
+ },
+ "V13e": {
+  "voice": "en",
+  "text": "to walk beside me"
+ },
+ "V14": {
+  "voice": "es",
+  "text": "tener los pies mojados"
+ },
+ "V14e": {
+  "voice": "en",
+  "text": "to have wet feet"
+ },
+ "V15": {
+  "voice": "es",
+  "text": "caminar despacio"
+ },
+ "V15e": {
+  "voice": "en",
+  "text": "to walk slowly"
+ },
+ "V16": {
+  "voice": "es",
+  "text": "parar en un bar"
+ },
+ "V16e": {
+  "voice": "en",
+  "text": "to stop at a bar"
+ },
+ "V17": {
+  "voice": "es",
+  "text": "pedir una sopa caliente"
+ },
+ "V17e": {
+  "voice": "en",
+  "text": "to order a hot soup"
+ },
+ "V18": {
+  "voice": "es",
+  "text": "cruzar un puente"
+ },
+ "V18e": {
+  "voice": "en",
+  "text": "to cross a bridge"
+ },
+ "V19": {
+  "voice": "es",
+  "text": "me duele el pie"
+ },
+ "V19e": {
+  "voice": "en",
+  "text": "my foot hurts"
+ },
+ "V20": {
+  "voice": "es",
+  "text": "tener una ampolla"
+ },
+ "V20e": {
+  "voice": "en",
+  "text": "to have a blister"
+ },
+ "V21": {
+  "voice": "es",
+  "text": "seguir caminando"
+ },
+ "V21e": {
+  "voice": "en",
+  "text": "to keep walking"
+ },
+ "V22": {
+  "voice": "es",
+  "text": "las literas"
+ },
+ "V22e": {
+  "voice": "en",
+  "text": "the bunk beds"
+ },
+ "V23": {
+  "voice": "es",
+  "text": "lavar los calcetines"
+ },
+ "V23e": {
+  "voice": "en",
+  "text": "to wash your socks"
+ },
+ "V24": {
+  "voice": "es",
+  "text": "cenar todos juntos"
+ },
+ "V24e": {
+  "voice": "en",
+  "text": "to have dinner all together"
+ },
+ "V25": {
+  "voice": "es",
+  "text": "madrugar"
+ },
+ "V25e": {
+  "voice": "en",
+  "text": "to get up early"
+ },
+ "V26": {
+  "voice": "es",
+  "text": "antes del amanecer"
+ },
+ "V26e": {
+  "voice": "en",
+  "text": "before sunrise"
+ },
+ "V27": {
+  "voice": "es",
+  "text": "no tener prisa"
+ },
+ "V27e": {
+  "voice": "en",
+  "text": "not to be in a hurry"
+ },
+ "V28": {
+  "voice": "es",
+  "text": "subir a una colina"
+ },
+ "V28e": {
+  "voice": "en",
+  "text": "to climb a hill"
+ },
+ "V29": {
+  "voice": "es",
+  "text": "darse un abrazo"
+ },
+ "V29e": {
+  "voice": "en",
+  "text": "to give each other a hug"
+ },
+ "V30": {
+  "voice": "es",
+  "text": "objetivo cumplido"
+ },
+ "V30e": {
+  "voice": "en",
+  "text": "goal achieved"
+ },
+ "S01": {
+  "voice": "es",
+  "text": "¡Buen Camino!"
+ },
+ "S01e": {
+  "voice": "en",
+  "text": "\"¡Buen Camino!\" is what pilgrims say to each other on the Camino: \"Have a good walk!\""
+ },
+ "S01x": {
+  "voice": "es",
+  "text": "Todos los peregrinos dicen: «¡Buen Camino!»."
+ },
+ "S02": {
+  "voice": "es",
+  "text": "Estoy hecho polvo"
+ },
+ "S02e": {
+  "voice": "en",
+  "text": "\"Estoy hecho polvo\" means \"I'm exhausted\". Literally: \"I'm made of dust\"."
+ },
+ "S02x": {
+  "voice": "es",
+  "text": "Después de veinte kilómetros, digo: «¡Estoy hecho polvo!»."
+ },
+ "S03": {
+  "voice": "es",
+  "text": "¡Ánimo!"
+ },
+ "S03e": {
+  "voice": "en",
+  "text": "\"¡Ánimo!\" means \"Come on! You can do it!\" You say it to encourage someone."
+ },
+ "S03x": {
+  "voice": "es",
+  "text": "Sofía me da una tirita y dice: «¡Ánimo, Mateo! Tú puedes»."
+ },
+ "F-GB": {
+  "voice": "es",
+  "text": "¡Buen Camino! Hasta la próxima."
+ }
+}
