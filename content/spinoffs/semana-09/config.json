@@ -1,0 +1,159 @@
+{
+ "slug": "Senorita-SUNDAY-Conversation-EP09",
+ "series_title": "Conversaciones en el Camino",
+ "intro_sub": "Mi primer Camino de Santiago · A1–A2 · Español de España",
+ "outro_sub": "Hasta la próxima semana · Señorita Christina Español",
+ "other_speakers": [
+  "Ramon",
+  "Sofia",
+  "Camarera",
+  "Empleada"
+ ],
+ "titles": [
+  "En el albergue",
+  "En el camino",
+  "En el bar del pueblo",
+  "En la Oficina del Peregrino"
+ ],
+ "spots": {},
+ "key_phrases": [
+  [
+   [
+    "¿Tiene una cama libre?",
+    "Do you have a free bed?"
+   ],
+   [
+    "Son doce euros la noche.",
+    "It's twelve euros a night."
+   ],
+   [
+    "la credencial",
+    "the pilgrim passport"
+   ],
+   [
+    "¿Para qué sirve?",
+    "What is it for?"
+   ],
+   [
+    "dos sellos cada día",
+    "two stamps every day"
+   ],
+   [
+    "¿A qué hora cierra?",
+    "What time does it close?"
+   ]
+  ],
+  [
+   [
+    "¡Buen Camino!",
+    "Have a good Camino!"
+   ],
+   [
+    "¿Es tu primer día?",
+    "Is it your first day?"
+   ],
+   [
+    "Encantada.",
+    "Nice to meet you."
+   ],
+   [
+    "¿Por qué haces el Camino?",
+    "Why are you doing the Camino?"
+   ],
+   [
+    "¿Cuántos kilómetros?",
+    "How many kilometres?"
+   ],
+   [
+    "¿Caminamos juntos?",
+    "Shall we walk together?"
+   ]
+  ],
+  [
+   [
+    "¿Qué os pongo?",
+    "What can I get you (all)?"
+   ],
+   [
+    "Estoy hecho polvo.",
+    "I'm exhausted."
+   ],
+   [
+    "algo caliente",
+    "something hot"
+   ],
+   [
+    "una ración para compartir",
+    "a portion to share"
+   ],
+   [
+    "¿Queréis un sello?",
+    "Do you want a stamp?"
+   ],
+   [
+    "¿Cuánto es?",
+    "How much is it?"
+   ]
+  ],
+  [
+   [
+    "¿Vienes a por…?",
+    "Are you here for…?"
+   ],
+   [
+    "Acabo de llegar.",
+    "I've just arrived."
+   ],
+   [
+    "¡Enhorabuena!",
+    "Congratulations!"
+   ],
+   [
+    "¿Desde dónde has caminado?",
+    "Where did you walk from?"
+   ],
+   [
+    "un reto personal",
+    "a personal challenge"
+   ],
+   [
+    "¡Objetivo cumplido!",
+    "Goal achieved!"
+   ]
+  ]
+ ],
+ "narration": {
+  "intro": "[excited] Welcome! [cheerfully] Today, practise real conversations from Mateo's first Camino de Santiago! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: at the pilgrims' hostel!",
+  "c2": "[cheerfully] Conversation two: on the Camino!",
+  "c3": "[cheerfully] Conversation three: at the village bar!",
+  "c4": "[cheerfully] Conversation four: at the Pilgrim's Office!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Mateo": "MQOw6rAjjxLeifjqjuCo",
+  "Ramon": "dabBScGPxrhZRE621vIm",
+  "Sofia": "1eHrpOW5l98cxiSRjbzJ",
+  "Camarera": "SDVJaMLoJa7wc3s2sn7d",
+  "Empleada": "jQvo2VZEqNV6YXEBghzl"
+ },
+ "thumbnail": {
+  "line1": "Mi primer Camino de",
+  "line2": "Santiago",
+  "sub": "(My First Camino de Santiago)",
+  "banner": "Conversación real · A1–A2",
+  "show_logo": false
+ },
+ "narrator_voice": "ZMK5OD2jmsdse3EKE4W5",
+ "narration_language": null,
+ "voice_speeds": {},
+ "narrator_model": "eleven_v4",
+ "narrator_settings": {
+  "stability": 0.0,
+  "similarity_boost": 0.75
+ },
+ "main_speaker": "Mateo",
+ "dialogue_model": "eleven_v4",
+ "post_tempo": 0.7
+}
