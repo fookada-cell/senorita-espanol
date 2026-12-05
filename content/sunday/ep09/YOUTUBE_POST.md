@@ -1,6 +1,6 @@
 # YouTube post · SUNDAY EP09 · My First Camino de Santiago (Mateo)
 
-Files: `Senorita-SUNDAY-EP09-camino-de-santiago-full-video-subtitled-1080p-v1.mp4` (24:47) + `.srt` + `thumbnail.jpg`
+Files: `Senorita-SUNDAY-EP09-camino-de-santiago-full-video-subtitled-1080p-v1.mp4` (25:53) + `.srt` + `thumbnail.jpg`
 Voices: Mateo (El Faraon) reads his story in Spanish; Cristina is the English host (as EP07–EP08). Eleven v4, slowed 0.7×. Same structure as EP05–EP08.
 
 ## Title
@@ -12,13 +12,13 @@ Voices: Mateo (El Faraon) reads his story in Spanish; Cristina is the English ho
 
 ⏱️ Chapters
 00:00 Introduction
-00:12 Listen in Spanish with subtitles
-05:28 With English translation
-16:17 Spanish only, no subtitles
-21:39 Questions
-22:18 Vocabulary
-23:30 Expressions from Spain
-24:26 Closing
+00:14 Listen in Spanish with subtitles
+05:55 With English translation
+16:54 Spanish only, no subtitles
+22:41 Questions
+23:22 Vocabulary
+24:36 Expressions from Spain
+25:31 Closing
 
 Mateo has a big goal for 2028: to walk the Camino de Santiago and get his pilgrim certificate, the Compostela. He takes a train to Galicia, gets his first stamp in a pilgrims' hostel in Sarria, meets Sofía from Valencia, walks through rain and mud, eats octopus in a village bar, gets a blister in Portomarín, and finally arrives at the cathedral of Santiago.
 
@@ -45,6 +45,6 @@ DELE A2, DELE A2 vocabulary, DELE A2 preparation, learn spanish, spanish story, 
 
 ## Video elements
 - Subtitles: upload the `.srt` (With timing)
-- End screen from 24:28: previous Sunday story (EP08) + Best for viewer + Subscribe
+- End screen from 25:33: previous Sunday story (EP08) + Best for viewer + Subscribe
 - Quiz: **¿Qué significa "Estoy hecho polvo"?** ✅ I'm exhausted · ❌ I'm made of dust · ❌ I'm very dirty. *Explanation:* literally "I'm made into dust", it means "I'm exhausted".
 - Playlist: SUNDAY SERIES · Easy Spanish Stories for Beginners (A1–A2)
