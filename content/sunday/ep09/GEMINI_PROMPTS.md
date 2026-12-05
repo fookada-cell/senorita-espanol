@@ -36,7 +36,7 @@ Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulder
 No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
 ```
 
-### 4 · scene-01 · Madrid, January: a goal for 2028
+### 4 · scene-01 · Madrid, January: a goal for 2027
 📎 sheet-mateo-camino
 ```
 Mateo exactly as in his attached character sheet (mid-40s, tousled dark auburn-brown wavy hair, light stubble, sage-green shirt with rolled sleeves, charcoal hiking trousers, tan boots, brown backpack with a white scallop shell). In this scene: no backpack, no stick. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.

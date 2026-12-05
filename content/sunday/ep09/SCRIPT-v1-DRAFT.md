@@ -8,12 +8,12 @@ New characters: **Sofía** (pilgrim from Valencia), **Ramón** (hostel host). Me
 
 ## Story (Mateo · 12 scenes · 60 lines)
 
-### Scene 01 · Madrid, January: a goal for 2028
+### Scene 01 · Madrid, January: a goal for 2027
 | ID | Spanish | English |
 |---|---|---|
 | F001 | Hola, soy Mateo. Tengo cuarenta y cinco años. | Hi, I'm Mateo. I'm forty-five years old. |
 | F002 | Dejé mi trabajo de oficina y ahora pruebo cosas nuevas. | I left my office job and now I try new things. |
-| F003 | Mi gran objetivo para el año 2028 es hacer el Camino de Santiago. | My big goal for 2028 is to walk the Camino de Santiago. |
+| F003 | Mi gran objetivo para el año 2027 es hacer el Camino de Santiago. | My big goal for 2027 is to walk the Camino de Santiago. |
 | F004 | Quiero caminar los últimos cien kilómetros, desde Sarria. | I want to walk the last hundred kilometres, from Sarria. |
 | F005 | Al final, quiero conseguir la Compostela, el certificado del Camino. | At the end, I want to get the Compostela, the Camino certificate. |
 
@@ -113,11 +113,11 @@ New characters: **Sofía** (pilgrim from Valencia), **Ramón** (hostel host). Me
 | F056 | Por la tarde vamos a la Oficina del Peregrino. | In the afternoon we go to the Pilgrim's Office. |
 | F057 | Una chica mira mi credencial: está llena de sellos. | A girl looks at my pilgrim passport: it's full of stamps. |
 | F058 | Escribe mi nombre en latín y me da la Compostela. | She writes my name in Latin and gives me the Compostela. |
-| F059 | ¡Objetivo cumplido! Mi primer gran reto de 2028. | Goal achieved! My first big challenge of 2028. |
+| F059 | ¡Objetivo cumplido! Mi primer gran reto de 2027. | Goal achieved! My first big challenge of 2027. |
 | F060 | Sofía me pregunta: «¿Y el año que viene?». Yo sonrío: «¡El Camino del Norte!». | Sofía asks me: "And next year?" I smile: "The Northern Way!" |
 
 ## Questions (answer in the comments)
-- **Q1:** ¿Cuál es el gran objetivo de Mateo para 2028? — *key: Hacer el Camino de Santiago y conseguir la Compostela. (F003)*
+- **Q1:** ¿Cuál es el gran objetivo de Mateo para 2027? — *key: Hacer el Camino de Santiago y conseguir la Compostela. (F003)*
 - **Q2:** ¿Por qué necesita Mateo sellos en su credencial? — *key: Para conseguir la Compostela: dos sellos cada día. (F014)*
 - **Q3:** ¿Qué le pasa a Mateo en Portomarín y quién le ayuda? — *key: Tiene una ampolla en el pie; Sofía le ayuda. (F033)*
 

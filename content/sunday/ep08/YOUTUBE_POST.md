@@ -45,6 +45,6 @@ DELE A2, DELE A2 vocabulary, DELE A2 preparation, DELE A2 Spanish exam, DELE exa
 
 ## Video elements
 - Subtitles: upload the `.srt` (With timing)
-- End screen from 26:33: previous Sunday story (EP07) + Best for viewer + Subscribe
+- End screen from 26:33: previous Sunday story (EP09) + Best for viewer + Subscribe
 - Quiz: **¿Qué significa "¡Qué mala pata!"?** ✅ What bad luck! · ❌ What a bad painting! · ❌ What a funny leg! *Explanation:* literally "what a bad paw", it means "what bad luck!"
 - Playlist: SUNDAY SERIES · Small Story Español

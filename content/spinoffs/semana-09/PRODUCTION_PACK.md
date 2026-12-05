@@ -37,7 +37,7 @@
 | 5 | Sofia | Encantada. Yo soy Sofía, de Valencia. | Nice to meet you. I'm Sofía, from Valencia. |
 | 6 | Mateo | ¿Por qué haces el Camino? | Why are you walking the Camino? |
 | 7 | Sofia | Para pensar y desconectar. ¿Y tú? | To think and disconnect. And you? |
-| 8 | Mateo | Es mi gran objetivo para 2028. | It's my big goal for 2028. |
+| 8 | Mateo | Es mi gran objetivo para 2027. | It's my big goal for 2027. |
 | 9 | Sofia | ¡Qué bien! ¿Cuántos kilómetros haces hoy? | Great! How many kilometres are you doing today? |
 | 10 | Mateo | Unos veinte. Hasta Portomarín. | About twenty. To Portomarín. |
 | 11 | Sofia | Yo también. ¿Caminamos juntos? | Me too. Shall we walk together? |
