@@ -1,0 +1,71 @@
+{
+ "slug": "Senorita-SUNDAY-EP10-mi-primer-mercadillo-full-video-subtitled-1080p-v3test",
+ "voices": {
+  "es": "dNjJKg63Fr5AXwIdkATa",
+  "en": "ZMK5OD2jmsdse3EKE4W5"
+ },
+ "voice_names": {
+  "es": "Cristina (Marina)",
+  "en": "Daniel"
+ },
+ "tempo": 0.7,
+ "skip": [],
+ "v3": true,
+ "listen3_tempo": 1.0,
+ "scenes": {
+  "01": [
+   1,
+   5
+  ],
+  "02": [
+   6,
+   10
+  ],
+  "03": [
+   11,
+   15
+  ],
+  "04": [
+   16,
+   20
+  ],
+  "05": [
+   21,
+   25
+  ],
+  "06": [
+   26,
+   30
+  ],
+  "07": [
+   31,
+   35
+  ],
+  "08": [
+   36,
+   40
+  ],
+  "09": [
+   41,
+   45
+  ],
+  "10": [
+   46,
+   50
+  ],
+  "11": [
+   51,
+   55
+  ],
+  "12": [
+   56,
+   60
+  ]
+ },
+ "question_scene": "07",
+ "slang_scenes": {
+  "S01": "06",
+  "S02": "07",
+  "S03": "09"
+ }
+}

@@ -7,7 +7,11 @@ Format 2 (config "format": 2, EP09 onwards): 3-step roadmap card at the intro an
 a "Repite · Your turn" pause after every Spanish line in listen 2 (line length + 1 s), questions say "answer in the comments",
 vocabulary = 25-35 phrases in story order with a repeat pause. EP01-EP08 (no "format" key) render exactly as before.
 
-Usage: python3 tools/sunday/build_episode.py content/sunday/epXX [preview|chapters|testNN]
+v3 test (config "v3": true, EP10 onwards): the host opening names the three steps (text in lines.json),
+listen 3 plays at natural speed (config "listen3_tempo": 1.0, audio-fast/ made by voices.py),
+an animated Subscribe pop-up after listen 1 and at the closing, and separate Spanish / English caption files.
+
+Usage: python3 tools/sunday/build_episode.py content/sunday/epXX [preview|chapters|captions|v2check|testNN]
 Inputs in the episode folder: lines.json, config.json, audio/<ID>.wav (tools/sunday/voices.py), scenes/scene-NN.jpg
 """
 import os, sys, json, math, subprocess, wave
@@ -21,6 +25,9 @@ L = json.load(open(f"{EP}/lines.json", encoding="utf-8"))
 OUT = f"{EP}/out"; os.makedirs(OUT, exist_ok=True)
 WID, HEI, FPS, SR = 1920, 1080, 30, 44100
 V2 = C.get("format", 1) >= 2   # EP09+: repeat gaps, 3-step roadmap, comment questions, phrase vocab
+V3 = bool(C.get("v3"))         # EP10 test: natural-speed listen 3, subscribe pop-ups, split captions
+FAST = V3 and C.get("listen3_tempo") is not None
+sys.path.insert(0, f"{REPO}/tools/spinoff"); import subscribe
 FONTS = f"{REPO}/tools/spinoff/fonts"
 
 def mont(size, w="SemiBold"):
@@ -135,7 +142,8 @@ def turn_pill(frame, text="Repite · Your turn"):
 
 # ---------- audio ----------
 def load(id_):
-    with wave.open(f"{EP}/audio/{id_}.wav") as w:
+    fast = id_.endswith("@fast"); id_ = id_.replace("@fast", "")
+    with wave.open(f"{EP}/{'audio-fast' if fast else 'audio'}/{id_}.wav") as w:
         a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
     return a
 CL = {}
@@ -145,15 +153,16 @@ def clip(i):
 def dur(i): return len(clip(i)) / SR
 
 # ---------- timeline ----------
-EV, AUD, CH = [], [], []
+EV, AUD, CH, SUBS = [], [], [], []
 t = 0.0
 def gap(s, **v):
     global t
     if s > 0: EV.append(dict(start=t, end=t + s, **v)); t += s
-def say(i, post=0.0, **v):
+def say(i, post=0.0, fast=False, **v):
     global t
-    AUD.append((t, i)); d = dur(i)
-    EV.append(dict(start=t, end=t + d + post, **v)); t += d + post
+    a = i + "@fast" if fast else i
+    AUD.append((t, a)); d = dur(a)
+    EV.append(dict(start=t, end=t + d + post, id=i, **v)); t += d + post
 def chapter(name): CH.append((t, name))
 
 F = sorted([k for k in L if k[0] == "F" and k[1:].isdigit()], key=lambda k: int(k[1:]))
@@ -170,19 +179,20 @@ for i, f in enumerate(F):
     say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f), sub=(L[f]["text"], "es"))
 gap(0.6, img=last)
 chapter("With English translation")
+if V3: SUBS.append(t)
 say("M002", 0.9, img=first, sub=(L["M002"]["text"], "en"), **(dict(blur=True, road=2) if V2 else {}))
 for i, f in enumerate(F):
     k = scene_of(f)
-    say(f, 0.2 if V2 else 0.4, img=k, sub=(L[f]["text"], "es"))
+    say(f, 0.2 if V2 else 0.4, img=k, sub=(L[f]["text"], "es"), pair=True)
     if V2: gap(round(dur(f) + 1.0, 2), img=k, sub=(L[f]["text"], "es"), turn=True)
     nxt = F[i + 1] if i + 1 < len(F) else None
-    say(M(f), 1.0 if (nxt and scene_of(nxt) != k) else 0.7, img=k, sub=(L[M(f)]["text"], "en"))
+    say(M(f), 1.0 if (nxt and scene_of(nxt) != k) else 0.7, img=k, sub=(L[M(f)]["text"], "en"), tr=True)
 gap(0.6, img=last)
 chapter("Spanish only, no subtitles")
 say("M003", 0.9, img=first, sub=(L["M003"]["text"], "en"), **(dict(blur=True, road=3) if V2 else {}))
 for i, f in enumerate(F):
     nxt = F[i + 1] if i + 1 < len(F) else None
-    say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f))
+    say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f), fast=FAST)
 gap(1.0, img=last)
 chapter("Questions")
 qs = C.get("question_scene", first)
@@ -199,24 +209,25 @@ for n, v in enumerate(vs, 1):
     img = scene_of(f"F{C.get('vocab_lines', {}).get(v, 30):03d}") if C.get("vocab_lines") else qs
     card = ("Vocabulario" + (f" · {n}/{len(vs)}" if V2 else ""), L[v]["text"], L[v + "e"]["text"])
     if V2:
-        say(v, 0.2, img=img, blur=True, card=card[:2] + ("",))
+        say(v, 0.2, img=img, blur=True, card=card[:2] + ("",), pair=True)
         gap(round(dur(v) + 1.0, 2), img=img, blur=True, card=card[:2] + ("",), turn=True)
-        say(v + "e", 0.6, img=img, blur=True, card=card)
+        say(v + "e", 0.6, img=img, blur=True, card=card, tr=True)
     else:
-        say(v, 0.3, img=img, blur=True, card=card)
-        say(v + "e", 0.5, img=img, blur=True, card=card)
+        say(v, 0.3, img=img, blur=True, card=card, pair=True)
+        say(v + "e", 0.5, img=img, blur=True, card=card, tr=True)
 gap(0.6, img=qs, blur=True)
 chapter("Expressions from Spain")
 say("M006", 0.8, img=qs, blur=True, card=("", "Expresiones de España", "Expressions you will hear in Spain"))
 for s in sorted([k for k in L if k[0] == "S" and k[1:].isdigit()]):
     sc = C.get("slang_scenes", {}).get(s, qs)
     card = ("Expresión", L[s]["text"], L[s + "e"]["text"], "España")
-    say(s, 0.3, img=sc, blur=True, card=card)
-    say(s + "e", 0.4, img=sc, blur=True, card=card)
+    say(s, 0.3, img=sc, blur=True, card=card, pair=True)
+    say(s + "e", 0.4, img=sc, blur=True, card=card, tr=True)
     say(s + "x", 0.8, img=sc, sub=(L[s + "x"]["text"], "es"))
 gap(0.6, img=last)
 chapter("Closing")
 for m in [k for k in ("M007", "M008", "M009", "M010") if k in L and k not in C.get("skip", [])]:
+    if V3 and m == "M009": SUBS.append(t)
     say(m, 0.6, img=last, sub=(L[m]["text"], "en"))
 say("F-GB", 2.5, img=last)
 TOTAL = t
@@ -246,12 +257,15 @@ def base_frame(e):
 CACHE = {}
 def frame_at(tt, idx=[0]):
     while idx[0] + 1 < len(EV) and tt >= EV[idx[0]]["end"]: idx[0] += 1
-    e = EV[idx[0]]; key = (e["img"], e.get("blur"), str(e.get("card")), str(e.get("sub")), e.get("road"), e.get("turn"))
+    e = EV[idx[0]]
+    key = (e["img"], e.get("blur"), str(e.get("card")), str(e.get("sub")), e.get("road"), e.get("turn"))
     if key not in CACHE:
         if len(CACHE) > 40: CACHE.clear()
         CACHE[key] = base_frame(e)
     fr = CACHE[key].copy(); lg = logo_at(tt)
     fr.alpha_composite(lg, (WID - 22 - LOGO.width + (LOGO.width - lg.width) // 2, HEI - 20 - LH))
+    for s0 in SUBS:
+        if 0 <= tt - s0 <= subscribe.LEN: subscribe.paste(fr, tt - s0, 50, HEI - 250)
     return fr.convert("RGB")
 
 if MODE == "preview":
@@ -268,10 +282,41 @@ if MODE == "v2check":   # one frame per new format-2 element
             "roadmap-step3": lambda e: e.get("road") == 3, "repeat-turn": lambda e: e.get("turn") and e.get("sub"),
             "question": lambda e: (e.get("card") or ("",))[0].startswith("Pregunta"),
             "vocab-turn": lambda e: e.get("turn") and e.get("card")}
+    if V3: want = {"v3-subscribe": lambda e: SUBS and e["start"] <= SUBS[0] + 3 < e["end"]}
     for name, ok in want.items():
         e = next((e for e in EV if ok(e)), None)
-        if e: frame_at(e["start"] + 0.2, [EV.index(e)]).resize((960, 540)).save(f"{OUT}/v2_{name}.jpg", quality=82)
+        if e: frame_at(SUBS[0] + 3 if V3 else e["start"] + 0.2, [EV.index(e)]).resize((960, 540)).save(f"{OUT}/v2_{name}.jpg", quality=82)
     print("v2 frames saved"); sys.exit()
+
+# ---------- captions ----------
+def ts(x): return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(round((x % 1) * 1000)) % 1000:03d}"
+srt, k = [], 1
+for e in EV:
+    if e.get("sub"):
+        srt.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{e['sub'][0]}\n"); k += 1
+    elif e.get("card") and e["card"][1]:
+        srt.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{e['card'][1]}" + (f"\n{e['card'][2]}" if e['card'][2] else "") + "\n"); k += 1
+if V3:   # separate caption tracks: Spanish (what is said in Spanish + host lines) and English (translation of everything)
+    def en_of(i):
+        if i[0] == "F" and i[1:].isdigit(): return L[M(i)]["text"]
+        if (i + "e") in L: return L[i + "e"]["text"]
+        return L[i].get("en") or (None if L[i]["voice"] == "es" else L[i]["text"])
+    for lang in ("es", "en"):
+        out, k = [], 1
+        for e in EV:
+            i = e.get("id")
+            if not i: continue
+            if lang == "es":
+                if e.get("tr"): continue
+                txt = L[i]["text"]
+            else:
+                if e.get("pair"): continue
+                txt = L[i]["text"] if L[i]["voice"] == "en" else en_of(i)
+            if txt: out.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{txt}\n"); k += 1
+        open(f"{OUT}/{C['slug']}.{lang}.srt", "w", encoding="utf-8").write("\n".join(out))
+else:
+    open(f"{OUT}/{C['slug']}.srt", "w", encoding="utf-8").write("\n".join(srt))
+if MODE == "captions": print("captions written"); sys.exit()
 
 # ---------- audio mix ----------
 END = TOTAL if not MODE.startswith("test") else min(TOTAL, float(MODE[4:] or 60))
@@ -295,14 +340,6 @@ ff.stdin.close(); ff.wait()
 os.remove(f"{OUT}/mix.wav")
 if MODE.startswith("test"): print("test done", round(END, 1)); sys.exit()
 
-def ts(x): return f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(round((x % 1) * 1000)) % 1000:03d}"
-srt, k = [], 1
-for e in EV:
-    if e.get("sub"):
-        srt.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{e['sub'][0]}\n"); k += 1
-    elif e.get("card") and e["card"][1]:
-        srt.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{e['card'][1]}" + (f"\n{e['card'][2]}" if e['card'][2] else "") + "\n"); k += 1
-open(f"{OUT}/{C['slug']}.srt", "w", encoding="utf-8").write("\n".join(srt))
 with open(f"{OUT}/chapters.txt", "w") as f:
     for s, n in CH: f.write(f"{mmss(s)} {n}\n")
 print("done", mmss(TOTAL))

@@ -1,5 +1,7 @@
 """Spin-off builder: 4 conversations, each = title card, Round 1 Escucha, Round 2 Repite, key phrases.
-Usage: python3 tools/spinoff/build_week.py content/spinoffs/semana-XX [preview|chapters]"""
+v3 test (config "v3": true, EP10 onwards): titles may be [Spanish, English] pairs (bilingual title cards and chapters),
+an animated Subscribe pop-up after conversations 1 and 3, and separate Spanish / English caption files.
+Usage: python3 tools/spinoff/build_week.py content/spinoffs/semana-XX [preview|chapters|captions|checkN|testNN]"""
 import os, sys, json, math, subprocess, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -17,7 +19,11 @@ FPS, WID, HEI, SR = 25, 1920, 1080, 44100
 data = json.load(open(f"{AUD}/script.json", encoding="utf-8"))
 CONVS = data["convs"]
 OTHER = CFG["other_speakers"]
-TITLES = CFG["titles"]
+TITLES = [t[0] if isinstance(t, list) else t for t in CFG["titles"]]          # Spanish names
+TITLES_EN = [t[1] if isinstance(t, list) else "" for t in CFG["titles"]]      # English task names (v3)
+V3 = bool(CFG.get("v3"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import subscribe
+SUBS = []
 
 # Per image: mouth positions (image-normalized) and the bubble centre (image-normalized, calm space between faces)
 SPOTS = {k: {kk: tuple(vv) for kk, vv in v.items()} for k, v in CFG["spots"].items()}
@@ -158,7 +164,9 @@ for ci, c in enumerate(CONVS):
     n = ci + 1; L = c["lines"]; half = (len(L) + 1) // 2
     other = OTHER[ci]
     def img_for(i): return f"0{n}A" if i < half else f"0{n}B"
-    spoken("card", f"n_c{n}.mp3", 0.7, 1.4, img=f"0{n}A", big=TITLES[ci], small=f"Conversación {n}", kicker=f"Conversación {n}")
+    if V3 and n in (2, 4): SUBS.append(t)
+    spoken("card", f"n_c{n}.mp3", 0.7, 1.4, img=f"0{n}A", big=TITLES[ci],
+           small=(TITLES_EN[ci] if V3 and TITLES_EN[ci] else f"Conversación {n}"), kicker=f"Conversación {n}")
     for i, l in enumerate(L):
         sp = "Elena" if l["who"] == CFG.get("main_speaker", "Elena") else "Other"
         spoken("line", l["audio"], 0.35, 0.8, img=img_for(i), sp=sp, es=l["es"], en=l["en"], conv=n,
@@ -178,7 +186,9 @@ if MODE == "chapters":
     def mmss(x): return f"{int(x//60):02d}:{int(x%60):02d}"
     seen=set()
     for e in events:
-        if e["kind"]=="card" and e["big"] in TITLES: print(mmss(e["start"]), "CONV", e["big"])
+        if e["kind"]=="card" and e["big"] in TITLES:
+            en = TITLES_EN[TITLES.index(e["big"])]
+            print(mmss(e["start"]), "CONV", f"{en} / {e['big']}" if en else e["big"])
         elif e["kind"]=="card": print(mmss(e["start"]), "CARD", e["big"])
         elif e["kind"]=="key": print(mmss(e["start"]), "KEY", e["conv"])
         elif e["kind"]=="line" and (e["conv"], e["label"]) not in seen:
@@ -266,10 +276,22 @@ def frame_at(tt, idx=[0]):
             d = ImageDraw.Draw(fr); pr = age / (ev["end"] - ev["start"])
             d.rounded_rectangle([WID // 2 - 300, HEI - 60, WID // 2 + 300, HEI - 44], radius=8, fill=(30, 22, 18, 160))
             d.rounded_rectangle([WID // 2 - 300, HEI - 60, WID // 2 - 300 + int(600 * pr), HEI - 44], radius=8, fill=GOLD + (255,))
-    return add_logo(chrome(fr, ev), tt).convert("RGB")
+    fr = add_logo(chrome(fr, ev), tt)
+    for s0 in SUBS:
+        if 0 <= tt - s0 <= subscribe.LEN: subscribe.paste(fr, tt - s0, 40, HEI - 96)
+    return fr.convert("RGB")
 
+def write_captions():
+    tracks = {"es": lambda e: e["es"], "en": lambda e: e["en"]} if V3 else {None: lambda e: f"{e['es']}\n{e['en']}"}
+    for lang, get in tracks.items():
+        srt, k = [], 1
+        for e in events:
+            if e["kind"] == "line" and not e.get("turn"):
+                srt.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{get(e)}\n"); k += 1
+        open(f"{OUT}/{CFG['slug']}{'.' + lang if lang else ''}.srt", "w", encoding="utf-8").write("\n".join(srt))
 def ts(x): return f"{int(x//3600):02d}:{int(x%3600//60):02d}:{int(x%60):02d},{int(round((x%1)*1000))%1000:03d}"
 
+if MODE == "captions": write_captions(); sys.exit(print("captions written"))
 if MODE.startswith("check"):   # "check3" = one frame per Ronda 1 line of conversation 3 (and its turn frame)
     n = int(MODE[5:]); k = 0
     for i, e in enumerate(events):
@@ -288,6 +310,9 @@ if MODE == "preview":
     frame_at(e["start"] + 1.0, [events.index(e)]).save(f"{OUT}/preview_turn.jpg", quality=85)
     e = next(e for e in events if e["kind"] == "key"); frame_at(e["start"] + 1.0, [events.index(e)]).save(f"{OUT}/preview_key.jpg", quality=85)
     frame_at(1.0, [0]).save(f"{OUT}/preview_intro.jpg", quality=85)
+    if SUBS:
+        i = next(i for i, e in enumerate(events) if e["start"] <= SUBS[0] + 3 < e["end"])
+        frame_at(SUBS[0] + 3, [i]).save(f"{OUT}/preview_subscribe.jpg", quality=85)
     print("preview ok · total", round(TOTAL / 60, 2), "min"); sys.exit()
 
 TEST = MODE.startswith("test")   # e.g. "test30" renders only the first 30 seconds
@@ -301,9 +326,5 @@ for nfr in range(int(TOTAL * FPS)):
     ff.stdin.write(frame_at(nfr / FPS, idx).tobytes())
 ff.stdin.close(); ff.wait()
 if TEST: sys.exit(print("test done", round(TOTAL, 1), "s"))
-srt, k = [], 1
-for e in events:
-    if e["kind"] == "line" and not e.get("turn"):
-        srt.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{e['es']}\n{e['en']}\n"); k += 1
-open(f"{OUT}/{CFG['slug']}.srt", "w", encoding="utf-8").write("\n".join(srt))
+write_captions()
 print("done", round(TOTAL / 60, 2), "min")

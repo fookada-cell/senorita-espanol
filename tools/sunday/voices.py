@@ -3,6 +3,7 @@ then slow it to 0.7x with pitch preserved and level it to -19 LUFS.
 Usage: python3 tools/sunday/voices.py content/sunday/epXX
 Reads <ep>/lines.json ({id: {voice: "es"|"en", text}}) and <ep>/config.json ({voices: {es, en}, tempo, skip}).
 Writes <ep>/audio-raw/<id>.mp3 (cached, with a .voice stamp) and <ep>/audio/<id>.wav.
+With config "listen3_tempo" (v3), also <ep>/audio-fast/F###.wav at that tempo (1.0 = natural speed) from the same recording.
 The API key is injected by the network proxy."""
 import json, os, re, subprocess, sys, time, urllib.request, urllib.error
 EP = os.path.abspath(sys.argv[1])
@@ -38,5 +39,12 @@ for k, l in L.items():
         g = -19.0 - lufs(slow)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", slow, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89", "-ar", "44100", "-ac", "1", wav], check=True)
         os.remove(slow)
+    fast = f"{EP}/audio-fast/{k}.wav"   # v3: natural-speed copy of each story line for listen 3 (no new credits)
+    if C.get("listen3_tempo") and k[0] == "F" and k[1:].isdigit() and (fresh or not os.path.exists(fast)):
+        os.makedirs(f"{EP}/audio-fast", exist_ok=True); tmp = fast + ".tmp.wav"; t3 = C["listen3_tempo"]
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw] + (["-af", f"atempo={t3}"] if t3 != 1 else []) + ["-ar", "44100", "-ac", "1", tmp], check=True)
+        g = -19.0 - lufs(tmp)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"volume={g:.2f}dB,alimiter=limit=0.89", "-ar", "44100", "-ac", "1", fast], check=True)
+        os.remove(tmp)
     print(k, "ok", flush=True)
 print("new characters sent:", chars)

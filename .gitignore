@@ -3,3 +3,4 @@ content/misterios/*/src/*.mp3
 content/misterios/*/audio/
 content/misterios/*/out/*.wav
 content/misterios/*/out/prev_*
+__pycache__/

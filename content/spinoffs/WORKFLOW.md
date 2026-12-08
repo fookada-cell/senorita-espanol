@@ -9,6 +9,8 @@
 - Each conversation = title card → **Ronda 1 · Escucha** (bubbles in Spanish + small English) → **Ronda 2 · Repite** (line, then a "Tu turno" pause of 1.3 × the line's length + 1 s, with a progress bar) → **Frases clave** card (6 phrases, 9 s).
 - Spanish from **Spain** only (vale, ¿qué te pongo?, vosotros, móvil, ordenador).
 
+**v3 test (EP10 on, owner 8 Dec 2026):** `"v3": true` in config → titles as `[Spanish, English task]` pairs, Subscribe pop-up after conversations 1 and 3, separate `.es.srt` / `.en.srt`, banner "Conversación real · A2–B1", one conversation in *usted*, thumbnail B (`thumbnail.py … B`, speech bubbles from `thumbnail_b`) for YouTube Test & Compare. Details: `content/sunday/ep10/V3-TEST-PLAN.md`.
+
 ## Steps (approval gates marked ✋)
 
 | # | Who | Step | Output |

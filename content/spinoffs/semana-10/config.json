@@ -1,0 +1,198 @@
+{
+ "slug": "Senorita-SUNDAY-Conversation-EP10",
+ "v3": true,
+ "series_title": "Conversaciones en el mercadillo",
+ "intro_sub": "Mi primer mercadillo · A2–B1 · Español de España",
+ "outro_sub": "Hasta la próxima semana · Señorita Christina Español",
+ "other_speakers": [
+  "Funcionaria",
+  "Laura",
+  "Andres",
+  "Frutera"
+ ],
+ "titles": [
+  [
+   "En el ayuntamiento",
+   "At the town hall: asking for a permit"
+  ],
+  [
+   "Preparando el menú",
+   "Planning a menu with a friend"
+  ],
+  [
+   "En el puesto",
+   "Serving a customer at a market stall"
+  ],
+  [
+   "Con la frutera",
+   "Asking the next stall for change"
+  ]
+ ],
+ "spots": {},
+ "key_phrases": [
+  [
+   [
+    "¿En qué puedo ayudarla?",
+    "How can I help you? (formal)"
+   ],
+   [
+    "Tengo cita a las diez.",
+    "I have an appointment at ten."
+   ],
+   [
+    "rellenar un formulario",
+    "to fill in a form"
+   ],
+   [
+    "¿Necesito algún documento más?",
+    "Do I need any other document?"
+   ],
+   [
+    "¿Cuánto tiempo tardará?",
+    "How long will it take?"
+   ],
+   [
+    "Gracias por su ayuda.",
+    "Thank you for your help. (formal)"
+   ]
+  ],
+  [
+   [
+    "¿Me ayudarás?",
+    "Will you help me?"
+   ],
+   [
+    "¿Qué te parece?",
+    "What do you think?"
+   ],
+   [
+    "¿Cuánto costará?",
+    "How much will it cost?"
+   ],
+   [
+    "¿Es demasiado caro?",
+    "Is it too expensive?"
+   ],
+   [
+    "Yo haría cuatro.",
+    "I would make four."
+   ],
+   [
+    "Todo saldrá bien.",
+    "Everything will go well."
+   ]
+  ],
+  [
+   [
+    "¿Quiere probar…?",
+    "Would you like to try…? (formal)"
+   ],
+   [
+    "¿Es casera?",
+    "Is it homemade?"
+   ],
+   [
+    "Póngame dos raciones.",
+    "Give me two portions."
+   ],
+   [
+    "¿Para llevar?",
+    "To take away?"
+   ],
+   [
+    "¿Puedo pagar con tarjeta?",
+    "Can I pay by card?"
+   ],
+   [
+    "Como usted prefiera.",
+    "Whichever you prefer."
+   ]
+  ],
+  [
+   [
+    "¿Tienes cambio de cincuenta?",
+    "Do you have change for fifty?"
+   ],
+   [
+    "Déjame ver.",
+    "Let me see."
+   ],
+   [
+    "Te lo devuelvo luego.",
+    "I'll give it back to you later."
+   ],
+   [
+    "No hay prisa.",
+    "There's no hurry."
+   ],
+   [
+    "Invito yo.",
+    "It's on me."
+   ],
+   [
+    "Entre vecinas nos ayudamos.",
+    "Neighbours help each other."
+   ]
+  ]
+ ],
+ "narration": {
+  "intro": "[excited] Welcome! [cheerfully] Today, practise four real conversations from Marina's first market stall! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: at the town hall. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: planning a menu with a friend!",
+  "c3": "[cheerfully] Conversation three: serving a customer at the stall!",
+  "c4": "[cheerfully] Conversation four: asking the next stall for change!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Marina": "dNjJKg63Fr5AXwIdkATa",
+  "Funcionaria": "jQvo2VZEqNV6YXEBghzl",
+  "Laura": "F85f2z6OiMoDXtGx8TxR",
+  "Andres": "dabBScGPxrhZRE621vIm",
+  "Frutera": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "thumbnail": {
+  "lines": [
+   [
+    "Mi primer",
+    80
+   ],
+   [
+    "mercadillo",
+    130
+   ]
+  ],
+  "sub": "(My First Market Stall)",
+  "banner": "Conversación real · A2–B1",
+  "title_fill": "white",
+  "name_font": "sans",
+  "show_logo": false
+ },
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¿Quiere probar?",
+    60,
+    90,
+    "r"
+   ],
+   [
+    "¡Madre mía!",
+    150,
+    300,
+    "l"
+   ]
+  ]
+ },
+ "narrator_voice": "ZMK5OD2jmsdse3EKE4W5",
+ "narration_language": null,
+ "voice_speeds": {},
+ "narrator_model": "eleven_v4",
+ "narrator_settings": {
+  "stability": 0.0,
+  "similarity_boost": 0.75
+ },
+ "main_speaker": "Marina",
+ "dialogue_model": "eleven_v4",
+ "post_tempo": 0.7
+}

@@ -3,10 +3,15 @@ Spain/UK badge top-right, channel logo + name bottom-left, red banner."""
 import os, sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-# Usage: python3 tools/spinoff/thumbnail.py content/spinoffs/semana-XX
+# Usage: python3 tools/spinoff/thumbnail.py content/spinoffs/semana-XX [B]
+# "B" (v3 test, idea from Daily Spanish Talks) = version B for YouTube Test & Compare: two white speech bubbles with a short
+# Spanish exchange instead of the title. Reads config "thumbnail_b": {"art": optional file, "bubbles": [[text, x, y, "l"|"r"], ...]},
+# other keys fall back to "thumbnail". Writes thumbnail-B.jpg.
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-WEEK = os.path.abspath(sys.argv[1]); T = json.load(open(f"{WEEK}/config.json", encoding="utf-8"))["thumbnail"]
-ART, OUT = f"{WEEK}/scenes/thumb-art.jpg", f"{WEEK}/thumbnail.jpg"
+WEEK = os.path.abspath(sys.argv[1]); CFG = json.load(open(f"{WEEK}/config.json", encoding="utf-8")); T = CFG["thumbnail"]
+VB = len(sys.argv) > 2 and sys.argv[2].upper() == "B"
+if VB: T = {**T, **CFG["thumbnail_b"]}
+ART, OUT = f"{WEEK}/scenes/{T.get('art', 'thumb-art.jpg')}", f"{WEEK}/thumbnail{'-B' if VB else ''}.jpg"
 LINE1, LINE2, SUB, BANNER = T.get("line1"), T.get("line2"), T["sub"], T["banner"]
 W, H = 1280, 720
 F = f"{REPO}/tools/spinoff/fonts/"
@@ -35,7 +40,20 @@ def fit(t, maker, start, maxw):
     return maker(s)
 def fraunces(s):
     f = ImageFont.truetype(F + "Fraunces[SOFT,WONK,opsz,wght].ttf", s); f.set_variation_by_name("Black"); return f
-if T.get("lines"):   # EP04+ style: stacked white serif lines, dark outline
+if VB:   # speech bubbles: white, dark ink, a short tail toward the speaker
+    for text, x, y, side in T["bubbles"]:
+        f = fit(text, fraunces, 64, 520); dd = ImageDraw.Draw(im)
+        tw = dd.textlength(text, font=f); bw, bh = tw + 64, f.size + 48
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+        ld.rounded_rectangle([x + 5, y + 7, x + bw + 5, y + bh + 7], radius=bh // 2, fill=(0, 0, 0, 110))
+        im = Image.alpha_composite(im, lay.filter(ImageFilter.GaussianBlur(5))); dd = ImageDraw.Draw(im)
+        tx = x + bw * (0.25 if side == "l" else 0.75)
+        tip = (tx - 34, y + bh + 34) if side == "l" else (tx + 34, y + bh + 34)
+        dd.polygon([(tx - 22, y + bh - 8), (tx + 22, y + bh - 8), tip], fill=(255, 255, 255), outline=(40, 26, 18))
+        dd.rounded_rectangle([x, y, x + bw, y + bh], radius=bh // 2, fill=(255, 255, 255), outline=(40, 26, 18), width=4)
+        dd.polygon([(tx - 19, y + bh - 6), (tx + 19, y + bh - 6), (tip[0] * 0.9 + tx * 0.1, tip[1] - 6)], fill=(255, 255, 255))
+        dd.text((x + 32, y + 18), text, font=f, fill=(40, 26, 18))
+elif T.get("lines"):   # EP04+ style: stacked white serif lines, dark outline
     y = 22
     for text, size in T["lines"]:
         f = fit(text, fraunces, size, 640)
