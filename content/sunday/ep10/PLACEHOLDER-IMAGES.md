@@ -1,5 +1,5 @@
 # EP10 placeholder images (option C, owner 8 Dec 2026)
-The draft videos use earlier Marina art so the v3 structure can be judged before the real EP10 images exist.
+**Update 8 Dec:** the owner sent the real EP10 images (scene-01…12 + thumb-art); the main video now uses them. The spin-off uses main scenes 02, 03, 07, 09 as stand-ins for 01A–04B (same left/right pairs) until its own 8 scenes exist.
 Replace each file with the real Gemini image of the same name, then re-render (no re-recording needed).
 Main `scenes/scene-NN.jpg`: 01 ← sunday/ep05/scenes/scene-01, 02 ← spinoffs/semana-06/scenes/01A, 03 ← sunday/ep06/scenes/scene-09, 04 ← sunday/ep06/scenes/scene-03, 05 ← sunday/ep05/scenes/scene-02, 06 ← sunday/ep05/scenes/scene-03, 07 ← sunday/ep05/scenes/scene-07, 08 ← sunday/ep05/scenes/scene-05, 09 ← sunday/ep05/scenes/scene-04, 10 ← sunday/ep05/scenes/scene-10, 11 ← sunday/ep06/scenes/scene-07, 12 ← sunday/ep05/scenes/scene-11
 Main thumbnail art `tmb/scenes/thumb-art.jpg` ← EP05 thumb art.
