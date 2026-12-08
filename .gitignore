@@ -4,3 +4,4 @@ content/misterios/*/audio/
 content/misterios/*/out/*.wav
 content/misterios/*/out/prev_*
 __pycache__/
+content/sunday/*/audio-fast/

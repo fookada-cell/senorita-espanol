@@ -1,5 +1,5 @@
 {
- "slug": "Senorita-SUNDAY-EP09-camino-de-santiago-full-video-subtitled-1080p-v1",
+ "slug": "Senorita-SUNDAY-EP09-camino-de-santiago-full-video-subtitled-1080p-v3",
  "voices": {
   "es": "MQOw6rAjjxLeifjqjuCo",
   "en": "dNjJKg63Fr5AXwIdkATa"
@@ -65,5 +65,7 @@
   "S01": "04",
   "S02": "05",
   "S03": "07"
- }
+ },
+ "v3": true,
+ "listen3_tempo": 1.0
 }

@@ -10,10 +10,22 @@
   "Empleada"
  ],
  "titles": [
-  "En el albergue",
-  "En el camino",
-  "En el bar del pueblo",
-  "En la Oficina del Peregrino"
+  [
+   "En el albergue",
+   "At the pilgrims' hostel: booking a bed"
+  ],
+  [
+   "En el camino",
+   "Meeting a pilgrim on the way"
+  ],
+  [
+   "En el bar del pueblo",
+   "Ordering food at a village bar"
+  ],
+  [
+   "En la Oficina del Peregrino",
+   "Getting your Compostela certificate"
+  ]
  ],
  "spots": {},
  "key_phrases": [
@@ -155,5 +167,22 @@
  },
  "main_speaker": "Mateo",
  "dialogue_model": "eleven_v4",
- "post_tempo": 0.7
+ "post_tempo": 0.7,
+ "v3": true,
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¡Buen Camino!",
+    60,
+    90,
+    "r"
+   ],
+   [
+    "¡Estoy hecho polvo!",
+    150,
+    300,
+    "l"
+   ]
+  ]
+ }
 }
