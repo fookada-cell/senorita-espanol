@@ -1,6 +1,7 @@
 # Spin-off EP09 · Conversaciones en el Camino · Gemini prompts
 
 Order: 5 character sheets first, then 01A … 04B, then thumb-art. Full-size, 16:9. Every scene says which sheets to attach (📎).
+Send the images back named or labelled 01A … 04B (and thumb-art); I will place the speech bubbles. Due: spin-off publishes 4 Jan 2027; voices are recorded after the ElevenLabs reset on 18 Dec.
 
 ### 1 · sheet-mateo-camino
 📎 Attach: 1 EP07 + 1 EP08 image of Mateo (or the sheet-mateo-camino you made for EP09 Main)
@@ -11,7 +12,7 @@ Character: Mateo, mid-40s, medium-length tousled dark auburn-brown wavy hair, li
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (smiling, exhausted, proud). Same face, hair, clothes and colours in every view.
 
-No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
+No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
 ### 2 · sheet-sofia
@@ -23,7 +24,7 @@ Character: Sofía, a friendly Spanish woman in her late 30s from Valencia, slim,
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (laughing, tired, encouraging). Same face, hair, clothes and colours in every view.
 
-No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
+No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
 ### 3 · sheet-ramon
@@ -35,7 +36,7 @@ Character: Ramón, a kind Galician man in his mid-60s, stocky, bald on top with 
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (laughing, surprised, warm smile). Same face, hair, clothes and colours in every view.
 
-No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
+No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
 ### 4 · sheet-camarera (village bar waitress, new)
@@ -46,7 +47,7 @@ Character: a cheerful Galician waitress in her 50s, sturdy, short curly grey-blo
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (laughing, curious, friendly). Same face, hair, clothes and colours in every view.
 
-No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
+No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
 ### 5 · sheet-empleada (Pilgrim's Office clerk, new)
@@ -57,7 +58,7 @@ Character: a friendly young Spanish woman in her late 20s, slim, black hair in a
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (smiling, attentive, congratulating). Same face, hair, clothes and colours in every view.
 
-No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
+No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
 ### 6 · 01A · Hostel: a free bed?
@@ -147,5 +148,5 @@ Mateo exactly as in his attached character sheet (mid-40s, tousled dark auburn-b
 
 YouTube thumbnail art: Mateo on the RIGHT, face large and close to the camera, laughing and talking, one hand raised in a friendly greeting; Sofía just behind him, smiling. Background: a green Galician country path with stone walls and a yellow arrow, softly out of focus. Leave the top-left area calm and empty for a title added later.
 
-No text, letters, numbers, logos, watermarks, panels or grids in the image.
+No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
