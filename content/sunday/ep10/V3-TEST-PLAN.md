@@ -38,3 +38,9 @@ Keep each change that doesn't hurt; drop the ones that do.
 2. Owner makes images: `GEMINI_PROMPTS.md` in both folders (5 sheets → 12 scenes → thumb-art; spin-off 8 scenes, re-use thumb-art).
 3. Record after the ElevenLabs reset (**18 Dec**): main ≈ 9,000 characters, spin-off ≈ 2,650.
 4. Render, check, YouTube posts. Scheduled slot: the week after EP08's new date.
+
+## Adjustments approved 8 Dec 2026 (from EP10 onward)
+- Story and the 4 spin-off conversations approved as written.
+- Subscribe pop-up: 1.6x bigger and centred (main: 60 % down the screen, between the face and the subtitles; spin-off: 80 % down, under the conversation title card).
+- Main: red "STEP 1 OF 3 · Spanish subtitles" / "STEP 2 OF 3 · English translation" / "STEP 3 OF 3 · Natural speed, no subtitles" banner, top-left, during each listen.
+- All future episodes set `"v3": true` in config.json.

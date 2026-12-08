@@ -133,6 +133,14 @@ def roadmap(frame, active):
         for l in wrap(d, en, fs, bw - 60):
             d.text((x + (bw - d.textlength(l, font=fs)) / 2, yy + 8), l, font=fs, fill=ink); yy += 42
     return Image.alpha_composite(frame, lay)
+STEPS = {1: "STEP 1 OF 3 · Spanish subtitles", 2: "STEP 2 OF 3 · English translation", 3: "STEP 3 OF 3 · Natural speed, no subtitles"}
+def step_banner(frame, n):
+    lay = Image.new("RGBA", frame.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay); f = mont(36, "Bold")
+    text = STEPS[n]; w = d.textlength(text, font=f) + 60
+    d.rounded_rectangle([40, 36, 40 + w, 100], radius=32, fill=(181, 52, 42, 230))
+    d.text((70, 47), text, font=f, fill=(255, 255, 255))
+    return Image.alpha_composite(frame, lay)
+
 def turn_pill(frame, text="Repite · Your turn"):
     lay = Image.new("RGBA", frame.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay); f = mont(40, "Bold")
     w = d.textlength(text, font=f) + 70
@@ -164,6 +172,7 @@ def say(i, post=0.0, fast=False, **v):
     AUD.append((t, a)); d = dur(a)
     EV.append(dict(start=t, end=t + d + post, id=i, **v)); t += d + post
 def chapter(name): CH.append((t, name))
+def ST(n): return {"step": n} if V3 else {}   # "Step n of 3" banner during the listens (EP10 onward)
 
 F = sorted([k for k in L if k[0] == "F" and k[1:].isdigit()], key=lambda k: int(k[1:]))
 M = lambda f: f"M{int(f[1:]) + 10:03d}"
@@ -176,23 +185,23 @@ gap(0.6, img=first)
 chapter("Listen in Spanish with subtitles")
 for i, f in enumerate(F):
     nxt = F[i + 1] if i + 1 < len(F) else None
-    say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f), sub=(L[f]["text"], "es"))
+    say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f), sub=(L[f]["text"], "es"), **ST(1))
 gap(0.6, img=last)
 chapter("With English translation")
 if V3: SUBS.append(t)
 say("M002", 0.9, img=first, sub=(L["M002"]["text"], "en"), **(dict(blur=True, road=2) if V2 else {}))
 for i, f in enumerate(F):
     k = scene_of(f)
-    say(f, 0.2 if V2 else 0.4, img=k, sub=(L[f]["text"], "es"), pair=True)
+    say(f, 0.2 if V2 else 0.4, img=k, sub=(L[f]["text"], "es"), pair=True, **ST(2))
     if V2: gap(round(dur(f) + 1.0, 2), img=k, sub=(L[f]["text"], "es"), turn=True)
     nxt = F[i + 1] if i + 1 < len(F) else None
-    say(M(f), 1.0 if (nxt and scene_of(nxt) != k) else 0.7, img=k, sub=(L[M(f)]["text"], "en"), tr=True)
+    say(M(f), 1.0 if (nxt and scene_of(nxt) != k) else 0.7, img=k, sub=(L[M(f)]["text"], "en"), tr=True, **ST(2))
 gap(0.6, img=last)
 chapter("Spanish only, no subtitles")
 say("M003", 0.9, img=first, sub=(L["M003"]["text"], "en"), **(dict(blur=True, road=3) if V2 else {}))
 for i, f in enumerate(F):
     nxt = F[i + 1] if i + 1 < len(F) else None
-    say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f), fast=FAST)
+    say(f, 1.0 if (nxt and scene_of(nxt) != scene_of(f)) else 0.6, img=scene_of(f), fast=FAST, **ST(3))
 gap(1.0, img=last)
 chapter("Questions")
 qs = C.get("question_scene", first)
@@ -252,20 +261,21 @@ def base_frame(e):
     if e.get("road") is not None: fr = roadmap(fr, e["road"])
     if e.get("card"): fr = center_card(fr, *e["card"])
     if e.get("turn"): fr = turn_pill(fr)
+    if e.get("step"): fr = step_banner(fr, e["step"])
     if e.get("sub"): fr = subtitle(fr, *e["sub"])
     return fr
 CACHE = {}
 def frame_at(tt, idx=[0]):
     while idx[0] + 1 < len(EV) and tt >= EV[idx[0]]["end"]: idx[0] += 1
     e = EV[idx[0]]
-    key = (e["img"], e.get("blur"), str(e.get("card")), str(e.get("sub")), e.get("road"), e.get("turn"))
+    key = (e["img"], e.get("blur"), str(e.get("card")), str(e.get("sub")), e.get("road"), e.get("turn"), e.get("step"))
     if key not in CACHE:
         if len(CACHE) > 40: CACHE.clear()
         CACHE[key] = base_frame(e)
     fr = CACHE[key].copy(); lg = logo_at(tt)
     fr.alpha_composite(lg, (WID - 22 - LOGO.width + (LOGO.width - lg.width) // 2, HEI - 20 - LH))
     for s0 in SUBS:
-        if 0 <= tt - s0 <= subscribe.LEN: subscribe.paste(fr, tt - s0, 50, HEI - 250)
+        if 0 <= tt - s0 <= subscribe.LEN: subscribe.paste_center(fr, tt - s0, WID / 2, HEI * 0.60)
     return fr.convert("RGB")
 
 if MODE == "preview":
@@ -282,10 +292,13 @@ if MODE == "v2check":   # one frame per new format-2 element
             "roadmap-step3": lambda e: e.get("road") == 3, "repeat-turn": lambda e: e.get("turn") and e.get("sub"),
             "question": lambda e: (e.get("card") or ("",))[0].startswith("Pregunta"),
             "vocab-turn": lambda e: e.get("turn") and e.get("card")}
-    if V3: want = {"v3-subscribe": lambda e: SUBS and e["start"] <= SUBS[0] + 3 < e["end"]}
+    if V3: want = {"v3-subscribe": lambda e: SUBS and e["start"] <= SUBS[0] + 3 < e["end"],
+                   "v3-step1": lambda e: e.get("step") == 1, "v3-step2": lambda e: e.get("step") == 2 and e.get("tr"),
+                   "v3-step3": lambda e: e.get("step") == 3}
     for name, ok in want.items():
         e = next((e for e in EV if ok(e)), None)
-        if e: frame_at(SUBS[0] + 3 if V3 else e["start"] + 0.2, [EV.index(e)]).resize((960, 540)).save(f"{OUT}/v2_{name}.jpg", quality=82)
+        at = SUBS[0] + 3 if name == "v3-subscribe" else e["start"] + 0.2 if e else 0
+        if e: frame_at(at, [0]).resize((960, 540)).save(f"{OUT}/v2_{name}.jpg", quality=82)
     print("v2 frames saved"); sys.exit()
 
 # ---------- captions ----------

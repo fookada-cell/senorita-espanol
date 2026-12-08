@@ -31,7 +31,7 @@ def _button(done):
     _CACHE[done] = (im, bw)
     return _CACHE[done]
 
-def popup(age):
+def popup(age, scale=1.0):
     if age < 0 or age > LEN: return None
     done = age >= 2.2
     btn, bw = _button(done)
@@ -46,6 +46,7 @@ def popup(age):
                   fill=(255, 255, 255), outline=(0, 0, 0))
     s = min(1.0, age / 0.25); s = 0.6 + 0.4 * (1 - (1 - s) ** 3) + (0.06 * math.sin(min(1, age / 0.4) * math.pi))
     a = min(1.0, (LEN - age) / 0.5)
+    s *= scale
     if s != 1: im = im.resize((max(1, int(im.width * s)), max(1, int(im.height * s))), Image.BILINEAR)
     if a < 1: im.putalpha(im.getchannel("A").point(lambda v: int(v * a)))
     return im
@@ -54,4 +55,10 @@ def paste(frame, age, x, y):
     """Composite the pop-up onto an RGBA frame with its left-bottom corner anchored at (x, y)."""
     p = popup(age)
     if p is not None: frame.alpha_composite(p, (int(x), int(y - p.height)))
+    return frame
+
+def paste_center(frame, age, cx, cy, scale=1.6):
+    """Bigger pop-up centred on (cx, cy) (owner's request from EP10 onward)."""
+    p = popup(age, scale)
+    if p is not None: frame.alpha_composite(p, (int(cx - p.width / 2), int(cy - p.height / 2)))
     return frame

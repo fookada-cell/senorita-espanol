@@ -278,7 +278,7 @@ def frame_at(tt, idx=[0]):
             d.rounded_rectangle([WID // 2 - 300, HEI - 60, WID // 2 - 300 + int(600 * pr), HEI - 44], radius=8, fill=GOLD + (255,))
     fr = add_logo(chrome(fr, ev), tt)
     for s0 in SUBS:
-        if 0 <= tt - s0 <= subscribe.LEN: subscribe.paste(fr, tt - s0, 40, HEI - 96)
+        if 0 <= tt - s0 <= subscribe.LEN: subscribe.paste_center(fr, tt - s0, WID / 2, HEI * 0.80)
     return fr.convert("RGB")
 
 def write_captions():
