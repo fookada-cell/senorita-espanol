@@ -46,3 +46,4 @@ Keep each change that doesn't hurt; drop the ones that do.
 - All future episodes set `"v3": true` in config.json.
 - EP09 main: re-rendered as `...-1080p-v3` from the cached recordings (0 credits). Its spoken opening (M001) was recorded before v3, so it keeps the old wording; the Step banners make the 3 steps visible anyway. Level label stays A1–A2 (the EP09 script was written for A1–A2).
 - EP09 spin-off: `"v3": true`, bilingual titles, thumbnail B (¡Buen Camino! / ¡Estoy hecho polvo!). No usted conversation (dialogues already approved).
+- Listen 3 tempo changed from 1.0 to 0.85 on 9 Dec 2026 (owner: natural speed was too fast, not a storytelling pace). EP09 v3 is 25:00.
