@@ -30,6 +30,6 @@ export default async (request, context) => {
 
 // Paid areas. Free: the landing page, /biblioteca/, series index pages and Una novia chapter 1.
 export const config = {
-  path: ["/una-novia-por-accidente/ep*/*", "/small-story/ep*/*", "/grammar/e*/*", "/slow/*/*"],
+  path: ["/una-novia-por-accidente/ep*/*", "/small-story/ep*/*", "/grammar/e*/*", "/slow/*/*", "/empire-of-betrayal/ep*/*"],
   excludedPath: ["/una-novia-por-accidente/ep01/*"],
 };
