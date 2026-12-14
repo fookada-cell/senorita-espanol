@@ -1,6 +1,6 @@
-// Runs before every paid page and its files. Members (valid signed cookie) pass through;
-// everyone else is sent to the landing page's price section. Every few days the key is
-// re-checked with Lemon Squeezy, so cancelled subscriptions stop working.
+// Runs before every PRIVATE page and its files (owner only, for now).
+// A valid signed cookie (set by /entrar/ with OWNER_KEY) passes; everyone else is sent to /entrar/.
+// Una novia por accidente and the landing page are public and never pass through here.
 import { verify, readCookie, sign, setCookie, checkKey, RECHECK_SECONDS } from "../shared/session.mjs";
 
 export default async (request, context) => {
@@ -9,8 +9,8 @@ export default async (request, context) => {
   const deny = () => {
     const url = new URL(request.url);
     const isPage = url.pathname.endsWith("/") || url.pathname.endsWith(".html");
-    return isPage ? Response.redirect(new URL("/?locked=1#precio", url), 302)
-                  : new Response("Members only", { status: 403, headers: { "Cache-Control": "no-store" } });
+    return isPage ? Response.redirect(new URL("/entrar/?locked=1", url), 302)
+                  : new Response("Private", { status: 403, headers: { "Cache-Control": "no-store" } });
   };
   if (!secret) return deny();
   const data = await verify(readCookie(request.headers.get("cookie")), secret);
@@ -20,7 +20,7 @@ export default async (request, context) => {
     const res = await context.next(); res.headers.set("Cache-Control", "private, no-store"); return res;
   }
   let check;
-  try { check = await checkKey(data.k, env); } catch { check = { ok: true, offline: true }; }   // Lemon Squeezy down: don't lock members out
+  try { check = await checkKey(data.k, env); } catch { check = { ok: true, offline: true }; }
   if (!check.ok) return deny();
   const res = await context.next();
   res.headers.set("Cache-Control", "private, no-store");
@@ -28,8 +28,8 @@ export default async (request, context) => {
   return res;
 };
 
-// Paid areas. Free: the landing page, /biblioteca/, series index pages and Una novia chapter 1.
+// Private areas (owner only). Public: landing page, /entrar/, /legal/ and all of Una novia por accidente.
 export const config = {
-  path: ["/una-novia-por-accidente/ep*/*", "/small-story/ep*/*", "/grammar/e*/*", "/slow/*/*", "/empire-of-betrayal/ep*/*"],
-  excludedPath: ["/una-novia-por-accidente/ep01/*"],
+  path: ["/biblioteca", "/biblioteca/*", "/small-story", "/small-story/*", "/grammar", "/grammar/*",
+         "/slow", "/slow/*", "/empire-of-betrayal", "/empire-of-betrayal/*"],
 };

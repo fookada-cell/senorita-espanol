@@ -69,6 +69,11 @@ p{margin:0}
 
 /* how it works */
 .band{background:var(--paper);border-block:1px solid var(--line)}
+.eps{display:grid;gap:10px;margin-top:18px;max-width:760px}
+.ep{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--cream);color:var(--ink);text-decoration:none;font:500 15px var(--ui)}
+.ep b{font-family:var(--display);font-weight:400;font-size:19px;color:var(--red)}
+.ep span:last-child{color:var(--red);font-weight:700;white-space:nowrap}
+.ep:hover{border-color:var(--red)}
 .sec{padding-block:56px;display:grid;gap:28px}
 .sec h2{font-size:clamp(32px,4.4vw,46px)}
 .sec .sub{color:var(--muted);max-width:40em}
@@ -128,7 +133,7 @@ footer img{width:64px;height:auto}
 <div class="wrap">
   <header class="top">
     <a class="brand" href="./"><img src="assets/brand/emblem.png" alt="" width="44" height="44"><span><small>Señorita</small><b>Christina Español</b></span></a>
-    <nav class="top-links"><a class="link" href="#como">How it works</a><a class="link" href="#precio">Price</a><a class="btn line small" href="biblioteca/">Members</a></nav>
+    <nav class="top-links"><a class="link" href="#como">How it works</a><a class="btn line small" href="#capitulos">Chapters</a></nav>
   </header>
 
   <section class="hero">
@@ -137,10 +142,10 @@ footer img{width:64px;height:auto}
       <h1>Learn Spanish from Spain <em>through stories</em></h1>
       <p class="lede">You've watched the video. Now read it line by line, tap any word to hear it in Spain Spanish, save it, and test yourself.</p>
       <div class="cta">
-        <a class="btn red" href="una-novia-por-accidente/ep01/">▶ Try a free episode</a>
-        <a class="btn line" href="#precio">All episodes · $1.99/month</a>
+        <a class="btn red" href="una-novia-por-accidente/ep01/">▶ Start Capítulo 1</a>
+        <a class="btn line" href="#capitulos">All 6 chapters</a>
       </div>
-      <p class="fine">No sign-up for the free episode. It takes 5 minutes.</p>
+      <p class="fine">Free. No sign-up. One chapter takes about 5 minutes.</p>
     </div>
     <a class="hero-card" href="una-novia-por-accidente/ep01/" style="text-decoration:none">
       <div class="tv">
@@ -161,54 +166,33 @@ footer img{width:64px;height:auto}
       <div class="step"><span class="n">1</span><h3>Mira el vídeo</h3><p>The episode plays at the top of the page, so you never leave the lesson.</p></div>
       <div class="step"><span class="n">2</span><h3>Lee y toca</h3><p>Read every line with English underneath. Tap a word: meaning, example and audio at normal or slow speed.</p>
         <div class="demo">—Aquí tienes el <span class="w">contrato</span>.<small>Here's the contract. · tap → <b>el contrato</b> · contract</small></div></div>
-      <div class="step"><span class="n">3</span><h3>Practica</h3><p>Quiz, word game and your own word bank. Grammar stories end with a challenge: can you get 10/10?</p></div>
+      <div class="step"><span class="n">3</span><h3>Practica</h3><p>A 3-question quiz, a quick word game and your own word bank of saved words and mistakes.</p></div>
     </div>
   </div>
 </div>
 
-<div class="wrap sec">
-  <div style="display:grid;gap:10px"><span class="kicker">Todo el canal</span><h2>Four series, one place</h2>
-  <p class="sub">Members can read and practise every episode already published on YouTube. New episodes are added as they come out.</p></div>
-  <div class="series">
-    <a class="s" href="una-novia-por-accidente/ep01/"><div class="th"><img src="https://i.ytimg.com/vi/4Q4ufu-sQMQ/hqdefault.jpg" alt="" loading="lazy"></div><span class="lv">Mini drama · A1–A2</span><h3>Una novia por accidente</h3><p>A romance in short episodes. Chapter 1 is free.</p></a>
-    <a class="s" href="#precio"><div class="th"><img src="https://i.ytimg.com/vi/8Snx4RInMRY/hqdefault.jpg" alt="" loading="lazy"></div><span class="lv">Every Sunday · A1–A2</span><h3>Easy Spanish Stories</h3><p>Elena, Marina and Mateo across Spain, plus real-voice conversations.</p></a>
-    <a class="s" href="#precio"><div class="th"><img src="assets/brand/grammar-thumb.jpg" alt="" loading="lazy"></div><span class="lv">Grammar · A2–B1</span><h3>Spanish Grammar Stories</h3><p>Lucía and Marta in Rome. A 10-question challenge every episode.</p></a>
-    <a class="s" href="#precio"><div class="th"><img src="https://i.ytimg.com/vi/lThuGhT4-1w/hqdefault.jpg" alt="" loading="lazy"></div><span class="lv">Conversations · A1–A2</span><h3>Slow Spanish Conversations</h3><p>Everyday mysteries with Lucía, Marcos and Abuela Carmen.</p></a>
-  </div>
-</div>
-
-<div class="band" id="precio">
-  <div class="wrap sec price-wrap">
-    <div style="display:grid;gap:12px">
-      <span class="kicker">Precio</span>
-      <h2>Less than a coffee a month</h2>
-      <p class="sub">Your subscription keeps the channel going: more stories, more conversations, more Spain Spanish. Cancel any time.</p>
+<div class="band" id="capitulos">
+  <div class="wrap sec">
+    <div style="display:grid;gap:10px"><span class="kicker">Mini drama · A2 + B1</span><h2>Una novia por accidente</h2>
+    <p class="sub">Emma signs a contract without reading it, and finds out it's a marriage agreement with a man she has never met. Six chapters, free.</p></div>
+    <div class="eps">
+      <a class="ep" href="una-novia-por-accidente/ep01/"><span><b>Capítulo 1</b> · Una firma por accidente</span><span>Leer →</span></a>
+      <a class="ep" href="una-novia-por-accidente/ep02/"><span><b>Capítulo 2</b> · No confíes en él</span><span>Leer →</span></a>
+      <a class="ep" href="una-novia-por-accidente/ep03/"><span><b>Capítulo 3</b> · La carta</span><span>Leer →</span></a>
+      <a class="ep" href="una-novia-por-accidente/ep04/"><span><b>Capítulo 4</b> · Su mujer</span><span>Leer →</span></a>
+      <a class="ep" href="una-novia-por-accidente/ep05/"><span><b>Capítulo 5</b> · Quédate conmigo</span><span>Leer →</span></a>
+      <a class="ep" href="una-novia-por-accidente/ep06/"><span><b>Capítulo 6</b> · Mi hogar</span><span>Leer →</span></a>
     </div>
-    <div class="plan">
-      <div class="amt">$1.99 <small>/ month</small></div>
-      <ul>
-        <li>Every published episode, all four series</li>
-        <li>Tap-to-hear words, quizzes, games and challenges</li>
-        <li>Your word bank and mistakes, saved on your device</li>
-        <li>New episodes every week</li>
-      </ul>
-      <a class="btn red" id="subscribe" href="#" data-checkout="">Subscribe · $1.99/month</a>
-      <p class="free">Not sure yet? <a href="una-novia-por-accidente/ep01/">Try Capítulo 1 free</a>.</p>
-      <div class="member" id="member">
-        <label for="key">Already a member? Enter your access key</label>
-        <div class="row"><input id="key" type="text" autocomplete="off" placeholder="XXXX-XXXX-XXXX-XXXX"><button class="btn line small" id="unlock" type="button">Unlock</button></div>
-        <p class="status" id="key-status"></p>
-      </div>
-    </div>
+    <p class="sub" style="margin-top:14px">More series are coming soon.</p>
   </div>
 </div>
 
 <div class="wrap sec">
   <h2 style="font-size:clamp(28px,3.6vw,38px)">Preguntas</h2>
   <div class="faq">
-    <details><summary>Are the videos free?</summary><p>Yes. Every video stays free on YouTube. The subscription is for this site: the readable text, tap-to-hear words, quizzes and challenges for each video.</p></details>
-    <details><summary>What level is it?</summary><p>Most series are A1–A2 (beginners). Spanish Grammar Stories are A2–B1. Everything is Spanish from Spain (es-ES), useful for DELE A2 and B1.</p></details>
-    <details><summary>Can I cancel?</summary><p>Yes, any time, with one click. You keep access until the end of the month you paid for.</p></details>
+    <details><summary>Is it free?</summary><p>Yes. The videos are free on YouTube and these chapter pages are free too.</p></details>
+    <details><summary>What level is it?</summary><p>A2 with a few B1 words, marked on every word. Everything is Spanish from Spain (es-ES), useful for DELE A2.</p></details>
+    <details><summary>Where are my saved words?</summary><p>On your own device. Nothing to sign up for.</p></details>
     <details><summary>Does it work on my phone?</summary><p>Yes. It's made for phones first, and works on tablets and computers too.</p></details>
   </div>
 </div>
@@ -216,9 +200,8 @@ footer img{width:64px;height:auto}
 <div class="wrap"><footer>
   <img src="assets/brand/logo.png" alt="Señorita Christina Español" width="64">
   <span>¡Hola! Soy Christina. New stories every week on <a href="https://youtube.com/@senioritachristina" target="_blank" rel="noopener">YouTube</a>.</span>
-  <span><a href="legal/#terms">Terms</a> · <a href="legal/#privacy">Privacy</a> · <a href="legal/#refunds">Refunds</a></span>
+  <span><a href="legal/">Privacy</a></span>
 </footer></div>
 
-<script src="assets/access.js"></script>
 </body>
 </html>

@@ -1,27 +1,18 @@
-/* Membership: subscribe button + access key.
-   CHECKOUT_URL is the payment page (set once the payment account exists).
-   Unlocking checks the key with /.netlify/functions/unlock (added together with the payment setup). */
+/* Owner sign-in (/entrar/). Sends the key to /.netlify/functions/unlock, which sets a private cookie. */
 (function(){
-  var CHECKOUT_URL = "";
   var $ = function(id){ return document.getElementById(id); };
-  var sub = $("subscribe"), st = $("key-status");
-  if(/[?&]locked=1/.test(location.search) && st){ st.textContent = "🔒 That page is for members. Subscribe, or unlock it with your access key."; var k0 = $("key"); if(k0) k0.focus(); }
-  if(sub){
-    if(CHECKOUT_URL){ sub.href = CHECKOUT_URL; }
-    else sub.addEventListener("click", function(e){ e.preventDefault(); if(st) st.textContent = "Subscriptions open very soon. In the meantime, enjoy the free episode!"; });
-  }
-  var btn = $("unlock");
+  var st = $("key-status"), btn = $("unlock");
+  if(/[?&]locked=1/.test(location.search) && st) st.textContent = "🔒 That page is private for now.";
   if(btn) btn.addEventListener("click", function(){
     var k = ($("key").value || "").trim();
-    if(!k){ st.textContent = "Paste the access key from your receipt email."; return; }
+    if(!k){ st.textContent = "Enter your key."; return; }
     st.textContent = "Checking…";
     fetch("/.netlify/functions/unlock", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({key: k})})
-      .then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); })
+      .then(function(r){ return r.ok ? r.json() : r.json().catch(function(){ return {reason: "not-configured"}; }); })
       .then(function(d){
-        if(d && d.ok){ st.textContent = "Unlocked. Welcome!"; location.href = "/biblioteca/"; return; }
-        var why = {expired: "This subscription has ended. Renew it to continue.", inactive: "This subscription isn't active.", disabled: "This key has been disabled.", "not-configured": "Member access opens together with subscriptions, very soon."}[d && d.reason];
-        st.textContent = why || "That key didn't work. Check it in your receipt email, or contact us.";
+        if(d && d.ok){ st.textContent = "Welcome back!"; location.href = "/biblioteca/"; return; }
+        st.textContent = (d && d.reason === "not-configured") ? "Private access isn't set up yet (the key settings in Netlify are missing)." : "That key didn't work.";
       })
-      .catch(function(){ st.textContent = "Member access opens together with subscriptions, very soon."; });
+      .catch(function(){ st.textContent = "Couldn't check the key. Try again in a moment."; });
   });
 })();

@@ -1,8 +1,8 @@
 // Signed membership cookie shared by the unlock function and the edge gate.
 // Cookie value: base64url(JSON payload) + "." + base64url(HMAC-SHA256(payload, SESSION_SECRET))
-// payload = { k: license key, v: unix seconds when the key was last checked with Lemon Squeezy }
+// payload = { k: access key, v: unix seconds when the key was last checked }
 export const COOKIE = "sce_member";
-export const RECHECK_SECONDS = 3 * 24 * 3600;      // re-check the subscription every 3 days
+export const RECHECK_SECONDS = 3 * 24 * 3600;      // re-check the key every 3 days (a changed OWNER_KEY locks old devices out)
 export const MAX_AGE = 400 * 24 * 3600;            // cookie lifetime (browser limit)
 
 const enc = new TextEncoder();
@@ -31,20 +31,11 @@ export function setCookie(value, maxAge = MAX_AGE) {
   return `${COOKIE}=${encodeURIComponent(value)}; Path=/; Max-Age=${maxAge}; HttpOnly; Secure; SameSite=Lax`;
 }
 
-// Is this key a paid, active membership? The owner's own key (OWNER_KEY) always works.
+// Owner-only access for now: the only key that works is OWNER_KEY (set in Netlify).
+// (A payment provider could be added here later.)
 export async function checkKey(key, env) {
   key = String(key || "").trim();
   if (!key) return { ok: false, reason: "empty" };
   if (env.OWNER_KEY && key === env.OWNER_KEY) return { ok: true, owner: true };
-  const r = await fetch("https://api.lemonsqueezy.com/v1/licenses/validate", {
-    method: "POST", headers: { Accept: "application/json", "Content-Type": "application/x-www-form-urlencoded" },
-    body: new URLSearchParams({ license_key: key }),
-  });
-  const d = await r.json().catch(() => ({}));
-  if (!d.valid) return { ok: false, reason: "invalid" };
-  const status = d.license_key && d.license_key.status;            // active | inactive | expired | disabled
-  if (status !== "active") return { ok: false, reason: status || "inactive" };
-  if (env.LS_PRODUCT_ID && String(d.meta && d.meta.product_id) !== String(env.LS_PRODUCT_ID)) return { ok: false, reason: "other-product" };
-  if (env.LS_STORE_ID && String(d.meta && d.meta.store_id) !== String(env.LS_STORE_ID)) return { ok: false, reason: "other-store" };
-  return { ok: true };
+  return { ok: false, reason: "invalid" };
 }

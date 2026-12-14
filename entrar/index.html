@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign in · Señorita Christina Español</title>
+<link rel="icon" href="../assets/brand/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Montserrat:wght@500;600;700&display=swap">
+<style>
+:root{--cream:#FBF4E8;--ink:#2B1A14;--muted:#6E5A4E;--red:#B5121B;--line:#EADBC4;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--cream:#1C1412;--ink:#F6ECE0;--muted:#C9B6A6;--red:#E0434B;--line:#3D2C26;color-scheme:dark}}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 "Montserrat",system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding-block:28px 60px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:"Abril Fatface",Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:40px;margin:10px 0 4px}h2{font-size:26px;margin:34px 0 8px;color:var(--red)}
+p,li{color:var(--muted)}a{color:var(--red)}
+.top{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:700}
+.top img{width:40px;height:40px}
+.note{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="top" href="../"><img src="../assets/brand/emblem.png" alt="">Señorita Christina Español</a>
+<meta name="robots" content="noindex">
+<h1>Private area</h1>
+<p>This part of the site is private for now. If you're the owner, enter your key.</p>
+<div class="note" style="display:grid;gap:10px;max-width:420px">
+  <label for="key" style="font-weight:700;color:var(--ink)">Key</label>
+  <input id="key" type="password" autocomplete="current-password" style="font:500 16px Montserrat,system-ui,sans-serif;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:var(--ink)">
+  <button id="unlock" type="button" style="font:700 15px Montserrat,system-ui,sans-serif;padding:11px 14px;border-radius:999px;border:0;background:var(--red);color:#fff;cursor:pointer">Enter</button>
+  <p id="key-status" role="status" style="margin:0"></p>
+</div>
+<p><a href="../">← Back to Una novia por accidente</a></p>
+<script src="../assets/access.js"></script>
+</div>
+</body>
+</html>
