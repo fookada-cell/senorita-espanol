@@ -299,5 +299,21 @@
  },
  "main_speaker": "Mateo",
  "dialogue_model": "eleven_v4",
- "post_tempo": 0.7
+ "post_tempo": 0.7,
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¡Me flipa!",
+    40,
+    70,
+    "r"
+   ],
+   [
+    "¡Qué mala pata!",
+    30,
+    260,
+    "r"
+   ]
+  ]
+ }
 }

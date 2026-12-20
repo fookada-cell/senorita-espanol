@@ -299,5 +299,21 @@
  "narrator_settings": {
   "stability": 0.0,
   "similarity_boost": 0.75
+ },
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¡Buen viaje!",
+    40,
+    70,
+    "r"
+   ],
+   [
+    "¡Qué detalle!",
+    30,
+    260,
+    "r"
+   ]
+  ]
  }
 }

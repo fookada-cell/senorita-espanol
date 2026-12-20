@@ -52,3 +52,4 @@ DELE A2, DELE A2 vocabulary, DELE A2 preparation, DELE A2 Spanish exam, DELE exa
 - Card at ~0:10: Sunday EP08 story
 - Quiz: **¿Qué significa "Ni idea"?** ✅ No idea · ❌ Nice idea · ❌ No problem
 - Playlist: SUNDAY SERIES · Small Story Español (right after the EP08 story)
+- Thumbnail (updated 20 Dec 2026): replace with `thumbnail-B.jpg` (speech bubbles), owner's choice for every conversation video

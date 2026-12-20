@@ -48,3 +48,4 @@ learn spanish, spanish conversation, spanish for beginners, slow spanish, spanis
 - End screen: Sunday EP02 story + Subscribe
 - Card at ~0:10: Sunday EP02 story
 - Playlist: SUNDAY SERIES · Small Story Español (right after the EP02 story)
+- Thumbnail (updated 20 Dec 2026): replace with `thumbnail-B.jpg` (speech bubbles), owner's choice for every conversation video

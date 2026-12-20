@@ -47,3 +47,4 @@ learn spanish, spanish conversation, spanish for beginners, slow spanish, spanis
 - Cards: 0:10 Sunday EP04 story · 07:25 EP03 spin-off · 13:49 SUNDAY SERIES playlist
 - Quiz: **¿Qué significa "¡Está de muerte!"?** ✅ It's amazing / delicious · ❌ It's dangerous · ❌ It's very cold. *Explanation:* literally "it's of death", but in Spain it's informal praise, especially for food.
 - Playlist: SUNDAY SERIES · Small Story Español (right after the EP04 story)
+- Thumbnail (updated 20 Dec 2026): replace with `thumbnail-B.jpg` (speech bubbles), owner's choice for every conversation video

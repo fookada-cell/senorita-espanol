@@ -292,5 +292,21 @@
  },
  "narrator_voice": "ZMK5OD2jmsdse3EKE4W5",
  "narration_language": "en",
- "narrator_speed": 1.0
+ "narrator_speed": 1.0,
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "Acabo de mudarme.",
+    40,
+    70,
+    "r"
+   ],
+   [
+    "¡Encantada!",
+    30,
+    260,
+    "r"
+   ]
+  ]
+ }
 }

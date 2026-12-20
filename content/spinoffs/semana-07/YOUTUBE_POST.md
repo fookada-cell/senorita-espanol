@@ -52,3 +52,4 @@ DELE A2, DELE A2 vocabulary, DELE A2 preparation, DELE A2 Spanish exam, DELE exa
 - Card at ~0:10: Sunday EP07 story
 - Quiz: **¿Qué significa "¡Vaya tela!"?** ✅ Wow! / That's really something! · ❌ What nice fabric! · ❌ Go away! 
 - Playlist: SUNDAY SERIES · Small Story Español (right after the EP07 story)
+- Thumbnail (updated 20 Dec 2026): replace with `thumbnail-B.jpg` (speech bubbles), owner's choice for every conversation video

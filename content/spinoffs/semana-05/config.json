@@ -314,5 +314,21 @@
  },
  "main_speaker": "Marina",
  "dialogue_model": "eleven_v4",
- "post_tempo": 0.7
+ "post_tempo": 0.7,
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¿Qué te pongo?",
+    40,
+    70,
+    "r"
+   ],
+   [
+    "¡Está tirado!",
+    30,
+    260,
+    "r"
+   ]
+  ]
+ }
 }

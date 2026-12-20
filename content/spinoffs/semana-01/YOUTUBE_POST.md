@@ -58,3 +58,4 @@ And if you haven't seen it yet, here is Elena's story: https://youtu.be/8Snx4RIn
 ## Tags (YouTube Studio → Tags)
 
 learn spanish, spanish conversation, spanish for beginners, slow spanish, spanish from spain, castilian spanish, spanish listening practice, spanish speaking practice, listen and repeat spanish, A1 spanish, A2 spanish, spanish in madrid, español lento, conversaciones en español
+- Thumbnail (updated 20 Dec 2026): replace with `thumbnail-B.jpg` (speech bubbles), owner's choice for every conversation video

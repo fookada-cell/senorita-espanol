@@ -313,5 +313,21 @@
  },
  "main_speaker": "Marina",
  "dialogue_model": "eleven_v4",
- "post_tempo": 0.7
+ "post_tempo": 0.7,
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¡Qué buena pinta!",
+    40,
+    50,
+    "r"
+   ],
+   [
+    "¡Salud!",
+    520,
+    200,
+    "r"
+   ]
+  ]
+ }
 }

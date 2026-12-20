@@ -52,3 +52,4 @@ DELE A2, DELE A2 vocabulary, DELE A2 preparation, DELE A2 Spanish exam, DELE exa
 - Card at ~0:10: Sunday EP06 story
 - Quiz: **¿Qué significa "¡Qué apuro!"?** ✅ How embarrassing! · ❌ What a hurry! · ❌ How pure! *Explanation:* in Spain, "apuro" means embarrassment.
 - Playlist: SUNDAY SERIES · Small Story Español (right after the EP06 story)
+- Thumbnail (updated 20 Dec 2026): replace with `thumbnail-B.jpg` (speech bubbles), owner's choice for every conversation video
