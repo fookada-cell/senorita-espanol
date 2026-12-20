@@ -1,0 +1,390 @@
+{
+ "convs": [
+  {
+   "title": "1 · En el ayuntamiento (At the town hall: asking for a permit)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Funcionaria",
+     "es": "Buenos días. ¿En qué puedo ayudarla?",
+     "en": "Good morning. How can I help you?",
+     "audio": "c1_01_Funcionaria.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Marina",
+     "es": "Buenos días. Tengo cita a las diez. Quiero vender comida en un mercadillo.",
+     "en": "Good morning. I have an appointment at ten. I want to sell food at a street market.",
+     "audio": "c1_02_Marina.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Funcionaria",
+     "es": "Muy bien. ¿Qué tipo de comida venderá usted?",
+     "en": "Very good. What kind of food will you sell?",
+     "audio": "c1_03_Funcionaria.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Marina",
+     "es": "Tortilla de patatas, gazpacho y croquetas caseras.",
+     "en": "Potato omelette, gazpacho and homemade croquettes.",
+     "audio": "c1_04_Marina.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Funcionaria",
+     "es": "Entonces necesita un permiso. Tiene que rellenar este formulario.",
+     "en": "Then you need a permit. You have to fill in this form.",
+     "audio": "c1_05_Funcionaria.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Marina",
+     "es": "De acuerdo. ¿Necesito algún documento más?",
+     "en": "All right. Do I need any other document?",
+     "audio": "c1_06_Marina.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Funcionaria",
+     "es": "Sí. Tendrá que traer un certificado de manipuladora de alimentos.",
+     "en": "Yes. You will have to bring a food handler's certificate.",
+     "audio": "c1_07_Funcionaria.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Marina",
+     "es": "¿Y dónde puedo conseguirlo?",
+     "en": "And where can I get it?",
+     "audio": "c1_08_Marina.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Funcionaria",
+     "es": "Puede hacer un curso por internet. Es fácil y rápido.",
+     "en": "You can take an online course. It's easy and quick.",
+     "audio": "c1_09_Funcionaria.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Marina",
+     "es": "¿Cuánto tiempo tardará el permiso?",
+     "en": "How long will the permit take?",
+     "audio": "c1_10_Marina.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Funcionaria",
+     "es": "Unas dos semanas. Le enviaremos un correo electrónico.",
+     "en": "About two weeks. We will send you an email.",
+     "audio": "c1_11_Funcionaria.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Marina",
+     "es": "Perfecto. Muchas gracias por su ayuda.",
+     "en": "Perfect. Thank you very much for your help.",
+     "audio": "c1_12_Marina.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Funcionaria",
+     "es": "De nada. ¡Y mucha suerte con su puesto!",
+     "en": "You're welcome. And good luck with your stall!",
+     "audio": "c1_13_Funcionaria.mp3"
+    }
+   ]
+  },
+  {
+   "title": "2 · Preparando el menú (Planning a menu with a friend)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Laura",
+     "es": "¡Enhorabuena, Marina! Ya tienes el permiso.",
+     "en": "Congratulations, Marina! You've got the permit.",
+     "audio": "c2_01_Laura.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Marina",
+     "es": "¡Sí! ¿Me ayudarás en el puesto el domingo?",
+     "en": "Yes! Will you help me at the stall on Sunday?",
+     "audio": "c2_02_Marina.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Laura",
+     "es": "¡Claro que sí! ¿Qué venderemos?",
+     "en": "Of course! What will we sell?",
+     "audio": "c2_03_Laura.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Marina",
+     "es": "Tortilla, gazpacho y croquetas. ¿Qué te parece?",
+     "en": "Omelette, gazpacho and croquettes. What do you think?",
+     "audio": "c2_04_Marina.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Laura",
+     "es": "Me parece genial. ¿Cuánto costará una ración de tortilla?",
+     "en": "I think it's great. How much will a portion of omelette cost?",
+     "audio": "c2_05_Laura.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Marina",
+     "es": "No sé… ¿Tres euros? ¿Es demasiado caro?",
+     "en": "I don't know… Three euros? Is it too expensive?",
+     "audio": "c2_06_Marina.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Laura",
+     "es": "No, es un buen precio. Y el gazpacho, dos euros el vaso.",
+     "en": "No, it's a good price. And the gazpacho, two euros a cup.",
+     "audio": "c2_07_Laura.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Marina",
+     "es": "Vale. ¿Cuántas tortillas tengo que hacer?",
+     "en": "OK. How many omelettes do I have to make?",
+     "audio": "c2_08_Marina.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Laura",
+     "es": "Yo haría cuatro. Es el primer día.",
+     "en": "I would make four. It's the first day.",
+     "audio": "c2_09_Laura.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Marina",
+     "es": "Tengo miedo. ¿Y si nadie compra nada?",
+     "en": "I'm scared. What if nobody buys anything?",
+     "audio": "c2_10_Marina.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Laura",
+     "es": "No te agobies. Todo saldrá bien, ya verás.",
+     "en": "Don't stress. Everything will go well, you'll see.",
+     "audio": "c2_11_Laura.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Marina",
+     "es": "Gracias, Laura. Eres una amiga de verdad.",
+     "en": "Thanks, Laura. You're a true friend.",
+     "audio": "c2_12_Marina.mp3"
+    }
+   ]
+  },
+  {
+   "title": "3 · En el puesto (Serving a customer at a market stall)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Marina",
+     "es": "¡Buenos días! ¿Quiere probar nuestra tortilla? Es una prueba gratis.",
+     "en": "Good morning! Would you like to try our omelette? It's a free taste.",
+     "audio": "c3_01_Marina.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Andres",
+     "es": "Hombre, gratis… ¡claro que sí!",
+     "en": "Well, free… of course!",
+     "audio": "c3_02_Andres.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Andres",
+     "es": "¡Madre mía! Está buenísima. ¿Es casera?",
+     "en": "Wow! It's delicious. Is it homemade?",
+     "audio": "c3_03_Andres.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Marina",
+     "es": "Sí, la he hecho yo esta mañana.",
+     "en": "Yes, I made it myself this morning.",
+     "audio": "c3_04_Marina.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Andres",
+     "es": "Póngame dos raciones, por favor.",
+     "en": "Give me two portions, please.",
+     "audio": "c3_05_Andres.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Marina",
+     "es": "Muy bien. ¿Las quiere para llevar?",
+     "en": "Very good. Would you like them to take away?",
+     "audio": "c3_06_Marina.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Andres",
+     "es": "Sí, para llevar. Mi mujer tiene que probarla.",
+     "en": "Yes, to take away. My wife has to try it.",
+     "audio": "c3_07_Andres.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Marina",
+     "es": "Aquí tiene. Son seis euros.",
+     "en": "Here you are. That's six euros.",
+     "audio": "c3_08_Marina.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Andres",
+     "es": "¿Puedo pagar con tarjeta?",
+     "en": "Can I pay by card?",
+     "audio": "c3_09_Andres.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Marina",
+     "es": "Sí, o con el móvil. Como usted prefiera.",
+     "en": "Yes, or with your phone. Whichever you prefer.",
+     "audio": "c3_10_Marina.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Andres",
+     "es": "Con el móvil. ¿Estaréis aquí el domingo que viene?",
+     "en": "With my phone. Will you be here next Sunday?",
+     "audio": "c3_11_Andres.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Marina",
+     "es": "Espero que sí. ¡Muchas gracias, señor!",
+     "en": "I hope so. Thank you very much, sir!",
+     "audio": "c3_12_Marina.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Andres",
+     "es": "A vosotras. ¡Voy a llamar a mis amigos!",
+     "en": "Thank you (both). I'm going to call my friends!",
+     "audio": "c3_13_Andres.mp3"
+    }
+   ]
+  },
+  {
+   "title": "4 · Con la frutera (Asking the next stall for change)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Marina",
+     "es": "Perdona, ¿tienes cambio de cincuenta euros?",
+     "en": "Excuse me, do you have change for fifty euros?",
+     "audio": "c4_01_Marina.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Frutera",
+     "es": "¿Cincuenta? Uf, déjame ver…",
+     "en": "Fifty? Phew, let me see…",
+     "audio": "c4_02_Frutera.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Marina",
+     "es": "Es que un cliente quiere pagar con un billete grande.",
+     "en": "It's just that a customer wants to pay with a big note.",
+     "audio": "c4_03_Marina.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Frutera",
+     "es": "Tomad, aquí tenéis monedas y billetes de cinco.",
+     "en": "Here you go, here are coins and five-euro notes.",
+     "audio": "c4_04_Frutera.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Marina",
+     "es": "¡Muchísimas gracias! Te lo devuelvo luego, ¿vale?",
+     "en": "Thank you so much! I'll give it back to you later, OK?",
+     "audio": "c4_05_Marina.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Frutera",
+     "es": "Tranquila, no hay prisa. ¿Es vuestro primer día?",
+     "en": "Relax, there's no hurry. Is it your first day?",
+     "audio": "c4_06_Frutera.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Marina",
+     "es": "Sí, y estoy muy nerviosa.",
+     "en": "Yes, and I'm very nervous.",
+     "audio": "c4_07_Marina.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Frutera",
+     "es": "Pues ya tenéis cola. ¡Eso es muy buena señal!",
+     "en": "Well, you already have a queue. That's a very good sign!",
+     "audio": "c4_08_Frutera.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Marina",
+     "es": "¿Quieres una croqueta? Invito yo.",
+     "en": "Would you like a croquette? It's on me.",
+     "audio": "c4_09_Marina.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Frutera",
+     "es": "¡Qué maja! Sí, gracias. Mmm, ¡está riquísima!",
+     "en": "How kind! Yes, thanks. Mmm, it's delicious!",
+     "audio": "c4_10_Frutera.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Marina",
+     "es": "Si necesitas algo, aquí estamos.",
+     "en": "If you need anything, we're right here.",
+     "audio": "c4_11_Marina.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Frutera",
+     "es": "Igualmente. Entre vecinas nos ayudamos.",
+     "en": "Same here. Neighbours help each other.",
+     "audio": "c4_12_Frutera.mp3"
+    }
+   ]
+  }
+ ],
+ "narr": {
+  "intro": "[excited] Welcome! [cheerfully] Today, practise four real conversations from Marina's first market stall! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: at the town hall. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: planning a menu with a friend!",
+  "c3": "[cheerfully] Conversation three: serving a customer at the stall!",
+  "c4": "[cheerfully] Conversation four: asking the next stall for change!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Marina": "dNjJKg63Fr5AXwIdkATa",
+  "Funcionaria": "jQvo2VZEqNV6YXEBghzl",
+  "Laura": "F85f2z6OiMoDXtGx8TxR",
+  "Andres": "dabBScGPxrhZRE621vIm",
+  "Frutera": "SDVJaMLoJa7wc3s2sn7d"
+ }
+}
