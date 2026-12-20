@@ -1,0 +1,404 @@
+{
+ "convs": [
+  {
+   "title": "1 · En el albergue",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Ramon",
+     "es": "Buenas tardes. ¿Eres peregrino?",
+     "en": "Good afternoon. Are you a pilgrim?",
+     "audio": "c1_01_Ramon.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "Sí, empiezo el Camino mañana. ¿Tiene una cama libre?",
+     "en": "Yes, I start the Camino tomorrow. Do you have a free bed?",
+     "audio": "c1_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Ramon",
+     "es": "Sí. Son doce euros la noche.",
+     "en": "Yes. It's twelve euros a night.",
+     "audio": "c1_03_Ramon.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "Perfecto. ¿Necesito algo más?",
+     "en": "Perfect. Do I need anything else?",
+     "audio": "c1_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Ramon",
+     "es": "Necesitas la credencial. Aquí la tienes.",
+     "en": "You need the pilgrim passport. Here it is.",
+     "audio": "c1_05_Ramon.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "¿Y para qué sirve?",
+     "en": "And what is it for?",
+     "audio": "c1_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Ramon",
+     "es": "Para los sellos. Necesitas dos sellos cada día.",
+     "en": "For the stamps. You need two stamps every day.",
+     "audio": "c1_07_Ramon.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "¿Y al final me dan la Compostela?",
+     "en": "And at the end they give me the Compostela?",
+     "audio": "c1_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Ramon",
+     "es": "Exacto. Mira, este es tu primer sello.",
+     "en": "Exactly. Look, this is your first stamp.",
+     "audio": "c1_09_Ramon.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "¡Qué bonito! ¿A qué hora cierra el albergue?",
+     "en": "How nice! What time does the hostel close?",
+     "audio": "c1_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Ramon",
+     "es": "A las diez de la noche. Y salimos antes de las ocho.",
+     "en": "At ten at night. And we leave before eight.",
+     "audio": "c1_11_Ramon.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "Vale. Muchas gracias, Ramón.",
+     "en": "OK. Thank you very much, Ramón.",
+     "audio": "c1_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Ramon",
+     "es": "De nada. ¡Y Buen Camino!",
+     "en": "You're welcome. And Buen Camino!",
+     "audio": "c1_13_Ramon.mp3"
+    }
+   ]
+  },
+  {
+   "title": "2 · En el camino",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Sofia",
+     "es": "¡Buen Camino!",
+     "en": "Buen Camino!",
+     "audio": "c2_01_Sofia.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "¡Buen Camino! ¿Es tu primer día?",
+     "en": "Buen Camino! Is it your first day?",
+     "audio": "c2_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Sofia",
+     "es": "Sí. Empecé en Sarria esta mañana. ¿Y tú?",
+     "en": "Yes. I started in Sarria this morning. And you?",
+     "audio": "c2_03_Sofia.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "Yo también. Me llamo Mateo.",
+     "en": "Me too. My name is Mateo.",
+     "audio": "c2_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Sofia",
+     "es": "Encantada. Yo soy Sofía, de Valencia.",
+     "en": "Nice to meet you. I'm Sofía, from Valencia.",
+     "audio": "c2_05_Sofia.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "¿Por qué haces el Camino?",
+     "en": "Why are you walking the Camino?",
+     "audio": "c2_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Sofia",
+     "es": "Para pensar y desconectar. ¿Y tú?",
+     "en": "To think and disconnect. And you?",
+     "audio": "c2_07_Sofia.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "Es mi gran objetivo para 2027.",
+     "en": "It's my big goal for 2027.",
+     "audio": "c2_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Sofia",
+     "es": "¡Qué bien! ¿Cuántos kilómetros haces hoy?",
+     "en": "Great! How many kilometres are you doing today?",
+     "audio": "c2_09_Sofia.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "Unos veinte. Hasta Portomarín.",
+     "en": "About twenty. To Portomarín.",
+     "audio": "c2_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Sofia",
+     "es": "Yo también. ¿Caminamos juntos?",
+     "en": "Me too. Shall we walk together?",
+     "audio": "c2_11_Sofia.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "¡Claro! Así el camino es más corto.",
+     "en": "Of course! That way the walk feels shorter.",
+     "audio": "c2_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Sofia",
+     "es": "Mira, una flecha amarilla. ¡Por aquí!",
+     "en": "Look, a yellow arrow. This way!",
+     "audio": "c2_13_Sofia.mp3"
+    }
+   ]
+  },
+  {
+   "title": "3 · En el bar del pueblo",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Camarera",
+     "es": "¡Hola, peregrinos! ¿Qué os pongo?",
+     "en": "Hi, pilgrims! What can I get you?",
+     "audio": "c3_01_Camarera.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "¡Uf! Estoy hecho polvo. Algo caliente, por favor.",
+     "en": "Phew! I'm exhausted. Something hot, please.",
+     "audio": "c3_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Camarera",
+     "es": "Tenemos caldo gallego. Está muy bueno.",
+     "en": "We have Galician broth. It's very good.",
+     "audio": "c3_03_Camarera.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "Dos caldos, por favor.",
+     "en": "Two broths, please.",
+     "audio": "c3_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Camarera",
+     "es": "¿Y para compartir? ¿Una ración de pulpo?",
+     "en": "And to share? A portion of octopus?",
+     "audio": "c3_05_Camarera.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "Sí, ¡qué buena idea!",
+     "en": "Yes, what a good idea!",
+     "audio": "c3_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Camarera",
+     "es": "¿Algo para beber?",
+     "en": "Anything to drink?",
+     "audio": "c3_07_Camarera.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "Agua, por favor. Mucha agua.",
+     "en": "Water, please. Lots of water.",
+     "audio": "c3_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Camarera",
+     "es": "Aquí tenéis. ¿Queréis un sello?",
+     "en": "Here you are. Do you want a stamp?",
+     "audio": "c3_09_Camarera.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "¡Sí, por favor! Aquí está mi credencial.",
+     "en": "Yes, please! Here's my pilgrim passport.",
+     "audio": "c3_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Camarera",
+     "es": "Listo. ¿Algo más?",
+     "en": "Done. Anything else?",
+     "audio": "c3_11_Camarera.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "No, gracias. ¿Cuánto es?",
+     "en": "No, thanks. How much is it?",
+     "audio": "c3_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Camarera",
+     "es": "Son dieciocho euros. ¡Ánimo, que ya queda poco!",
+     "en": "That's eighteen euros. Come on, not much further now!",
+     "audio": "c3_13_Camarera.mp3"
+    }
+   ]
+  },
+  {
+   "title": "4 · En la Oficina del Peregrino",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Empleada",
+     "es": "Hola. ¿Vienes a por la Compostela?",
+     "en": "Hello. Are you here for the Compostela?",
+     "audio": "c4_01_Empleada.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "Sí. Acabo de llegar a Santiago.",
+     "en": "Yes. I've just arrived in Santiago.",
+     "audio": "c4_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Empleada",
+     "es": "¡Enhorabuena! ¿Me das tu credencial?",
+     "en": "Congratulations! Can you give me your pilgrim passport?",
+     "audio": "c4_03_Empleada.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "Aquí tienes. Está llena de sellos.",
+     "en": "Here you are. It's full of stamps.",
+     "audio": "c4_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Empleada",
+     "es": "Muy bien. ¿Desde dónde has caminado?",
+     "en": "Very good. Where did you walk from?",
+     "audio": "c4_05_Empleada.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "Desde Sarria. Cien kilómetros en cinco días.",
+     "en": "From Sarria. A hundred kilometres in five days.",
+     "audio": "c4_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Empleada",
+     "es": "¿Y por qué motivo haces el Camino?",
+     "en": "And why are you doing the Camino?",
+     "audio": "c4_07_Empleada.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "Por un reto personal. Y por la experiencia.",
+     "en": "For a personal challenge. And for the experience.",
+     "audio": "c4_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Empleada",
+     "es": "Perfecto. ¿Cómo te llamas?",
+     "en": "Perfect. What's your name?",
+     "audio": "c4_09_Empleada.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "Mateo Ruiz.",
+     "en": "Mateo Ruiz.",
+     "audio": "c4_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Empleada",
+     "es": "Aquí tienes tu Compostela, con tu nombre en latín.",
+     "en": "Here's your Compostela, with your name in Latin.",
+     "audio": "c4_11_Empleada.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "¡Qué ilusión! ¡Objetivo cumplido!",
+     "en": "How exciting! Goal achieved!",
+     "audio": "c4_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Empleada",
+     "es": "¡Enhorabuena, Mateo! ¡Ánimo con el próximo reto!",
+     "en": "Congratulations, Mateo! Good luck with the next challenge!",
+     "audio": "c4_13_Empleada.mp3"
+    }
+   ]
+  }
+ ],
+ "narr": {
+  "intro": "[excited] Welcome! [cheerfully] Today, practise real conversations from Mateo's first Camino de Santiago! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: at the pilgrims' hostel!",
+  "c2": "[cheerfully] Conversation two: on the Camino!",
+  "c3": "[cheerfully] Conversation three: at the village bar!",
+  "c4": "[cheerfully] Conversation four: at the Pilgrim's Office!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Mateo": "MQOw6rAjjxLeifjqjuCo",
+  "Ramon": "dabBScGPxrhZRE621vIm",
+  "Sofia": "1eHrpOW5l98cxiSRjbzJ",
+  "Camarera": "SDVJaMLoJa7wc3s2sn7d",
+  "Empleada": "jQvo2VZEqNV6YXEBghzl"
+ }
+}
