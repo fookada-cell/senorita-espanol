@@ -1,7 +1,7 @@
 # Spin-off EP09 · Conversaciones en el Camino · Gemini prompts
 
 Order: 5 character sheets first, then 01A … 04B, then thumb-art. Full-size, 16:9. Every scene says which sheets to attach (📎).
-Send the images back named or labelled 01A … 04B (and thumb-art); I will place the speech bubbles. Due: spin-off publishes 4 Jan 2027; voices are recorded after the ElevenLabs reset on 18 Dec.
+Send the images back named or labelled 01A … 04B; I will place the speech bubbles. The spin-off publishes Mon 11 Jan 2027. thumb-art is already done (scenes/thumb-art.jpg), so prompt 14 is only needed if you want a new one.
 
 ### 1 · sheet-mateo-camino
 📎 Attach: 1 EP07 + 1 EP08 image of Mateo (or the sheet-mateo-camino you made for EP09 Main)
