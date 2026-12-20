@@ -25,7 +25,7 @@
 | 8 | ✋ Owner | Listen to the voice preview | |
 | 9 | Assistant | Mark positions in `config.json → spots`: each speaker's **mouth** (tail target) and **chest** (bubble centre), image-normalised 0–1. Check with `build_week.py … preview` | `out/preview_*.jpg` |
 | 10 | Assistant | Render: `python3 tools/spinoff/build_week.py content/spinoffs/semana-XX` (~10–15 min), then a compressed copy for the phone (`ffmpeg -crf 28`) | `out/<slug>.mp4`, `out/<slug>.srt` |
-| 11 | Assistant | Thumbnail: `python3 tools/spinoff/thumbnail.py content/spinoffs/semana-XX` | `thumbnail.jpg` |
+| 11 | Assistant | Thumbnail **B** (owner's choice, 20 Dec 2026): `python3 tools/spinoff/thumbnail.py content/spinoffs/semana-XX B`, bubbles from `config.json → thumbnail_b`; check no bubble covers a face | `thumbnail-B.jpg` |
 | 12 | Assistant | YouTube post: chapter times from `build_week.py … chapters` | `YOUTUBE_POST.md` |
 | 13 | ✋ Owner | Watch the full video, then publish 8 h after the Sunday story | |
 

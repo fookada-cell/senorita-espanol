@@ -1,6 +1,6 @@
 # YouTube post · Spin-off EP09 · Conversaciones en el Camino (Mateo)
 
-Files: `Senorita-SUNDAY-Conversation-EP09.mp4` (15:02) + `.es.srt` + `.en.srt` + `thumbnail.jpg` (A) / `thumbnail-B.jpg` (B, for Test & Compare). v3: bilingual titles, subscribe pop-ups, split captions.
+Files: `Senorita-SUNDAY-Conversation-EP09.mp4` (15:02) + `.es.srt` + `.en.srt` + `thumbnail-B.jpg` (owner's choice: thumbnail B, speech bubbles). v3: bilingual titles, subscribe pop-ups, split captions.
 
 ## Title
 **Speak Spanish with Easy Conversations (My First Camino de Santiago) | DELE A2 Vocabulary**
@@ -48,7 +48,7 @@ DELE A2, DELE A2 vocabulary, DELE A2 preparation, DELE A2 Spanish exam, DELE exa
 
 ## Video elements
 - Subtitles: upload `.es.srt` as Spanish and `.en.srt` as English (With timing)
-- Thumbnail: upload A, then add B in Test & Compare
+- Thumbnail: upload `thumbnail-B.jpg` (speech bubbles). Owner's choice for every conversation video; no A/B test
 - End screen from 14:57: Sunday EP09 story + Subscribe
 - Card at ~0:10: Sunday EP09 story
 - Quiz: **¿Qué significa "Estoy hecho polvo"?** ✅ I'm exhausted · ❌ I'm dusty · ❌ I'm hungry

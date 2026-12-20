@@ -1,6 +1,6 @@
 # YouTube post · Spin-off EP10 · Conversaciones en el mercadillo (Marina)
 
-Files: `Senorita-SUNDAY-Conversation-EP10.mp4` (16:12) + `.es.srt` + `.en.srt` + `thumbnail.jpg` (A) / `thumbnail-B.jpg` (B, for Test & Compare). v3: bilingual titles, subscribe pop-ups, split captions, A2–B1.
+Files: `Senorita-SUNDAY-Conversation-EP10.mp4` (16:12) + `.es.srt` + `.en.srt` + `thumbnail-B.jpg` (owner's choice: thumbnail B, speech bubbles). v3: bilingual titles, subscribe pop-ups, split captions, A2–B1.
 
 ## Title
 **Speak Spanish with 4 Real Conversations (My First Market Stall) | A2–B1**
@@ -48,7 +48,7 @@ DELE B1, DELE A2, DELE speaking practice, intermediate spanish, A2 spanish, B1 s
 
 ## Video elements
 - Subtitles: upload `.es.srt` as Spanish and `.en.srt` as English (With timing)
-- Thumbnail: upload A, then add B in Test & Compare
+- Thumbnail: upload `thumbnail-B.jpg` (speech bubbles). Owner's choice for every conversation video; no A/B test
 - End screen from 16:07: Sunday EP10 story + Subscribe
 - Card at ~0:10: Sunday EP10 story
 - Quiz: **¿Qué significa "Invito yo"?** ✅ It's on me · ❌ I'm inviting you to a party · ❌ I'll come with you
