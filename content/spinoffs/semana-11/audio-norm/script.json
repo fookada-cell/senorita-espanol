@@ -1,0 +1,404 @@
+{
+ "convs": [
+  {
+   "title": "1 · En la tienda de deportes (Buying swimming gear)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Dependiente",
+     "es": "Buenos días. ¿Puedo ayudarla en algo?",
+     "en": "Good morning. Can I help you with anything?",
+     "audio": "c1_01_Dependiente.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Elena",
+     "es": "Sí, necesito unas gafas de natación y un gorro. Voy a hacer mi primer triatlón.",
+     "en": "Yes, I need some swimming goggles and a swim cap. I'm going to do my first triathlon.",
+     "audio": "c1_02_Elena.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Dependiente",
+     "es": "¡Qué valiente! Las gafas están aquí. ¿Necesita también un bañador?",
+     "en": "How brave! The goggles are here. Do you need a swimsuit too?",
+     "audio": "c1_03_Dependiente.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Elena",
+     "es": "Sí, por favor. Uno cómodo para entrenar.",
+     "en": "Yes, please. A comfortable one for training.",
+     "audio": "c1_04_Elena.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Dependiente",
+     "es": "Este azul es muy bueno. ¿Qué talla usa?",
+     "en": "This blue one is very good. What size do you take?",
+     "audio": "c1_05_Dependiente.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Elena",
+     "es": "Uso la treinta y ocho. ¿Me lo puedo probar?",
+     "en": "I take a thirty-eight. Can I try it on?",
+     "audio": "c1_06_Elena.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Dependiente",
+     "es": "Claro. El probador está al fondo, a la derecha.",
+     "en": "Of course. The changing room is at the back, on the right.",
+     "audio": "c1_07_Dependiente.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Elena",
+     "es": "¡Me queda perfecto! ¿Cuánto es todo?",
+     "en": "It fits perfectly! How much is everything?",
+     "audio": "c1_08_Elena.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Dependiente",
+     "es": "El bañador, treinta euros, y las gafas y el gorro, veinte.",
+     "en": "The swimsuit is thirty euros, and the goggles and cap are twenty.",
+     "audio": "c1_09_Dependiente.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Elena",
+     "es": "Cincuenta en total. Bueno, es una inversión en mi salud.",
+     "en": "Fifty in total. Well, it's an investment in my health.",
+     "audio": "c1_10_Elena.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Dependiente",
+     "es": "Exacto. ¿Quiere también una bolsa de deporte?",
+     "en": "Exactly. Would you also like a sports bag?",
+     "audio": "c1_11_Dependiente.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Elena",
+     "es": "No, gracias, ya tengo una. ¿Puedo pagar con tarjeta?",
+     "en": "No, thanks, I already have one. Can I pay by card?",
+     "audio": "c1_12_Elena.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Dependiente",
+     "es": "Por supuesto. ¡Y mucha suerte con el triatlón!",
+     "en": "Of course. And good luck with the triathlon!",
+     "audio": "c1_13_Dependiente.mp3"
+    }
+   ]
+  },
+  {
+   "title": "2 · En la piscina (Joining a triathlon club)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Ruben",
+     "es": "¡Hola! ¿Vienes al entrenamiento?",
+     "en": "Hi! Are you coming to training?",
+     "audio": "c2_01_Ruben.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Elena",
+     "es": "Sí, me llamo Elena. Quiero apuntarme al club.",
+     "en": "Yes, my name's Elena. I want to join the club.",
+     "audio": "c2_02_Elena.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Ruben",
+     "es": "¡Genial! Yo soy Rubén, el entrenador. ¿Sabes nadar bien?",
+     "en": "Great! I'm Rubén, the coach. Can you swim well?",
+     "audio": "c2_03_Ruben.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Elena",
+     "es": "Más o menos. Hace años que no nado. Mi propósito es ponerme en forma.",
+     "en": "More or less. I haven't swum for years. My resolution is to get fit.",
+     "audio": "c2_04_Elena.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Ruben",
+     "es": "Perfecto. ¿Y tienes bici?",
+     "en": "Perfect. And do you have a bike?",
+     "audio": "c2_05_Ruben.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Elena",
+     "es": "No, todavía no. ¿Es un problema?",
+     "en": "No, not yet. Is that a problem?",
+     "audio": "c2_06_Elena.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Ruben",
+     "es": "No, tranquila. Al principio puedes usar las bicis del gimnasio.",
+     "en": "No, don't worry. At first you can use the gym bikes.",
+     "audio": "c2_07_Ruben.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Elena",
+     "es": "¿Y cuánto cuesta apuntarse?",
+     "en": "And how much does it cost to join?",
+     "audio": "c2_08_Elena.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Ruben",
+     "es": "Treinta euros al mes. El primer día es gratis.",
+     "en": "Thirty euros a month. The first day is free.",
+     "audio": "c2_09_Ruben.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Elena",
+     "es": "¡Estupendo! ¿Qué tengo que hacer hoy?",
+     "en": "Great! What do I have to do today?",
+     "audio": "c2_10_Elena.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Ruben",
+     "es": "Primero vamos a calentar. Después nadas un largo y descansas un minuto.",
+     "en": "First we're going to warm up. Then you swim one length and rest for a minute.",
+     "audio": "c2_11_Ruben.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Elena",
+     "es": "Vale. ¡Espero que el agua no esté muy fría!",
+     "en": "OK. I hope the water isn't too cold!",
+     "audio": "c2_12_Elena.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Ruben",
+     "es": "Un poco, pero te acostumbrarás. ¡Bienvenida al grupo!",
+     "en": "A little, but you'll get used to it. Welcome to the group!",
+     "audio": "c2_13_Ruben.mp3"
+    }
+   ]
+  },
+  {
+   "title": "3 · En la farmacia (Asking the pharmacist for advice)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Farmaceutica",
+     "es": "Buenos días. ¿Qué le pasa?",
+     "en": "Good morning. What's the matter?",
+     "audio": "c3_01_Farmaceutica.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Elena",
+     "es": "Buenos días. Ayer empecé a entrenar y hoy me duele todo.",
+     "en": "Good morning. Yesterday I started training and today everything hurts.",
+     "audio": "c3_02_Elena.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Farmaceutica",
+     "es": "Ya veo. ¿Le duelen los brazos?",
+     "en": "I see. Do your arms hurt?",
+     "audio": "c3_03_Farmaceutica.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Elena",
+     "es": "Sí, los brazos, la espalda… ¡Tengo agujetas por todo el cuerpo!",
+     "en": "Yes, my arms, my back… I'm aching all over!",
+     "audio": "c3_04_Elena.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Farmaceutica",
+     "es": "Es muy normal al principio. Le voy a dar una pomada.",
+     "en": "That's very normal at the start. I'm going to give you a cream.",
+     "audio": "c3_05_Farmaceutica.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Elena",
+     "es": "¿Cuántas veces al día me la pongo?",
+     "en": "How many times a day do I put it on?",
+     "audio": "c3_06_Elena.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Farmaceutica",
+     "es": "Dos veces al día, por la mañana y por la noche.",
+     "en": "Twice a day, in the morning and at night.",
+     "audio": "c3_07_Farmaceutica.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Elena",
+     "es": "De acuerdo. ¿Puedo hacer algo más?",
+     "en": "All right. Can I do anything else?",
+     "audio": "c3_08_Elena.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Farmaceutica",
+     "es": "Es importante que beba mucha agua y que estire después de entrenar.",
+     "en": "It's important that you drink lots of water and that you stretch after training.",
+     "audio": "c3_09_Farmaceutica.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Elena",
+     "es": "¿Y puedo entrenar mañana?",
+     "en": "And can I train tomorrow?",
+     "audio": "c3_10_Elena.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Farmaceutica",
+     "es": "Mejor descanse un día. Pasado mañana puede volver a entrenar.",
+     "en": "Better rest for a day. The day after tomorrow you can train again.",
+     "audio": "c3_11_Farmaceutica.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Elena",
+     "es": "Muchas gracias. ¿Cuánto es?",
+     "en": "Thank you very much. How much is it?",
+     "audio": "c3_12_Elena.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Farmaceutica",
+     "es": "Son nueve euros. ¡Que se mejore!",
+     "en": "That's nine euros. Get well soon!",
+     "audio": "c3_13_Farmaceutica.mp3"
+    }
+   ]
+  },
+  {
+   "title": "4 · Después de la carrera (Celebrating after a race)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Nuria",
+     "es": "¡Elena! ¡Lo has conseguido! ¡Enhorabuena!",
+     "en": "Elena! You did it! Congratulations!",
+     "audio": "c4_01_Nuria.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Elena",
+     "es": "¡Gracias a ti, Nuria! Cuando empecé a correr, quería parar.",
+     "en": "Thanks to you, Nuria! When I started running, I wanted to stop.",
+     "audio": "c4_02_Elena.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Nuria",
+     "es": "Lo sé, estabas muy cansada. Pero no te rendiste.",
+     "en": "I know, you were very tired. But you didn't give up.",
+     "audio": "c4_03_Nuria.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Elena",
+     "es": "¿Cuánto has tardado tú?",
+     "en": "How long did it take you?",
+     "audio": "c4_04_Elena.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Nuria",
+     "es": "Cincuenta y cinco minutos. ¿Y tú?",
+     "en": "Fifty-five minutes. And you?",
+     "audio": "c4_05_Nuria.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Elena",
+     "es": "Una hora y dos minutos. ¡Es mi primer triatlón!",
+     "en": "One hour and two minutes. It's my first triathlon!",
+     "audio": "c4_06_Elena.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Nuria",
+     "es": "¡Es un tiempo muy bueno! ¿Cómo te sientes?",
+     "en": "That's a very good time! How do you feel?",
+     "audio": "c4_07_Nuria.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Elena",
+     "es": "Cansadísima, pero muy feliz. ¡Mira mi medalla!",
+     "en": "Exhausted, but very happy. Look at my medal!",
+     "audio": "c4_08_Elena.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Nuria",
+     "es": "¡Qué bonita! Te la has ganado.",
+     "en": "How lovely! You've earned it.",
+     "audio": "c4_09_Nuria.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Elena",
+     "es": "Por primera vez, he cumplido un propósito de Año Nuevo.",
+     "en": "For the first time, I've kept a New Year's resolution.",
+     "audio": "c4_10_Elena.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Nuria",
+     "es": "¿Vamos a tomar chocolate con churros para celebrarlo?",
+     "en": "Shall we go for hot chocolate and churros to celebrate?",
+     "audio": "c4_11_Nuria.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Elena",
+     "es": "¡Me encantaría! Pero hoy pago yo.",
+     "en": "I'd love to! But today I'm paying.",
+     "audio": "c4_12_Elena.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Nuria",
+     "es": "¡Trato hecho! ¡Vamos!",
+     "en": "Deal! Let's go!",
+     "audio": "c4_13_Nuria.mp3"
+    }
+   ]
+  }
+ ],
+ "narr": {
+  "intro": "[excited] Welcome! [cheerfully] Today, practise four real conversations from Elena's first triathlon! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: buying swimming gear. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: joining a triathlon club at the pool!",
+  "c3": "[cheerfully] Conversation three: asking the pharmacist for advice. Formal again!",
+  "c4": "[cheerfully] Conversation four: celebrating after the race!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Elena": "dNjJKg63Fr5AXwIdkATa",
+  "Dependiente": "7QQzpAyzlKTVrRzQJmTE",
+  "Ruben": "QdeV7TsH9psct2D4UdTk",
+  "Farmaceutica": "jQvo2VZEqNV6YXEBghzl",
+  "Nuria": "SDVJaMLoJa7wc3s2sn7d"
+ }
+}

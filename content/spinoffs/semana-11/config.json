@@ -1,0 +1,343 @@
+{
+ "slug": "Senorita-SUNDAY-Conversation-EP11",
+ "v3": true,
+ "series_title": "Conversaciones de una triatleta",
+ "intro_sub": "Mi primer triatlón · A2–B1 · Español de España",
+ "outro_sub": "Hasta la próxima semana · Señorita Christina Español",
+ "other_speakers": [
+  "Dependiente",
+  "Ruben",
+  "Farmaceutica",
+  "Nuria"
+ ],
+ "titles": [
+  [
+   "En la tienda de deportes",
+   "Buying swimming gear"
+  ],
+  [
+   "En la piscina",
+   "Joining a triathlon club"
+  ],
+  [
+   "En la farmacia",
+   "Asking the pharmacist for advice"
+  ],
+  [
+   "Después de la carrera",
+   "Celebrating after the race"
+  ]
+ ],
+ "spots": {
+  "01A": {
+   "Elena": [
+    0.33,
+    0.31
+   ],
+   "Other": [
+    0.66,
+    0.28
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "01B": {
+   "Elena": [
+    0.34,
+    0.31
+   ],
+   "Other": [
+    0.65,
+    0.29
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "02A": {
+   "Elena": [
+    0.32,
+    0.29
+   ],
+   "Other": [
+    0.67,
+    0.2
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "02B": {
+   "Elena": [
+    0.31,
+    0.31
+   ],
+   "Other": [
+    0.67,
+    0.2
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "03A": {
+   "Elena": [
+    0.29,
+    0.31
+   ],
+   "Other": [
+    0.68,
+    0.28
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "03B": {
+   "Elena": [
+    0.31,
+    0.31
+   ],
+   "Other": [
+    0.69,
+    0.28
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "04A": {
+   "Elena": [
+    0.31,
+    0.31
+   ],
+   "Other": [
+    0.64,
+    0.28
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  },
+  "04B": {
+   "Elena": [
+    0.29,
+    0.31
+   ],
+   "Other": [
+    0.63,
+    0.28
+   ],
+   "atElena": [
+    0.18,
+    0.6
+   ],
+   "atOther": [
+    0.84,
+    0.62
+   ]
+  }
+ },
+ "key_phrases": [
+  [
+   [
+    "¿Puedo ayudarla en algo?",
+    "Can I help you with anything? (formal)"
+   ],
+   [
+    "¿Qué talla usa?",
+    "What size do you take? (formal)"
+   ],
+   [
+    "¿Me lo puedo probar?",
+    "Can I try it on?"
+   ],
+   [
+    "el probador",
+    "the changing room"
+   ],
+   [
+    "Me queda perfecto.",
+    "It fits perfectly."
+   ],
+   [
+    "¿Cuánto es todo?",
+    "How much is everything?"
+   ]
+  ],
+  [
+   [
+    "Quiero apuntarme.",
+    "I want to join (sign up)."
+   ],
+   [
+    "¿Sabes nadar?",
+    "Can you swim?"
+   ],
+   [
+    "Hace años que no nado.",
+    "I haven't swum for years."
+   ],
+   [
+    "¿Tienes bici?",
+    "Do you have a bike?"
+   ],
+   [
+    "¿Cuánto cuesta apuntarse?",
+    "How much does it cost to join?"
+   ],
+   [
+    "Espero que no esté fría.",
+    "I hope it isn't cold."
+   ]
+  ],
+  [
+   [
+    "¿Qué le pasa?",
+    "What's the matter? (formal)"
+   ],
+   [
+    "Me duele todo.",
+    "Everything hurts."
+   ],
+   [
+    "Tengo agujetas.",
+    "My muscles ache (after exercise)."
+   ],
+   [
+    "¿Cuántas veces al día?",
+    "How many times a day?"
+   ],
+   [
+    "Es importante que beba agua.",
+    "It's important that you drink water."
+   ],
+   [
+    "¡Que se mejore!",
+    "Get well soon! (formal)"
+   ]
+  ],
+  [
+   [
+    "¡Lo has conseguido!",
+    "You did it!"
+   ],
+   [
+    "¡Enhorabuena!",
+    "Congratulations!"
+   ],
+   [
+    "¿Cuánto has tardado?",
+    "How long did it take you?"
+   ],
+   [
+    "¿Cómo te sientes?",
+    "How do you feel?"
+   ],
+   [
+    "Te la has ganado.",
+    "You've earned it."
+   ],
+   [
+    "¡Me encantaría!",
+    "I'd love to!"
+   ]
+  ]
+ ],
+ "narration": {
+  "intro": "[excited] Welcome! [cheerfully] Today, practise four real conversations from Elena's first triathlon! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: buying swimming gear. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: joining a triathlon club at the pool!",
+  "c3": "[cheerfully] Conversation three: asking the pharmacist for advice. Formal again!",
+  "c4": "[cheerfully] Conversation four: celebrating after the race!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Elena": "dNjJKg63Fr5AXwIdkATa",
+  "Dependiente": "7QQzpAyzlKTVrRzQJmTE",
+  "Ruben": "QdeV7TsH9psct2D4UdTk",
+  "Farmaceutica": "jQvo2VZEqNV6YXEBghzl",
+  "Nuria": "SDVJaMLoJa7wc3s2sn7d"
+ },
+ "thumbnail": {
+  "lines": [
+   [
+    "Mi primer",
+    80
+   ],
+   [
+    "triatlón",
+    130
+   ]
+  ],
+  "sub": "(My First Triathlon)",
+  "banner": "Conversación real · A2–B1",
+  "title_fill": "white",
+  "name_font": "sans",
+  "show_logo": false
+ },
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¡Tengo agujetas!",
+    60,
+    90,
+    "r"
+   ],
+   [
+    "¡Tú puedes!",
+    150,
+    300,
+    "l"
+   ]
+  ]
+ },
+ "narrator_voice": "ZMK5OD2jmsdse3EKE4W5",
+ "narration_language": null,
+ "voice_speeds": {},
+ "narrator_model": "eleven_v4",
+ "narrator_settings": {
+  "stability": 0.0,
+  "similarity_boost": 0.75
+ },
+ "main_speaker": "Elena",
+ "dialogue_model": "eleven_v4",
+ "post_tempo": 0.7
+}

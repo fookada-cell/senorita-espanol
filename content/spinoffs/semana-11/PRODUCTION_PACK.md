@@ -4,7 +4,7 @@
 **Main character: ELENA** (EP01–EP03). `main_speaker: "Elena"`. Thumbnail B only (speech bubbles).
 **Voices (proposed):** Elena = Cristina `dNjJKg63Fr5AXwIdkATa` · Dependiente = Dani `7QQzpAyzlKTVrRzQJmTE` · Rubén = Marco `QdeV7TsH9psct2D4UdTk` · Farmacéutica = Violeta `jQvo2VZEqNV6YXEBghzl` · Nuria = Lydia `SDVJaMLoJa7wc3s2sn7d` · openings = Daniel (English). eleven_v4, slowed 0.7×.
 **Grammar in the conversations:** usted vs tú (shop and pharmacy formal), *quedar bien* (*me queda perfecto*), *hace años que no* + present, pretérito perfecto (*¿Cuánto has tardado?*), *¿Me lo puedo probar?*, *espero que* + subjuntivo, *es importante que* + subjuntivo, imperativo formal (*descanse*), *¡Que se mejore!*
-**Status:** DRAFT. Dialogues waiting for the owner's approval.
+**Status:** recorded and rendered (21 Dec 2026). Speaker keys in the tables use plain ASCII (Ruben, Farmaceutica).
 
 Bold = words reused from the Sunday story.
 
@@ -32,38 +32,38 @@ Bold = words reused from the Sunday story.
 ## Conversation 2 · En la piscina (Joining a triathlon club)
 | # | Who | Spanish | English |
 |---|---|---|---|
-| 1 | Rubén | ¡Hola! ¿Vienes al entrenamiento? | Hi! Are you coming to training? |
+| 1 | Ruben | ¡Hola! ¿Vienes al entrenamiento? | Hi! Are you coming to training? |
 | 2 | Elena | Sí, me llamo Elena. Quiero **apuntarme** al club. | Yes, my name's Elena. I want to join the club. |
-| 3 | Rubén | ¡Genial! Yo soy Rubén, el **entrenador**. ¿Sabes nadar bien? | Great! I'm Rubén, the coach. Can you swim well? |
+| 3 | Ruben | ¡Genial! Yo soy Rubén, el **entrenador**. ¿Sabes nadar bien? | Great! I'm Rubén, the coach. Can you swim well? |
 | 4 | Elena | Más o menos. Hace años que no nado. Mi propósito es **ponerme en forma**. | More or less. I haven't swum for years. My resolution is to get fit. |
-| 5 | Rubén | Perfecto. ¿Y tienes bici? | Perfect. And do you have a bike? |
+| 5 | Ruben | Perfecto. ¿Y tienes bici? | Perfect. And do you have a bike? |
 | 6 | Elena | No, todavía no. ¿Es un problema? | No, not yet. Is that a problem? |
-| 7 | Rubén | No, tranquila. Al principio puedes usar las bicis del gimnasio. | No, don't worry. At first you can use the gym bikes. |
+| 7 | Ruben | No, tranquila. Al principio puedes usar las bicis del gimnasio. | No, don't worry. At first you can use the gym bikes. |
 | 8 | Elena | ¿Y cuánto cuesta apuntarse? | And how much does it cost to join? |
-| 9 | Rubén | Treinta euros al mes. El primer día es gratis. | Thirty euros a month. The first day is free. |
+| 9 | Ruben | Treinta euros al mes. El primer día es gratis. | Thirty euros a month. The first day is free. |
 | 10 | Elena | ¡Estupendo! ¿Qué tengo que hacer hoy? | Great! What do I have to do today? |
-| 11 | Rubén | Primero vamos a **calentar**. Después nadas un **largo** y descansas un minuto. | First we're going to warm up. Then you swim one length and rest for a minute. |
+| 11 | Ruben | Primero vamos a **calentar**. Después nadas un **largo** y descansas un minuto. | First we're going to warm up. Then you swim one length and rest for a minute. |
 | 12 | Elena | Vale. ¡Espero que el agua no esté muy fría! | OK. I hope the water isn't too cold! |
-| 13 | Rubén | Un poco, pero te acostumbrarás. ¡Bienvenida al grupo! | A little, but you'll get used to it. Welcome to the group! |
+| 13 | Ruben | Un poco, pero te acostumbrarás. ¡Bienvenida al grupo! | A little, but you'll get used to it. Welcome to the group! |
 
 **Key phrases:** Quiero apuntarme. · ¿Sabes nadar? · Hace años que no nado. · ¿Tienes bici? · ¿Cuánto cuesta apuntarse? · Espero que no esté fría.
 
 ## Conversation 3 · En la farmacia (Asking the pharmacist for advice)
 | # | Who | Spanish | English |
 |---|---|---|---|
-| 1 | Farmacéutica | Buenos días. ¿Qué le pasa? | Good morning. What's the matter? |
+| 1 | Farmaceutica | Buenos días. ¿Qué le pasa? | Good morning. What's the matter? |
 | 2 | Elena | Buenos días. Ayer empecé a entrenar y hoy **me duele todo**. | Good morning. Yesterday I started training and today everything hurts. |
-| 3 | Farmacéutica | Ya veo. ¿Le duelen los brazos? | I see. Do your arms hurt? |
+| 3 | Farmaceutica | Ya veo. ¿Le duelen los brazos? | I see. Do your arms hurt? |
 | 4 | Elena | Sí, los brazos, la espalda… ¡Tengo **agujetas** por todo el cuerpo! | Yes, my arms, my back… I'm aching all over! |
-| 5 | Farmacéutica | Es muy normal al principio. Le voy a dar una **pomada**. | That's very normal at the start. I'm going to give you a cream. |
+| 5 | Farmaceutica | Es muy normal al principio. Le voy a dar una **pomada**. | That's very normal at the start. I'm going to give you a cream. |
 | 6 | Elena | ¿Cuántas veces al día me la pongo? | How many times a day do I put it on? |
-| 7 | Farmacéutica | Dos veces al día, por la mañana y por la noche. | Twice a day, in the morning and at night. |
+| 7 | Farmaceutica | Dos veces al día, por la mañana y por la noche. | Twice a day, in the morning and at night. |
 | 8 | Elena | De acuerdo. ¿Puedo hacer algo más? | All right. Can I do anything else? |
-| 9 | Farmacéutica | Es importante que beba mucha agua y que **estire** después de entrenar. | It's important that you drink lots of water and that you stretch after training. |
+| 9 | Farmaceutica | Es importante que beba mucha agua y que **estire** después de entrenar. | It's important that you drink lots of water and that you stretch after training. |
 | 10 | Elena | ¿Y puedo entrenar mañana? | And can I train tomorrow? |
-| 11 | Farmacéutica | Mejor **descanse** un día. Pasado mañana puede volver a entrenar. | Better rest for a day. The day after tomorrow you can train again. |
+| 11 | Farmaceutica | Mejor **descanse** un día. Pasado mañana puede volver a entrenar. | Better rest for a day. The day after tomorrow you can train again. |
 | 12 | Elena | Muchas gracias. ¿Cuánto es? | Thank you very much. How much is it? |
-| 13 | Farmacéutica | Son nueve euros. ¡Que se mejore! | That's nine euros. Get well soon! |
+| 13 | Farmaceutica | Son nueve euros. ¡Que se mejore! | That's nine euros. Get well soon! |
 
 **Key phrases:** ¿Qué le pasa? · Me duele todo. · Tengo agujetas. · ¿Cuántas veces al día? · Es importante que beba agua. · ¡Que se mejore!
 
