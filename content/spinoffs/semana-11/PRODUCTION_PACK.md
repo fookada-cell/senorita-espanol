@@ -3,7 +3,7 @@
 **Main video:** SUNDAY EP11 (Elena, New Year resolution: her first triathlon), Sun 24 Jan 2027 · **Spin-off:** Mon 25 Jan 2027 · **A2–B1** · Spanish from Spain
 **Main character: ELENA** (EP01–EP03). `main_speaker: "Elena"`. Thumbnail B only (speech bubbles).
 **Voices (proposed):** Elena = Cristina `dNjJKg63Fr5AXwIdkATa` · Dependiente = Dani `7QQzpAyzlKTVrRzQJmTE` · Rubén = Marco `QdeV7TsH9psct2D4UdTk` · Farmacéutica = Violeta `jQvo2VZEqNV6YXEBghzl` · Nuria = Lydia `SDVJaMLoJa7wc3s2sn7d` · openings = Daniel (English). eleven_v4, slowed 0.7×.
-**Grammar in the conversations:** usted vs tú (shop and pharmacy formal), *quedar bien* (*me queda perfecto*), *hace años que no* + present, pretérito perfecto (*¿Cuánto has tardado?*), *¿Me lo puedo probar?*, *espero que* + subjuntivo, *es importante que* + subjuntivo, imperativo formal (*pruébese, descanse*), *¡Que se mejore!*
+**Grammar in the conversations:** usted vs tú (shop and pharmacy formal), *quedar bien* (*me queda perfecto*), *hace años que no* + present, pretérito perfecto (*¿Cuánto has tardado?*), *¿Me lo puedo probar?*, *espero que* + subjuntivo, *es importante que* + subjuntivo, imperativo formal (*descanse*), *¡Que se mejore!*
 **Status:** DRAFT. Dialogues waiting for the owner's approval.
 
 Bold = words reused from the Sunday story.
