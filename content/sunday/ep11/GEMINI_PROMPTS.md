@@ -1,6 +1,6 @@
-# EP11 MAIN · Mi primera carrera (Elena) · Gemini prompts
+# EP11 MAIN · Mi primer triatlón (Elena) · Gemini prompts
 
-Story: Elena's 2027 New Year resolution: get fit and run her first 5 km race in Madrid, with coach Rubén and Nuria (65). A2–B1. Publishes Sun 24 Jan 2027.
+Story: Elena's 2027 New Year resolution: her first (short) triathlon in Madrid: swim, bike and run, with coach Rubén and Nuria (65). A2–B1. Publishes Sun 24 Jan 2027.
 Make the 5 character sheets FIRST, then attach them to the scenes as marked (📎). Upload order: sheets → scene-01 … scene-12 → thumb-art. Full-size originals, 16:9.
 
 ## Character sheets
@@ -10,9 +10,9 @@ Make the 5 character sheets FIRST, then attach them to the scenes as marked (�
 ```
 Create a character reference sheet of the woman in the attached images, keeping her exact face, hair, skin and build. Do not redesign her. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art.
 
-Character: Elena, 32, light olive skin (not pale), warm brown/amber eyes of natural size, a centre-parted, soft, shoulder-length chestnut-brown bob with a slight wave and face-framing layers, small gold stud earrings, lively adult face. Everyday winter outfit: ivory ribbed crew-neck sweater, navy straight-leg trousers, white trainers, cognac-brown leather crossbody bag; outdoors a camel wool winter coat. Running outfit: ivory long-sleeve sports top, light navy zip-up running jacket, navy running leggings, new bright-blue running trainers.
+Character: Elena, 32, light olive skin (not pale), warm brown/amber eyes of natural size, a centre-parted, soft, shoulder-length chestnut-brown bob with a slight wave and face-framing layers, small gold stud earrings, lively adult face. Everyday winter outfit: ivory ribbed crew-neck sweater, navy straight-leg trousers, white trainers, cognac-brown leather crossbody bag; outdoors a camel wool winter coat. Training outfit: ivory long-sleeve sports top, light navy zip-up sports jacket, navy leggings, bright-blue trainers. Swim outfit: plain navy one-piece swimsuit, plain navy swim cap, clear swimming goggles pushed up on the forehead.
 
-Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front and three-quarter views in the everyday outfit, and full body front in the running outfit; on the right three small head close-ups (out of breath, sore and grimacing, overjoyed). Same face, hair and colours in every view.
+Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front view in the everyday outfit, full body front in the training outfit, and full body front in the swim outfit with her face clearly visible; on the right three small head close-ups (out of breath, sore and grimacing, overjoyed). Same face, hair and colours in every view.
 
 No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
 ```
@@ -22,7 +22,7 @@ No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
 ```
 Create a character reference sheet. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art.
 
-Character: Rubén, a Madrid running coach, about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, brown eyes of natural size, big energetic smile. Outfit: red running jacket, black running tights with black shorts over them, grey trainers, a silver whistle on a cord, a plain black sports watch.
+Character: Rubén, a Madrid triathlon coach, about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, brown eyes of natural size, big energetic smile. Outfit: red zip-up sports jacket, black sports shorts, grey trainers, a silver whistle on a cord, a plain black sports watch.
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (cheering, explaining, laughing). Same face, hair, clothes and colours in every view.
 
@@ -34,7 +34,7 @@ No text, letters, numbers, labels, names, logos, watermarks, panels or grids.
 ```
 Create a character reference sheet. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art.
 
-Character: Nuria, a retired Spanish woman of 65 who loves running, slim and athletic, short white pixie-cut hair, light skin with smile lines, bright blue-grey eyes of natural size, small pearl earrings, a warm cheeky smile. Outfit: turquoise running jacket, black leggings, pink running trainers.
+Character: Nuria, a retired Spanish woman of 65 who loves triathlons, slim and athletic, short white pixie-cut hair, light skin with smile lines, bright blue-grey eyes of natural size, small pearl earrings, a warm cheeky smile. Outfit: turquoise sports jacket, black leggings, pink trainers. (In pool scenes she wears a plain turquoise swimsuit and a white swim cap.)
 
 Layout, 16:9, plain warm cream background, no scenery: a large head-and-shoulders portrait on the left; in the middle full body front, three-quarter and back views; on the right three small head close-ups (cheeky smile, encouraging shout, proud). Same face, hair, clothes and colours in every view.
 
@@ -77,32 +77,32 @@ Scene: New Year's Day morning on the small balcony of Elena's Madrid flat, winte
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
-### 7 · scene-02 · Buying running shoes
+### 7 · scene-02 · At the sports shop
 📎 sheet-elena-ep11 + sheet-dependiente
 ```
 Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). the shop assistant exactly as in his attached character sheet (early 20s, curly light-brown hair, light freckled skin, plain green polo shirt with no logo, black trousers). Elena wears her everyday winter outfit (ivory ribbed sweater, navy trousers, white trainers). A camel wool coat open over it. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: a bright Madrid sports shop with walls of trainers (no logos, no writing). Elena sits on a bench trying on a pair of bright-blue running trainers, smiling in surprise at how comfortable they are; the young shop assistant kneels beside her holding the empty shoe box, smiling.
+Scene: a bright Madrid sports shop, shelves of plain swimming gear and towels (no logos, no writing). The young shop assistant holds up a plain navy swimsuit; swimming goggles and a navy swim cap lie on the counter. Elena smiles, excited and a little nervous.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
-### 8 · scene-03 · First morning at the running club
+### 8 · scene-03 · First morning at the pool
 📎 sheet-elena-ep11 + sheet-ruben + sheet-nuria
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Rubén exactly as in his attached character sheet (about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, red running jacket, black running tights with black shorts, a silver whistle on a cord). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings, turquoise running jacket, black leggings, pink trainers). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Rubén exactly as in his attached character sheet (about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, red zip-up sports jacket, black sports shorts, a silver whistle on a cord). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings). Elena wears her swim outfit (plain navy swimsuit, navy swim cap, goggles pushed up on her forehead), face clearly visible. Nuria wears a plain turquoise swimsuit and a white swim cap. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: Retiro Park, Madrid, a cold, clear winter morning at eight, frosty grass, bare trees, breath visible in the air. Rubén the coach greets Elena with a big wave; Nuria smiles at her warmly. A small group of anonymous runners stretches softly out of focus behind them.
+Scene: a municipal indoor swimming pool in Madrid at seven in the morning, dark winter sky through the big windows, blue water, lane ropes. Rubén the coach stands at the poolside with his whistle, welcoming Elena with a big wave; Nuria smiles at her warmly. A few anonymous swimmers softly out of focus.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
-### 9 · scene-04 · The first run
+### 9 · scene-04 · The first swim
 📎 sheet-elena-ep11 + sheet-nuria
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings, turquoise running jacket, black leggings, pink trainers). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings). Elena wears her swim outfit (plain navy swimsuit, navy swim cap, goggles pushed up on her forehead), face clearly visible. Nuria wears a plain turquoise swimsuit and a white swim cap. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: the path around the big lake in Retiro Park, with the stone colonnade monument and rowing boats in the distance. Elena runs, red-faced and out of breath, hand on her side. Nuria runs past her easily with a cheeky grin, light and fast.
+Scene: inside the indoor pool. Elena clings to the lane rope, splashing, out of breath, a comic panicked face; in the next lane Nuria swims past smoothly and easily, with a cheeky grin, light and fast.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
@@ -112,7 +112,7 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ```
 Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears her everyday winter outfit (ivory ribbed sweater, navy trousers, white trainers). Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: the narrow stairwell of Elena's old Madrid building, morning. Elena goes down the stairs very slowly, gripping the handrail, grimacing comically with sore legs, her phone in her other hand (blank screen).
+Scene: the narrow stairwell of Elena's old Madrid building, morning. Elena goes down the stairs very slowly, gripping the handrail, grimacing comically with sore muscles, her phone in her other hand (blank screen).
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
@@ -130,9 +130,9 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ### 12 · scene-07 · A rainy morning: 'qué pereza'
 📎 sheet-elena-ep11
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears cosy grey pyjamas; her running clothes lie ready on a chair. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears cosy grey pyjamas; her sports bag with goggles waits by the door. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: Elena's Madrid bedroom on a dark, rainy winter morning. She sits up in bed wrapped in the duvet, looking at the rain on the window with a comic 'I can't be bothered' face. Her bright-blue running trainers wait by the door.
+Scene: Elena's Madrid bedroom on a dark, rainy winter morning. She sits up in bed wrapped in the duvet, looking at the rain on the window with a comic 'I can't be bothered' face. Her bright-blue trainers and sports bag wait by the door.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
@@ -140,29 +140,29 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ### 13 · scene-08 · Coffee with Nuria
 📎 sheet-elena-ep11 + sheet-nuria
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings, turquoise running jacket, black leggings, pink trainers). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings). Elena wears her training outfit (ivory sports top, light navy sports jacket, navy leggings, bright-blue trainers). Nuria wears her turquoise sports jacket, black leggings and pink trainers. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: a small green kiosk café in Retiro Park after training, morning sun through bare trees. Elena and Nuria sit at a little metal table with two cups of coffee, Nuria telling a story with lively hands, Elena listening and smiling.
+Scene: the small bar of a Madrid sports centre after training, big windows. Elena and Nuria sit at a little table with two cups of coffee; Nuria hands Elena a small bike key and points outside, where an old red road bike leans against the window. Elena laughs, grateful.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
-### 14 · scene-09 · Race morning
+### 14 · scene-09 · Race morning at the lake
 📎 sheet-elena-ep11 + sheet-ruben
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Rubén exactly as in his attached character sheet (about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, red running jacket, black running tights with black shorts, a silver whistle on a cord). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). A plain white race bib with no number pinned to her jacket. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Rubén exactly as in his attached character sheet (about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, red zip-up sports jacket, black sports shorts, a silver whistle on a cord). Elena wears a black wetsuit with no logos and a navy swim cap, goggles on her forehead, face clearly visible. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: the start area of a popular race in a sunny Madrid street, hundreds of anonymous runners softly out of focus, coloured balloons. Rubén gives Elena a thumbs up and last advice; Elena smiles nervously, adjusting her blank bib.
+Scene: the lake in the Casa de Campo, Madrid, on a sunny spring morning, green trees, the Madrid skyline far away, hundreds of anonymous competitors in wetsuits softly out of focus by the water. Rubén gives Elena a thumbs up and last advice; Elena smiles nervously, looking at the water.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
-### 15 · scene-10 · Kilometre three
+### 15 · scene-10 · The run: 'no te rindas'
 📎 sheet-elena-ep11 + sheet-nuria
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings, turquoise running jacket, black leggings, pink trainers). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). A plain white race bib with no number. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings). Elena wears her race outfit (plain navy sleeveless triathlon suit, plain white race bib with no number, bright-blue trainers). Nuria wears her turquoise sports jacket, black leggings and pink trainers. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: a tree-lined Madrid avenue during the race, sunny, spectators cheering softly out of focus. Elena is exhausted, about to stop; Nuria runs beside her, takes her hand and shouts encouragement with a big determined smile.
+Scene: a running path in the green Casa de Campo park on a sunny spring day, bikes parked far behind, spectators cheering softly out of focus. Elena is exhausted, about to stop; Nuria runs beside her, takes her hand and shouts encouragement with a big determined smile.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
@@ -170,7 +170,7 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ### 16 · scene-11 · The finish line
 📎 sheet-elena-ep11
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). A plain white race bib with no number. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears her race outfit (plain navy sleeveless triathlon suit, plain white race bib with no number, bright-blue trainers). Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
 Scene: Elena crosses a plain inflatable finish arch with no writing, arms raised high, tears of joy and a huge smile, confetti in the air, anonymous spectators cheering softly out of focus. A small round gold medal on a ribbon around her neck.
 
@@ -180,7 +180,7 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ### 17 · scene-12 · Chocolate con churros
 📎 sheet-elena-ep11 + sheet-ruben + sheet-nuria
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Rubén exactly as in his attached character sheet (about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, red running jacket, black running tights with black shorts, a silver whistle on a cord). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings, turquoise running jacket, black leggings, pink trainers). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). Her medal around her neck. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Rubén exactly as in his attached character sheet (about 40, tall and athletic, short black hair greying at the temples, short neat beard, warm tan skin, red zip-up sports jacket, black sports shorts, a silver whistle on a cord). Nuria exactly as in her attached character sheet (65, slim and athletic, short white pixie-cut hair, light skin with smile lines, blue-grey eyes, small pearl earrings). Elena wears her training outfit (ivory sports top, light navy sports jacket, navy leggings, bright-blue trainers). Nuria wears her turquoise sports jacket, black leggings and pink trainers. Elena's medal around her neck. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
 Scene: a traditional Madrid chocolate café with dark wood, mirrors and marble tables, warm light. Elena, Nuria and Rubén laugh together around a table with cups of thick hot chocolate and a plate of churros; Elena holds up a churro, joking.
 
@@ -190,9 +190,9 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ### 18 · thumb-art
 📎 sheet-elena-ep11
 ```
-Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears her running outfit (ivory sports top, light navy running jacket, navy leggings, bright-blue trainers). A small round gold medal on a ribbon around her neck. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears her race outfit (plain navy sleeveless triathlon suit, plain white race bib with no number, bright-blue trainers). A small round gold medal on a ribbon around her neck. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-YouTube thumbnail art: Elena on the RIGHT, face large and close to the camera, an overjoyed, proud smile, holding up her medal towards the viewer. Behind her, softly out of focus, Retiro Park in winter sunshine with other runners. Leave the left half calm and empty for a title added later.
+YouTube thumbnail art: Elena on the RIGHT, face large and close to the camera, an overjoyed, proud smile, holding up her medal towards the viewer. Behind her, softly out of focus, the lake in the Casa de Campo in spring sunshine, with swimmers in the water and road bikes on a rack. Leave the left half calm and empty for a title added later.
 
 No text, letters, numbers, logos, watermarks, panels or grids in the image.
 ```

@@ -33,67 +33,67 @@
  },
  "F005": {
   "voice": "es",
-  "text": "Pero este año va a ser diferente: voy a ponerme en forma y a correr una carrera de cinco kilómetros."
+  "text": "Pero este año va a ser diferente: voy a hacer mi primer triatlón. ¡Nadar, montar en bici y correr!"
  },
  "M015": {
   "voice": "en",
-  "text": "But this year is going to be different: I'm going to get fit and run a five-kilometre race."
+  "text": "But this year is going to be different: I'm going to do my first triathlon. Swimming, cycling and running!"
  },
  "F006": {
   "voice": "es",
-  "text": "Primero necesito unas zapatillas de correr, así que voy a una tienda de deportes."
+  "text": "Es un triatlón corto: cuatrocientos metros nadando, diez kilómetros en bici y dos kilómetros y medio corriendo."
  },
  "M016": {
   "voice": "en",
-  "text": "First I need some running shoes, so I go to a sports shop."
+  "text": "It's a short triathlon: four hundred metres swimming, ten kilometres by bike and two and a half kilometres running."
  },
  "F007": {
   "voice": "es",
-  "text": "Un dependiente joven me pregunta: «¿Qué número usa?»."
+  "text": "Primero voy a una tienda de deportes, porque necesito unas gafas de natación y un gorro."
  },
  "M017": {
   "voice": "en",
-  "text": "A young shop assistant asks me: \"What size do you take?\""
+  "text": "First I go to a sports shop, because I need some swimming goggles and a swim cap."
  },
  "F008": {
   "voice": "es",
-  "text": "«Uso el treinta y ocho», le contesto."
+  "text": "Un dependiente joven me enseña un bañador y me pregunta: «¿Qué talla usa?»."
  },
  "M018": {
   "voice": "en",
-  "text": "\"I take a thirty-eight,\" I answer."
+  "text": "A young shop assistant shows me a swimsuit and asks me: \"What size do you take?\""
  },
  "F009": {
   "voice": "es",
-  "text": "Me pruebo unas zapatillas azules y camino por la tienda. ¡Qué cómodas!"
+  "text": "«Uso la treinta y ocho», le contesto, y me lo pruebo. ¡Me queda perfecto!"
  },
  "M019": {
   "voice": "en",
-  "text": "I try on some blue trainers and walk around the shop. They're so comfortable!"
+  "text": "\"I take a thirty-eight,\" I answer, and I try it on. It fits perfectly!"
  },
  "F010": {
   "voice": "es",
-  "text": "Cuestan setenta euros. Es caro, pero pienso: «Es una inversión en mi salud»."
+  "text": "Pago cincuenta euros por todo y pienso: «Es una inversión en mi salud»."
  },
  "M020": {
   "voice": "en",
-  "text": "They cost seventy euros. It's expensive, but I think: \"It's an investment in my health.\""
+  "text": "I pay fifty euros for everything and think: \"It's an investment in my health.\""
  },
  "F011": {
   "voice": "es",
-  "text": "En internet encuentro un club de corredores que entrena en el parque del Retiro."
+  "text": "En internet encuentro un club de triatlón que entrena en la piscina de mi barrio."
  },
  "M021": {
   "voice": "en",
-  "text": "Online I find a running club that trains in Retiro Park."
+  "text": "Online I find a triathlon club that trains at the swimming pool in my neighbourhood."
  },
  "F012": {
   "voice": "es",
-  "text": "El martes, a las ocho de la mañana, llego al parque. ¡Hace muchísimo frío!"
+  "text": "El lunes, a las siete de la mañana, llego a la piscina. ¡Fuera hace muchísimo frío!"
  },
  "M022": {
   "voice": "en",
-  "text": "On Tuesday, at eight in the morning, I arrive at the park. It's freezing!"
+  "text": "On Monday, at seven in the morning, I arrive at the pool. Outside it's freezing!"
  },
  "F013": {
   "voice": "es",
@@ -105,11 +105,11 @@
  },
  "F014": {
   "voice": "es",
-  "text": "Hay unas quince personas en el grupo. La mayoría lleva años corriendo."
+  "text": "Nos explica el plan: los lunes nadamos, los miércoles montamos en bici y los sábados corremos."
  },
  "M024": {
   "voice": "en",
-  "text": "There are about fifteen people in the group. Most of them have been running for years."
+  "text": "He explains the plan: on Mondays we swim, on Wednesdays we cycle and on Saturdays we run."
  },
  "F015": {
   "voice": "es",
@@ -121,27 +121,27 @@
  },
  "F016": {
   "voice": "es",
-  "text": "Primero calentamos: movemos los brazos, las piernas y el cuello."
+  "text": "Primero calentamos fuera del agua: movemos los brazos, las piernas y el cuello."
  },
  "M026": {
   "voice": "en",
-  "text": "First we warm up: we move our arms, our legs and our neck."
+  "text": "First we warm up out of the water: we move our arms, our legs and our neck."
  },
  "F017": {
   "voice": "es",
-  "text": "Después empezamos a correr alrededor del lago."
+  "text": "Después nos metemos en el agua. ¡Está fría!"
  },
  "M027": {
   "voice": "en",
-  "text": "Then we start running around the lake."
+  "text": "Then we get into the water. It's cold!"
  },
  "F018": {
   "voice": "es",
-  "text": "A los cinco minutos, no puedo respirar y me duelen las piernas."
+  "text": "Después de dos largos, no puedo respirar y trago mucha agua."
  },
  "M028": {
   "voice": "en",
-  "text": "After five minutes, I can't breathe and my legs hurt."
+  "text": "After two lengths, I can't breathe and I swallow lots of water."
  },
  "F019": {
   "voice": "es",
@@ -153,11 +153,11 @@
  },
  "F020": {
   "voice": "es",
-  "text": "Rubén me dice: «Tranquila, Elena. Hoy camina un minuto y corre un minuto»."
+  "text": "Rubén me dice: «Tranquila, Elena. Hoy nada un largo y descansa un minuto»."
  },
  "M030": {
   "voice": "en",
-  "text": "Rubén tells me: \"Easy, Elena. Today, walk for one minute and run for one minute.\""
+  "text": "Rubén tells me: \"Easy, Elena. Today, swim one length and rest for one minute.\""
  },
  "F021": {
   "voice": "es",
@@ -217,19 +217,19 @@
  },
  "F028": {
   "voice": "es",
-  "text": "«Y es importante que beba mucha agua y que estire después de correr.»"
+  "text": "«Y es importante que beba mucha agua y que estire después de entrenar.»"
  },
  "M038": {
   "voice": "en",
-  "text": "\"And it's important that you drink lots of water and that you stretch after running.\""
+  "text": "\"And it's important that you drink lots of water and that you stretch after training.\""
  },
  "F029": {
   "voice": "es",
-  "text": "«¿Puedo correr mañana?», le pregunto. «Mejor descanse un día», me dice."
+  "text": "«¿Puedo entrenar mañana?», le pregunto. «Mejor descanse un día», me dice."
  },
  "M039": {
   "voice": "en",
-  "text": "\"Can I run tomorrow?\" I ask her. \"Better rest for a day,\" she says."
+  "text": "\"Can I train tomorrow?\" I ask her. \"Better rest for a day,\" she says."
  },
  "F030": {
   "voice": "es",
@@ -241,11 +241,11 @@
  },
  "F031": {
   "voice": "es",
-  "text": "Desde ese día, entreno tres veces por semana: martes, jueves y sábado."
+  "text": "Desde ese día, entreno tres veces por semana: nado, monto en bici y corro."
  },
  "M041": {
   "voice": "en",
-  "text": "From that day on, I train three times a week: Tuesday, Thursday and Saturday."
+  "text": "From that day on, I train three times a week: I swim, I cycle and I run."
  },
  "F032": {
   "voice": "es",
@@ -265,11 +265,11 @@
  },
  "F034": {
   "voice": "es",
-  "text": "Sin embargo, me pongo las zapatillas y salgo, aunque llueva."
+  "text": "Sin embargo, me levanto, cojo mi bolsa de deporte y salgo, aunque llueva."
  },
  "M044": {
   "voice": "en",
-  "text": "However, I put on my trainers and go out, even if it's raining."
+  "text": "However, I get up, grab my sports bag and go out, even if it's raining."
  },
  "F035": {
   "voice": "es",
@@ -281,35 +281,35 @@
  },
  "F036": {
   "voice": "es",
-  "text": "Tres semanas después, ¡corro tres kilómetros sin parar!"
+  "text": "Dos meses después, ¡nado cuatrocientos metros sin parar!"
  },
  "M046": {
   "voice": "en",
-  "text": "Three weeks later, I run three kilometres without stopping!"
+  "text": "Two months later, I swim four hundred metres without stopping!"
  },
  "F037": {
   "voice": "es",
-  "text": "Rubén está contento: «Elena, ya estás preparada para la carrera del domingo»."
+  "text": "Yo no tengo bici de carretera, así que Nuria me presta la suya."
  },
  "M047": {
   "voice": "en",
-  "text": "Rubén is happy: \"Elena, you're ready for Sunday's race now.\""
+  "text": "I don't have a road bike, so Nuria lends me hers."
  },
  "F038": {
   "voice": "es",
-  "text": "Después del entrenamiento, Nuria y yo tomamos un café en un quiosco del parque."
+  "text": "Después de entrenar, Nuria y yo tomamos un café en el bar del polideportivo."
  },
  "M048": {
   "voice": "en",
-  "text": "After training, Nuria and I have a coffee at a kiosk in the park."
+  "text": "After training, Nuria and I have a coffee in the sports centre bar."
  },
  "F039": {
   "voice": "es",
-  "text": "Me cuenta que empezó a correr a los sesenta años, cuando se jubiló."
+  "text": "Me cuenta que hizo su primer triatlón a los sesenta años, cuando se jubiló."
  },
  "M049": {
   "voice": "en",
-  "text": "She tells me that she started running at sixty, when she retired."
+  "text": "She tells me that she did her first triathlon at sixty, when she retired."
  },
  "F040": {
   "voice": "es",
@@ -321,27 +321,27 @@
  },
  "F041": {
   "voice": "es",
-  "text": "Por fin llega el domingo de la carrera. Miro el cielo y pienso: «¡Ojalá no llueva!»."
+  "text": "Por fin llega el día del triatlón: un domingo de abril, en el lago de la Casa de Campo."
  },
  "M051": {
   "voice": "en",
-  "text": "At last, race Sunday arrives. I look at the sky and think: \"I hope it doesn't rain!\""
+  "text": "At last the day of the triathlon arrives: a Sunday in April, at the lake in the Casa de Campo."
  },
  "F042": {
   "voice": "es",
-  "text": "En la salida hay cientos de corredores, música y mucho ambiente. Estoy muy nerviosa."
+  "text": "Hay cientos de participantes, música y mucho ambiente. Estoy muy nerviosa."
  },
  "M052": {
   "voice": "en",
-  "text": "At the start there are hundreds of runners, music and a great atmosphere. I'm very nervous."
+  "text": "There are hundreds of competitors, music and a great atmosphere. I'm very nervous."
  },
  "F043": {
   "voice": "es",
-  "text": "Me pongo el dorsal en la camiseta: es el número doscientos doce."
+  "text": "Me pongo el neopreno y el gorro, y miro el lago: «¡Ojalá el agua no esté muy fría!»."
  },
  "M053": {
   "voice": "en",
-  "text": "I pin my race number on my T-shirt: it's number two hundred and twelve."
+  "text": "I put on my wetsuit and swim cap, and look at the lake: \"I hope the water isn't too cold!\""
  },
  "F044": {
   "voice": "es",
@@ -353,27 +353,27 @@
  },
  "F045": {
   "voice": "es",
-  "text": "Suena la señal de salida… ¡y empezamos a correr!"
+  "text": "Suena la señal de salida… ¡y todos saltamos al agua!"
  },
  "M055": {
   "voice": "en",
-  "text": "The starting signal sounds… and we start running!"
+  "text": "The starting signal sounds… and we all jump into the water!"
  },
  "F046": {
   "voice": "es",
-  "text": "Los dos primeros kilómetros van muy bien. Hace sol y la gente nos anima."
+  "text": "Nado tranquila, y después monto en la bici de Nuria. ¡Los diez kilómetros van muy bien!"
  },
  "M056": {
   "voice": "en",
-  "text": "The first two kilometres go very well. It's sunny and people cheer us on."
+  "text": "I swim calmly, and then I get on Nuria's bike. The ten kilometres go really well!"
  },
  "F047": {
   "voice": "es",
-  "text": "Pero en el kilómetro tres empiezo a estar muy cansada."
+  "text": "Pero cuando empiezo a correr, las piernas me pesan muchísimo."
  },
  "M057": {
   "voice": "en",
-  "text": "But at kilometre three I start to get very tired."
+  "text": "But when I start running, my legs feel really heavy."
  },
  "F048": {
   "voice": "es",
@@ -425,11 +425,11 @@
  },
  "F054": {
   "voice": "es",
-  "text": "Mi tiempo: treinta y cuatro minutos. ¡Estoy orgullosísima!"
+  "text": "Mi tiempo: una hora y dos minutos. ¡Estoy orgullosísima!"
  },
  "M064": {
   "voice": "en",
-  "text": "My time: thirty-four minutes. I'm so proud!"
+  "text": "My time: one hour and two minutes. I'm so proud!"
  },
  "F055": {
   "voice": "es",
@@ -465,11 +465,11 @@
  },
  "F059": {
   "voice": "es",
-  "text": "Rubén me pregunta: «¿Y ahora qué? ¿Diez kilómetros?»."
+  "text": "Rubén me pregunta: «¿Y ahora qué? ¿Un triatlón más largo?»."
  },
  "M069": {
   "voice": "en",
-  "text": "Rubén asks me: \"And now what? Ten kilometres?\""
+  "text": "Rubén asks me: \"And now what? A longer triathlon?\""
  },
  "F060": {
   "voice": "es",
@@ -481,7 +481,7 @@
  },
  "M001": {
   "voice": "en",
-  "text": "Welcome! Elena is back, and she has a New Year's resolution for 2027: to get fit and run her first race. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
+  "text": "Welcome! Elena is back, and she has a New Year's resolution for 2027: her first triathlon. Swimming, cycling and running! Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
  },
  "M002": {
   "voice": "en",
@@ -525,7 +525,7 @@
  },
  "Q3": {
   "voice": "es",
-  "text": "¿Tú has hecho algún propósito este año? ¿Crees que lo vas a cumplir?"
+  "text": "¿Te gustaría hacer un triatlón? ¿Qué parte sería más difícil para ti: nadar, montar en bici o correr?"
  },
  "S01": {
   "voice": "es",
@@ -585,91 +585,91 @@
  },
  "V03": {
   "voice": "es",
-  "text": "las zapatillas de correr"
+  "text": "el triatlón"
  },
  "V03e": {
   "voice": "en",
-  "text": "running shoes"
+  "text": "the triathlon"
  },
  "V04": {
   "voice": "es",
-  "text": "¿Qué número usa?"
+  "text": "las gafas de natación"
  },
  "V04e": {
   "voice": "en",
-  "text": "What (shoe) size do you take? (formal)"
+  "text": "swimming goggles"
  },
  "V05": {
   "voice": "es",
-  "text": "el entrenador"
+  "text": "¿Qué talla usa?"
  },
  "V05e": {
   "voice": "en",
-  "text": "the coach, the trainer"
+  "text": "What size do you take? (formal)"
  },
  "V06": {
   "voice": "es",
-  "text": "calentar"
+  "text": "el entrenador"
  },
  "V06e": {
   "voice": "en",
-  "text": "to warm up"
+  "text": "the coach, the trainer"
  },
  "V07": {
   "voice": "es",
-  "text": "sin parar"
+  "text": "el largo"
  },
  "V07e": {
   "voice": "en",
-  "text": "without stopping"
+  "text": "the length (of a pool)"
  },
  "V08": {
   "voice": "es",
-  "text": "las agujetas"
+  "text": "sin parar"
  },
  "V08e": {
   "voice": "en",
-  "text": "sore, stiff muscles"
+  "text": "without stopping"
  },
  "V09": {
   "voice": "es",
-  "text": "la pomada"
+  "text": "las agujetas"
  },
  "V09e": {
   "voice": "en",
-  "text": "the cream, the ointment"
+  "text": "sore, stiff muscles"
  },
  "V10": {
   "voice": "es",
-  "text": "estirar"
+  "text": "la pomada"
  },
  "V10e": {
   "voice": "en",
-  "text": "to stretch"
+  "text": "the cream, the ointment"
  },
  "V11": {
   "voice": "es",
-  "text": "descansar"
+  "text": "estirar"
  },
  "V11e": {
   "voice": "en",
-  "text": "to rest"
+  "text": "to stretch"
  },
  "V12": {
   "voice": "es",
-  "text": "la carrera"
+  "text": "descansar"
  },
  "V12e": {
   "voice": "en",
-  "text": "the race"
+  "text": "to rest"
  },
  "V13": {
   "voice": "es",
-  "text": "el dorsal"
+  "text": "montar en bici"
  },
  "V13e": {
   "voice": "en",
-  "text": "the race number (bib)"
+  "text": "to ride a bike, to cycle"
  },
  "V14": {
   "voice": "es",
