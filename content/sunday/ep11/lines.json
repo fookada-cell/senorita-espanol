@@ -1,0 +1,698 @@
+{
+ "F001": {
+  "voice": "es",
+  "text": "Hola, soy Elena. Tengo treinta y dos años y vivo en Madrid."
+ },
+ "M011": {
+  "voice": "en",
+  "text": "Hi, I'm Elena. I'm thirty-two and I live in Madrid."
+ },
+ "F002": {
+  "voice": "es",
+  "text": "Es el uno de enero de 2027, y desde mi balcón veo los tejados de la ciudad."
+ },
+ "M012": {
+  "voice": "en",
+  "text": "It's the first of January 2027, and from my balcony I can see the rooftops of the city."
+ },
+ "F003": {
+  "voice": "es",
+  "text": "Todos los años hago propósitos, pero nunca los cumplo."
+ },
+ "M013": {
+  "voice": "en",
+  "text": "Every year I make resolutions, but I never keep them."
+ },
+ "F004": {
+  "voice": "es",
+  "text": "El año pasado me apunté a un gimnasio… y solo fui dos veces."
+ },
+ "M014": {
+  "voice": "en",
+  "text": "Last year I joined a gym… and I only went twice."
+ },
+ "F005": {
+  "voice": "es",
+  "text": "Pero este año va a ser diferente: voy a ponerme en forma y a correr una carrera de cinco kilómetros."
+ },
+ "M015": {
+  "voice": "en",
+  "text": "But this year is going to be different: I'm going to get fit and run a five-kilometre race."
+ },
+ "F006": {
+  "voice": "es",
+  "text": "Primero necesito unas zapatillas de correr, así que voy a una tienda de deportes."
+ },
+ "M016": {
+  "voice": "en",
+  "text": "First I need some running shoes, so I go to a sports shop."
+ },
+ "F007": {
+  "voice": "es",
+  "text": "Un dependiente joven me pregunta: «¿Qué número usa?»."
+ },
+ "M017": {
+  "voice": "en",
+  "text": "A young shop assistant asks me: \"What size do you take?\""
+ },
+ "F008": {
+  "voice": "es",
+  "text": "«Uso el treinta y ocho», le contesto."
+ },
+ "M018": {
+  "voice": "en",
+  "text": "\"I take a thirty-eight,\" I answer."
+ },
+ "F009": {
+  "voice": "es",
+  "text": "Me pruebo unas zapatillas azules y camino por la tienda. ¡Qué cómodas!"
+ },
+ "M019": {
+  "voice": "en",
+  "text": "I try on some blue trainers and walk around the shop. They're so comfortable!"
+ },
+ "F010": {
+  "voice": "es",
+  "text": "Cuestan setenta euros. Es caro, pero pienso: «Es una inversión en mi salud»."
+ },
+ "M020": {
+  "voice": "en",
+  "text": "They cost seventy euros. It's expensive, but I think: \"It's an investment in my health.\""
+ },
+ "F011": {
+  "voice": "es",
+  "text": "En internet encuentro un club de corredores que entrena en el parque del Retiro."
+ },
+ "M021": {
+  "voice": "en",
+  "text": "Online I find a running club that trains in Retiro Park."
+ },
+ "F012": {
+  "voice": "es",
+  "text": "El martes, a las ocho de la mañana, llego al parque. ¡Hace muchísimo frío!"
+ },
+ "M022": {
+  "voice": "en",
+  "text": "On Tuesday, at eight in the morning, I arrive at the park. It's freezing!"
+ },
+ "F013": {
+  "voice": "es",
+  "text": "El entrenador se llama Rubén. Es alto, simpático y tiene mucha energía."
+ },
+ "M023": {
+  "voice": "en",
+  "text": "The coach is called Rubén. He's tall, friendly and full of energy."
+ },
+ "F014": {
+  "voice": "es",
+  "text": "Hay unas quince personas en el grupo. La mayoría lleva años corriendo."
+ },
+ "M024": {
+  "voice": "en",
+  "text": "There are about fifteen people in the group. Most of them have been running for years."
+ },
+ "F015": {
+  "voice": "es",
+  "text": "Una señora de pelo blanco me sonríe: «Hola, soy Nuria. ¿Es tu primer día?»."
+ },
+ "M025": {
+  "voice": "en",
+  "text": "A white-haired lady smiles at me: \"Hi, I'm Nuria. Is it your first day?\""
+ },
+ "F016": {
+  "voice": "es",
+  "text": "Primero calentamos: movemos los brazos, las piernas y el cuello."
+ },
+ "M026": {
+  "voice": "en",
+  "text": "First we warm up: we move our arms, our legs and our neck."
+ },
+ "F017": {
+  "voice": "es",
+  "text": "Después empezamos a correr alrededor del lago."
+ },
+ "M027": {
+  "voice": "en",
+  "text": "Then we start running around the lake."
+ },
+ "F018": {
+  "voice": "es",
+  "text": "A los cinco minutos, no puedo respirar y me duelen las piernas."
+ },
+ "M028": {
+  "voice": "en",
+  "text": "After five minutes, I can't breathe and my legs hurt."
+ },
+ "F019": {
+  "voice": "es",
+  "text": "Nuria tiene sesenta y cinco años y me adelanta sin problema."
+ },
+ "M029": {
+  "voice": "en",
+  "text": "Nuria is sixty-five and she overtakes me with no trouble."
+ },
+ "F020": {
+  "voice": "es",
+  "text": "Rubén me dice: «Tranquila, Elena. Hoy camina un minuto y corre un minuto»."
+ },
+ "M030": {
+  "voice": "en",
+  "text": "Rubén tells me: \"Easy, Elena. Today, walk for one minute and run for one minute.\""
+ },
+ "F021": {
+  "voice": "es",
+  "text": "Al día siguiente me despierto y no puedo moverme."
+ },
+ "M031": {
+  "voice": "en",
+  "text": "The next day I wake up and I can't move."
+ },
+ "F022": {
+  "voice": "es",
+  "text": "Me duele todo: las piernas, la espalda… ¡hasta los brazos!"
+ },
+ "M032": {
+  "voice": "en",
+  "text": "Everything hurts: my legs, my back… even my arms!"
+ },
+ "F023": {
+  "voice": "es",
+  "text": "Bajar las escaleras es una tortura. Tengo agujetas."
+ },
+ "M033": {
+  "voice": "en",
+  "text": "Going down the stairs is torture. My muscles are so sore."
+ },
+ "F024": {
+  "voice": "es",
+  "text": "Le escribo un mensaje a Nuria: «¡Tengo agujetas por todo el cuerpo!»."
+ },
+ "M034": {
+  "voice": "en",
+  "text": "I send Nuria a message: \"I'm aching all over!\""
+ },
+ "F025": {
+  "voice": "es",
+  "text": "Ella me contesta: «Es normal. Ve a la farmacia y pide una pomada»."
+ },
+ "M035": {
+  "voice": "en",
+  "text": "She replies: \"That's normal. Go to the pharmacy and ask for a cream.\""
+ },
+ "F026": {
+  "voice": "es",
+  "text": "En la farmacia de mi calle, la farmacéutica me escucha con paciencia."
+ },
+ "M036": {
+  "voice": "en",
+  "text": "At the pharmacy on my street, the pharmacist listens to me patiently."
+ },
+ "F027": {
+  "voice": "es",
+  "text": "«Póngase esta pomada dos veces al día», me explica."
+ },
+ "M037": {
+  "voice": "en",
+  "text": "\"Put this cream on twice a day,\" she explains."
+ },
+ "F028": {
+  "voice": "es",
+  "text": "«Y es importante que beba mucha agua y que estire después de correr.»"
+ },
+ "M038": {
+  "voice": "en",
+  "text": "\"And it's important that you drink lots of water and that you stretch after running.\""
+ },
+ "F029": {
+  "voice": "es",
+  "text": "«¿Puedo correr mañana?», le pregunto. «Mejor descanse un día», me dice."
+ },
+ "M039": {
+  "voice": "en",
+  "text": "\"Can I run tomorrow?\" I ask her. \"Better rest for a day,\" she says."
+ },
+ "F030": {
+  "voice": "es",
+  "text": "Pago la pomada, nueve euros, y vuelvo a casa más tranquila."
+ },
+ "M040": {
+  "voice": "en",
+  "text": "I pay for the cream, nine euros, and go back home feeling calmer."
+ },
+ "F031": {
+  "voice": "es",
+  "text": "Desde ese día, entreno tres veces por semana: martes, jueves y sábado."
+ },
+ "M041": {
+  "voice": "en",
+  "text": "From that day on, I train three times a week: Tuesday, Thursday and Saturday."
+ },
+ "F032": {
+  "voice": "es",
+  "text": "Algunas mañanas llueve, hace frío y no quiero salir de la cama."
+ },
+ "M042": {
+  "voice": "en",
+  "text": "Some mornings it rains, it's cold and I don't want to get out of bed."
+ },
+ "F033": {
+  "voice": "es",
+  "text": "Miro por la ventana y pienso: «¡Qué pereza!»."
+ },
+ "M043": {
+  "voice": "en",
+  "text": "I look out of the window and think: \"I really can't be bothered!\""
+ },
+ "F034": {
+  "voice": "es",
+  "text": "Sin embargo, me pongo las zapatillas y salgo, aunque llueva."
+ },
+ "M044": {
+  "voice": "en",
+  "text": "However, I put on my trainers and go out, even if it's raining."
+ },
+ "F035": {
+  "voice": "es",
+  "text": "Nuria siempre me dice: «Lo más difícil es salir de casa»."
+ },
+ "M045": {
+  "voice": "en",
+  "text": "Nuria always tells me: \"The hardest part is leaving the house.\""
+ },
+ "F036": {
+  "voice": "es",
+  "text": "Tres semanas después, ¡corro tres kilómetros sin parar!"
+ },
+ "M046": {
+  "voice": "en",
+  "text": "Three weeks later, I run three kilometres without stopping!"
+ },
+ "F037": {
+  "voice": "es",
+  "text": "Rubén está contento: «Elena, ya estás preparada para la carrera del domingo»."
+ },
+ "M047": {
+  "voice": "en",
+  "text": "Rubén is happy: \"Elena, you're ready for Sunday's race now.\""
+ },
+ "F038": {
+  "voice": "es",
+  "text": "Después del entrenamiento, Nuria y yo tomamos un café en un quiosco del parque."
+ },
+ "M048": {
+  "voice": "en",
+  "text": "After training, Nuria and I have a coffee at a kiosk in the park."
+ },
+ "F039": {
+  "voice": "es",
+  "text": "Me cuenta que empezó a correr a los sesenta años, cuando se jubiló."
+ },
+ "M049": {
+  "voice": "en",
+  "text": "She tells me that she started running at sixty, when she retired."
+ },
+ "F040": {
+  "voice": "es",
+  "text": "«Nunca es tarde para empezar», me dice. Y tiene razón."
+ },
+ "M050": {
+  "voice": "en",
+  "text": "\"It's never too late to start,\" she tells me. And she's right."
+ },
+ "F041": {
+  "voice": "es",
+  "text": "Por fin llega el domingo de la carrera. Miro el cielo y pienso: «¡Ojalá no llueva!»."
+ },
+ "M051": {
+  "voice": "en",
+  "text": "At last, race Sunday arrives. I look at the sky and think: \"I hope it doesn't rain!\""
+ },
+ "F042": {
+  "voice": "es",
+  "text": "En la salida hay cientos de corredores, música y mucho ambiente. Estoy muy nerviosa."
+ },
+ "M052": {
+  "voice": "en",
+  "text": "At the start there are hundreds of runners, music and a great atmosphere. I'm very nervous."
+ },
+ "F043": {
+  "voice": "es",
+  "text": "Me pongo el dorsal en la camiseta: es el número doscientos doce."
+ },
+ "M053": {
+  "voice": "en",
+  "text": "I pin my race number on my T-shirt: it's number two hundred and twelve."
+ },
+ "F044": {
+  "voice": "es",
+  "text": "Rubén nos da un último consejo: «Empezad despacio y disfrutad»."
+ },
+ "M054": {
+  "voice": "en",
+  "text": "Rubén gives us one last piece of advice: \"Start slowly and enjoy it.\""
+ },
+ "F045": {
+  "voice": "es",
+  "text": "Suena la señal de salida… ¡y empezamos a correr!"
+ },
+ "M055": {
+  "voice": "en",
+  "text": "The starting signal sounds… and we start running!"
+ },
+ "F046": {
+  "voice": "es",
+  "text": "Los dos primeros kilómetros van muy bien. Hace sol y la gente nos anima."
+ },
+ "M056": {
+  "voice": "en",
+  "text": "The first two kilometres go very well. It's sunny and people cheer us on."
+ },
+ "F047": {
+  "voice": "es",
+  "text": "Pero en el kilómetro tres empiezo a estar muy cansada."
+ },
+ "M057": {
+  "voice": "en",
+  "text": "But at kilometre three I start to get very tired."
+ },
+ "F048": {
+  "voice": "es",
+  "text": "Me duele el costado y pienso: «No puedo más. Voy a parar»."
+ },
+ "M058": {
+  "voice": "en",
+  "text": "I've got a stitch and I think: \"I can't go on. I'm going to stop.\""
+ },
+ "F049": {
+  "voice": "es",
+  "text": "Entonces Nuria corre a mi lado y me coge de la mano."
+ },
+ "M059": {
+  "voice": "en",
+  "text": "Then Nuria runs beside me and takes my hand."
+ },
+ "F050": {
+  "voice": "es",
+  "text": "«¡Venga, Elena, que tú puedes! ¡No te rindas!»"
+ },
+ "M060": {
+  "voice": "en",
+  "text": "\"Come on, Elena, you can do it! Don't give up!\""
+ },
+ "F051": {
+  "voice": "es",
+  "text": "Sigo corriendo, paso a paso, mientras Nuria me habla y me anima."
+ },
+ "M061": {
+  "voice": "en",
+  "text": "I keep running, step by step, while Nuria talks to me and cheers me on."
+ },
+ "F052": {
+  "voice": "es",
+  "text": "Por fin veo la meta. ¡Solo quedan cien metros!"
+ },
+ "M062": {
+  "voice": "en",
+  "text": "At last I see the finish line. Only a hundred metres to go!"
+ },
+ "F053": {
+  "voice": "es",
+  "text": "Cruzo la meta con los brazos en alto y casi lloro de alegría."
+ },
+ "M063": {
+  "voice": "en",
+  "text": "I cross the finish line with my arms in the air and I almost cry with joy."
+ },
+ "F054": {
+  "voice": "es",
+  "text": "Mi tiempo: treinta y cuatro minutos. ¡Estoy orgullosísima!"
+ },
+ "M064": {
+  "voice": "en",
+  "text": "My time: thirty-four minutes. I'm so proud!"
+ },
+ "F055": {
+  "voice": "es",
+  "text": "Una voluntaria me pone una medalla. Es pequeña, pero para mí vale oro."
+ },
+ "M065": {
+  "voice": "en",
+  "text": "A volunteer puts a medal round my neck. It's small, but to me it's worth gold."
+ },
+ "F056": {
+  "voice": "es",
+  "text": "Después, Rubén, Nuria y yo vamos a una chocolatería cerca de Sol."
+ },
+ "M066": {
+  "voice": "en",
+  "text": "Afterwards, Rubén, Nuria and I go to a chocolate café near Sol."
+ },
+ "F057": {
+  "voice": "es",
+  "text": "Pedimos chocolate con churros. ¡Nos lo hemos ganado!"
+ },
+ "M067": {
+  "voice": "en",
+  "text": "We order hot chocolate with churros. We've earned it!"
+ },
+ "F058": {
+  "voice": "es",
+  "text": "Por primera vez en mi vida, he cumplido un propósito de Año Nuevo."
+ },
+ "M068": {
+  "voice": "en",
+  "text": "For the first time in my life, I've kept a New Year's resolution."
+ },
+ "F059": {
+  "voice": "es",
+  "text": "Rubén me pregunta: «¿Y ahora qué? ¿Diez kilómetros?»."
+ },
+ "M069": {
+  "voice": "en",
+  "text": "Rubén asks me: \"And now what? Ten kilometres?\""
+ },
+ "F060": {
+  "voice": "es",
+  "text": "Me río y le contesto: «¿Por qué no? Pero primero… ¡otro churro, por favor!»."
+ },
+ "M070": {
+  "voice": "en",
+  "text": "I laugh and answer: \"Why not? But first… another churro, please!\""
+ },
+ "M001": {
+  "voice": "en",
+  "text": "Welcome! Elena is back, and she has a New Year's resolution for 2027: to get fit and run her first race. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
+ },
+ "M002": {
+  "voice": "en",
+  "text": "Step two. Listen again: each Spanish line is followed by its English translation."
+ },
+ "M003": {
+  "voice": "en",
+  "text": "Step three. Listen one last time, at natural speed and without subtitles. How much can you understand?"
+ },
+ "M004": {
+  "voice": "en",
+  "text": "Here are three questions. Pause the video and answer out loud in Spanish. You will have five seconds after each one."
+ },
+ "M005": {
+  "voice": "en",
+  "text": "Now, sixteen useful words and phrases from the story. Spanish first, then English."
+ },
+ "M006": {
+  "voice": "en",
+  "text": "Now, three expressions you will hear in Spain."
+ },
+ "M008": {
+  "voice": "en",
+  "text": "Thanks for listening. Tell me in the comments, in Spanish: what is your resolution for 2027, and have you kept it?"
+ },
+ "M009": {
+  "voice": "en",
+  "text": "Subscribe, so you do not miss Elena's next story."
+ },
+ "M010": {
+  "voice": "en",
+  "text": "Hasta la próxima, and see you next time!"
+ },
+ "Q1": {
+  "voice": "es",
+  "text": "¿Cuál es el propósito de Elena para 2027?"
+ },
+ "Q2": {
+  "voice": "es",
+  "text": "¿Por qué va Elena a la farmacia, y qué le dice la farmacéutica?"
+ },
+ "Q3": {
+  "voice": "es",
+  "text": "¿Tú has hecho algún propósito este año? ¿Crees que lo vas a cumplir?"
+ },
+ "S01": {
+  "voice": "es",
+  "text": "¡Tengo agujetas!"
+ },
+ "S01e": {
+  "voice": "en",
+  "text": "\"Tengo agujetas\" means \"My muscles are sore\", the stiffness you feel the day after exercise. You hear it all the time in Spain after the gym or a long walk."
+ },
+ "S01x": {
+  "voice": "es",
+  "text": "Le escribo un mensaje a Nuria: «¡Tengo agujetas por todo el cuerpo!»."
+ },
+ "S02": {
+  "voice": "es",
+  "text": "¡Qué pereza!"
+ },
+ "S02e": {
+  "voice": "en",
+  "text": "\"¡Qué pereza!\" means \"I can't be bothered!\" or \"What a drag!\" Spanish people say it about anything they don't feel like doing."
+ },
+ "S02x": {
+  "voice": "es",
+  "text": "Miro por la ventana y pienso: «¡Qué pereza!»."
+ },
+ "S03": {
+  "voice": "es",
+  "text": "¡Venga, que tú puedes!"
+ },
+ "S03e": {
+  "voice": "en",
+  "text": "\"¡Venga, que tú puedes!\" means \"Come on, you can do it!\" You say it to encourage a friend who wants to give up."
+ },
+ "S03x": {
+  "voice": "es",
+  "text": "«¡Venga, Elena, que tú puedes! ¡No te rindas!»"
+ },
+ "F-GB": {
+  "voice": "es",
+  "text": "¡Hasta pronto!"
+ },
+ "V01": {
+  "voice": "es",
+  "text": "ponerse en forma"
+ },
+ "V01e": {
+  "voice": "en",
+  "text": "to get fit"
+ },
+ "V02": {
+  "voice": "es",
+  "text": "apuntarse a"
+ },
+ "V02e": {
+  "voice": "en",
+  "text": "to sign up for, to join"
+ },
+ "V03": {
+  "voice": "es",
+  "text": "las zapatillas de correr"
+ },
+ "V03e": {
+  "voice": "en",
+  "text": "running shoes"
+ },
+ "V04": {
+  "voice": "es",
+  "text": "¿Qué número usa?"
+ },
+ "V04e": {
+  "voice": "en",
+  "text": "What (shoe) size do you take? (formal)"
+ },
+ "V05": {
+  "voice": "es",
+  "text": "el entrenador"
+ },
+ "V05e": {
+  "voice": "en",
+  "text": "the coach, the trainer"
+ },
+ "V06": {
+  "voice": "es",
+  "text": "calentar"
+ },
+ "V06e": {
+  "voice": "en",
+  "text": "to warm up"
+ },
+ "V07": {
+  "voice": "es",
+  "text": "sin parar"
+ },
+ "V07e": {
+  "voice": "en",
+  "text": "without stopping"
+ },
+ "V08": {
+  "voice": "es",
+  "text": "las agujetas"
+ },
+ "V08e": {
+  "voice": "en",
+  "text": "sore, stiff muscles"
+ },
+ "V09": {
+  "voice": "es",
+  "text": "la pomada"
+ },
+ "V09e": {
+  "voice": "en",
+  "text": "the cream, the ointment"
+ },
+ "V10": {
+  "voice": "es",
+  "text": "estirar"
+ },
+ "V10e": {
+  "voice": "en",
+  "text": "to stretch"
+ },
+ "V11": {
+  "voice": "es",
+  "text": "descansar"
+ },
+ "V11e": {
+  "voice": "en",
+  "text": "to rest"
+ },
+ "V12": {
+  "voice": "es",
+  "text": "la carrera"
+ },
+ "V12e": {
+  "voice": "en",
+  "text": "the race"
+ },
+ "V13": {
+  "voice": "es",
+  "text": "el dorsal"
+ },
+ "V13e": {
+  "voice": "en",
+  "text": "the race number (bib)"
+ },
+ "V14": {
+  "voice": "es",
+  "text": "la meta"
+ },
+ "V14e": {
+  "voice": "en",
+  "text": "the finish line"
+ },
+ "V15": {
+  "voice": "es",
+  "text": "rendirse"
+ },
+ "V15e": {
+  "voice": "en",
+  "text": "to give up"
+ },
+ "V16": {
+  "voice": "es",
+  "text": "cumplir un propósito"
+ },
+ "V16e": {
+  "voice": "en",
+  "text": "to keep a resolution"
+ }
+}
