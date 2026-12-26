@@ -1,6 +1,6 @@
 # YouTube publishing schedule by playlist
 
-Taken from the owner's YouTube Studio screenshots on **27 Dec 2026**. Update this file whenever the owner sends new screenshots or uploads something.
+Taken from the owner's YouTube Studio screenshots on **27 Dec 2026** (updated 00:57 the same night). Update this file whenever the owner sends new screenshots or uploads something.
 Channel: Señorita Christina Español. Times are the owner's local dates.
 
 ## Weekly slots
@@ -51,6 +51,7 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Wed 3 Feb | Preterite vs Imperfect · It Fell in the River! | 22:36 (⚠️ an older 7:23 copy may still be scheduled the same day) |
 | Wed 10 Feb | Spanish Subjunctive for Beginners: ¡Que tengas suerte! | 20:56 |
 | Wed 17 Feb | Me alegro de que + Subjunctive · Moving to Seville | 24:43 |
+| Wed 24 Feb | Quizás + Subjunctive · Where's Churro? | 26:00 |
 
 ## 4. Life in Spain: Culture & Practical Spanish (Fridays · Historia lenta)
 | Date | Video | Length | Status |
@@ -71,7 +72,7 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Fri 8 Jan 2027 | La traición del imperio | Premiere |
 
 ## Stock (as of 27 Dec 2026)
-- **Grammar Stories:** stocked to Wed 17 Feb.
+- **Grammar Stories:** stocked to Wed 24 Feb.
 - **Life in Spain:** stocked to Fri 12 Feb (Fri 19 Feb free if one Feb 12 video moves).
 - **Sunday Series:** uploaded to Mon 18 Jan; EP11 ready (24/25 Jan); EP12–EP14 drafted (31 Jan – 15 Feb).
 - **Misterios:** ❌ empty from Tue 12 Jan. **Next priority.**
