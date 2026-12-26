@@ -1,0 +1,698 @@
+{
+ "F001": {
+  "voice": "es",
+  "text": "Hola, soy Mateo. Tengo cuarenta y cinco años y vivo en Madrid."
+ },
+ "M011": {
+  "voice": "en",
+  "text": "Hi, I'm Mateo. I'm forty-five and I live in Madrid."
+ },
+ "F002": {
+  "voice": "es",
+  "text": "Desde que dejé mi trabajo de oficina, pruebo cosas nuevas cada mes."
+ },
+ "M012": {
+  "voice": "en",
+  "text": "Since I left my office job, I've been trying new things every month."
+ },
+ "F003": {
+  "voice": "es",
+  "text": "Este invierno probé algo que nunca había hecho: esquiar."
+ },
+ "M013": {
+  "voice": "en",
+  "text": "This winter I tried something I had never done: skiing."
+ },
+ "F004": {
+  "voice": "es",
+  "text": "Mi amigo Javier me dijo: «Tienes que ir a Sierra Nevada, en Granada. ¡Hay mucha nieve!»."
+ },
+ "M014": {
+  "voice": "en",
+  "text": "My friend Javier told me: \"You have to go to Sierra Nevada, in Granada. There's lots of snow!\""
+ },
+ "F005": {
+  "voice": "es",
+  "text": "Así que reservé un hotel para el último fin de semana de enero. Te cuento cómo fue."
+ },
+ "M015": {
+  "voice": "en",
+  "text": "So I booked a hotel for the last weekend of January. Let me tell you how it went."
+ },
+ "F006": {
+  "voice": "es",
+  "text": "El viernes cogí el tren de Madrid a Granada. El viaje duró unas tres horas y media."
+ },
+ "M016": {
+  "voice": "en",
+  "text": "On Friday I took the train from Madrid to Granada. The journey took about three and a half hours."
+ },
+ "F007": {
+  "voice": "es",
+  "text": "Desde Granada, un autobús subió a la montaña por una carretera con muchas curvas."
+ },
+ "M017": {
+  "voice": "en",
+  "text": "From Granada, a bus went up the mountain on a road with lots of bends."
+ },
+ "F008": {
+  "voice": "es",
+  "text": "Mientras subíamos, la nieve aparecía por todas partes. Todo era blanco y brillante."
+ },
+ "M018": {
+  "voice": "en",
+  "text": "As we went up, snow appeared everywhere. Everything was white and shining."
+ },
+ "F009": {
+  "voice": "es",
+  "text": "Cuando bajé del autobús, el aire estaba helado."
+ },
+ "M019": {
+  "voice": "en",
+  "text": "When I got off the bus, the air was freezing."
+ },
+ "F010": {
+  "voice": "es",
+  "text": "Me puse el gorro y los guantes y dije: «¡Hace un frío que pela!»."
+ },
+ "M020": {
+  "voice": "en",
+  "text": "I put on my hat and gloves and said: \"It's freezing cold!\""
+ },
+ "F011": {
+  "voice": "es",
+  "text": "El sábado por la mañana fui a una tienda de alquiler de esquís."
+ },
+ "M021": {
+  "voice": "en",
+  "text": "On Saturday morning I went to a ski-rental shop."
+ },
+ "F012": {
+  "voice": "es",
+  "text": "Allí trabajaba Paco, un señor muy simpático con bigote. Me preguntó: «¿Qué número calza?»."
+ },
+ "M022": {
+  "voice": "en",
+  "text": "Paco worked there, a very friendly man with a moustache. He asked me: \"What shoe size do you take?\""
+ },
+ "F013": {
+  "voice": "es",
+  "text": "«Un cuarenta y tres», le contesté. Me dio unas botas enormes y muy duras."
+ },
+ "M023": {
+  "voice": "en",
+  "text": "\"A forty-three,\" I answered. He gave me some enormous, very stiff boots."
+ },
+ "F014": {
+  "voice": "es",
+  "text": "«Me aprietan un poco», le dije. «Es normal. Las botas de esquí tienen que ir ajustadas», me explicó."
+ },
+ "M024": {
+  "voice": "en",
+  "text": "\"They're a bit tight,\" I said. \"That's normal. Ski boots have to be tight,\" he explained."
+ },
+ "F015": {
+  "voice": "es",
+  "text": "También me alquiló unos esquís, unos bastones y un casco. Todo costó cuarenta euros por día."
+ },
+ "M025": {
+  "voice": "en",
+  "text": "He also rented me some skis, some poles and a helmet. Everything cost forty euros a day."
+ },
+ "F016": {
+  "voice": "es",
+  "text": "A las diez empezó mi clase de esquí. Mi profesora se llamaba Lucía y era de Granada."
+ },
+ "M026": {
+  "voice": "en",
+  "text": "At ten my ski lesson started. My instructor was called Lucía and she was from Granada."
+ },
+ "F017": {
+  "voice": "es",
+  "text": "En mi grupo había cinco niños de ocho años… y yo."
+ },
+ "M027": {
+  "voice": "en",
+  "text": "In my group there were five eight-year-old children… and me."
+ },
+ "F018": {
+  "voice": "es",
+  "text": "Lucía nos explicó: «Doblad las rodillas y poned los esquís en forma de pizza»."
+ },
+ "M028": {
+  "voice": "en",
+  "text": "Lucía explained to us: \"Bend your knees and put your skis in a pizza shape.\""
+ },
+ "F019": {
+  "voice": "es",
+  "text": "Los niños lo hicieron perfecto a la primera. Yo, no tanto."
+ },
+ "M029": {
+  "voice": "en",
+  "text": "The children did it perfectly the first time. Me, not so much."
+ },
+ "F020": {
+  "voice": "es",
+  "text": "Lucía se rio y me dijo: «Tranquilo, Mateo. Poco a poco»."
+ },
+ "M030": {
+  "voice": "en",
+  "text": "Lucía laughed and said to me: \"Relax, Mateo. Little by little.\""
+ },
+ "F021": {
+  "voice": "es",
+  "text": "Luego bajamos por una pista muy pequeña para principiantes."
+ },
+ "M031": {
+  "voice": "en",
+  "text": "Then we went down a very small slope for beginners."
+ },
+ "F022": {
+  "voice": "es",
+  "text": "Al principio iba despacio y todo iba bien."
+ },
+ "M032": {
+  "voice": "en",
+  "text": "At first I was going slowly and everything was going well."
+ },
+ "F023": {
+  "voice": "es",
+  "text": "Pero de repente, mis esquís se cruzaron y me caí delante de todos."
+ },
+ "M033": {
+  "voice": "en",
+  "text": "But suddenly my skis crossed and I fell in front of everyone."
+ },
+ "F024": {
+  "voice": "es",
+  "text": "Un niño gritó: «¡Vaya tortazo!», y todos se rieron, ¡incluso yo!"
+ },
+ "M034": {
+  "voice": "en",
+  "text": "A child shouted: \"What a wipeout!\", and everyone laughed, even me!"
+ },
+ "F025": {
+  "voice": "es",
+  "text": "Tenía nieve en la cara, en el cuello y dentro de los guantes."
+ },
+ "M035": {
+  "voice": "en",
+  "text": "I had snow on my face, on my neck and inside my gloves."
+ },
+ "F026": {
+  "voice": "es",
+  "text": "Levantarse con los esquís puestos es muy difícil. Lucía me ayudó y me dio un consejo."
+ },
+ "M036": {
+  "voice": "en",
+  "text": "Getting up with your skis on is very difficult. Lucía helped me and gave me some advice."
+ },
+ "F027": {
+  "voice": "es",
+  "text": "«No mires los esquís. Mira hacia delante, adonde quieres ir»."
+ },
+ "M037": {
+  "voice": "en",
+  "text": "\"Don't look at your skis. Look ahead, where you want to go.\""
+ },
+ "F028": {
+  "voice": "es",
+  "text": "Lo intenté otra vez. Mientras bajaba, un niño pasó a mi lado muy rápido."
+ },
+ "M038": {
+  "voice": "en",
+  "text": "I tried again. While I was going down, a child went past me very fast."
+ },
+ "F029": {
+  "voice": "es",
+  "text": "Me caí tres veces más esa mañana, pero cada vez me levantaba más rápido."
+ },
+ "M039": {
+  "voice": "en",
+  "text": "I fell three more times that morning, but each time I got up faster."
+ },
+ "F030": {
+  "voice": "es",
+  "text": "A la una, comimos todos juntos en la cafetería de la estación."
+ },
+ "M040": {
+  "voice": "en",
+  "text": "At one o'clock, we all had lunch together in the resort café."
+ },
+ "F031": {
+  "voice": "es",
+  "text": "Por la tarde practiqué solo, pero en una caída me hice daño en la muñeca."
+ },
+ "M041": {
+  "voice": "en",
+  "text": "In the afternoon I practised alone, but in one fall I hurt my wrist."
+ },
+ "F032": {
+  "voice": "es",
+  "text": "Fui al puesto de socorro, cerca de las pistas. Un enfermero me miró la mano."
+ },
+ "M042": {
+  "voice": "en",
+  "text": "I went to the first-aid post, near the slopes. A nurse looked at my hand."
+ },
+ "F033": {
+  "voice": "es",
+  "text": "«¿Le duele si la muevo así?», me preguntó. «Un poco», le contesté."
+ },
+ "M043": {
+  "voice": "en",
+  "text": "\"Does it hurt if I move it like this?\" he asked me. \"A little,\" I answered."
+ },
+ "F034": {
+  "voice": "es",
+  "text": "«No está rota. Póngase hielo esta noche y mañana estará mejor»."
+ },
+ "M044": {
+  "voice": "en",
+  "text": "\"It isn't broken. Put some ice on it tonight and tomorrow it will be better.\""
+ },
+ "F035": {
+  "voice": "es",
+  "text": "¡Qué alivio! No quería terminar mi aventura el primer día."
+ },
+ "M045": {
+  "voice": "en",
+  "text": "What a relief! I didn't want to end my adventure on the first day."
+ },
+ "F036": {
+  "voice": "es",
+  "text": "Por la noche, en el hotel, me senté junto a la chimenea con un chocolate caliente."
+ },
+ "M046": {
+  "voice": "en",
+  "text": "In the evening, at the hotel, I sat by the fireplace with a hot chocolate."
+ },
+ "F037": {
+  "voice": "es",
+  "text": "Me dolían las piernas, los brazos y la muñeca. ¡Estaba hecho polvo!"
+ },
+ "M047": {
+  "voice": "en",
+  "text": "My legs, my arms and my wrist hurt. I was shattered!"
+ },
+ "F038": {
+  "voice": "es",
+  "text": "Lucía también estaba en el hotel con unos amigos y se acercó a mi mesa."
+ },
+ "M048": {
+  "voice": "en",
+  "text": "Lucía was at the hotel too, with some friends, and she came over to my table."
+ },
+ "F039": {
+  "voice": "es",
+  "text": "«¿Qué tal la muñeca?», me preguntó. «Mejor, gracias. Pero estoy un poco desanimado», le dije."
+ },
+ "M049": {
+  "voice": "en",
+  "text": "\"How's your wrist?\" she asked me. \"Better, thanks. But I'm a bit discouraged,\" I told her."
+ },
+ "F040": {
+  "voice": "es",
+  "text": "«Todo el mundo se cae al principio. Se aprende cayéndose», me contestó con una sonrisa."
+ },
+ "M050": {
+  "voice": "en",
+  "text": "\"Everyone falls at the beginning. You learn by falling,\" she answered with a smile."
+ },
+ "F041": {
+  "voice": "es",
+  "text": "El domingo por la mañana el cielo estaba completamente azul."
+ },
+ "M051": {
+  "voice": "en",
+  "text": "On Sunday morning the sky was completely blue."
+ },
+ "F042": {
+  "voice": "es",
+  "text": "Lucía me dijo: «Hoy vamos a subir en el telesilla. Desde arriba se ve todo»."
+ },
+ "M052": {
+  "voice": "en",
+  "text": "Lucía told me: \"Today we're going to go up on the chairlift. From the top you can see everything.\""
+ },
+ "F043": {
+  "voice": "es",
+  "text": "Me daba un poco de miedo, porque no me gustan las alturas."
+ },
+ "M053": {
+  "voice": "en",
+  "text": "I was a little scared, because I don't like heights."
+ },
+ "F044": {
+  "voice": "es",
+  "text": "Pero mientras subíamos, me olvidé del miedo. ¡Las vistas eran increíbles!"
+ },
+ "M054": {
+  "voice": "en",
+  "text": "But as we went up, I forgot about my fear. The views were incredible!"
+ },
+ "F045": {
+  "voice": "es",
+  "text": "A lo lejos se veían otras montañas y, muy al fondo, el mar Mediterráneo."
+ },
+ "M055": {
+  "voice": "en",
+  "text": "In the distance you could see other mountains and, far away, the Mediterranean Sea."
+ },
+ "F046": {
+  "voice": "es",
+  "text": "Arriba empezaba una pista verde, la más fácil de la estación."
+ },
+ "M056": {
+  "voice": "en",
+  "text": "At the top there was a green run, the easiest one at the resort."
+ },
+ "F047": {
+  "voice": "es",
+  "text": "«Recuerda: rodillas dobladas y mira hacia delante», me dijo Lucía."
+ },
+ "M057": {
+  "voice": "en",
+  "text": "\"Remember: knees bent and look ahead,\" Lucía told me."
+ },
+ "F048": {
+  "voice": "es",
+  "text": "Empecé a bajar despacio, haciendo curvas suaves."
+ },
+ "M058": {
+  "voice": "en",
+  "text": "I started going down slowly, making gentle turns."
+ },
+ "F049": {
+  "voice": "es",
+  "text": "Esta vez no pensaba en caerme. Solo miraba la nieve, el sol y las montañas."
+ },
+ "M059": {
+  "voice": "en",
+  "text": "This time I wasn't thinking about falling. I was just looking at the snow, the sun and the mountains."
+ },
+ "F050": {
+  "voice": "es",
+  "text": "¡Y bajé toda la pista sin caerme ni una vez!"
+ },
+ "M060": {
+  "voice": "en",
+  "text": "And I went down the whole run without falling even once!"
+ },
+ "F051": {
+  "voice": "es",
+  "text": "Abajo, Lucía me esperaba aplaudiendo: «¡Enhorabuena, Mateo! ¡Ya sabes esquiar!»."
+ },
+ "M061": {
+  "voice": "en",
+  "text": "At the bottom, Lucía was waiting for me, clapping: \"Congratulations, Mateo! Now you can ski!\""
+ },
+ "F052": {
+  "voice": "es",
+  "text": "Los niños de mi grupo también estaban allí y gritaron: «¡Bravo, Mateo!»."
+ },
+ "M062": {
+  "voice": "en",
+  "text": "The children from my group were there too, and they shouted: \"Bravo, Mateo!\""
+ },
+ "F053": {
+  "voice": "es",
+  "text": "Me sentía cansado, pero muy orgulloso."
+ },
+ "M063": {
+  "voice": "en",
+  "text": "I felt tired, but very proud."
+ },
+ "F054": {
+  "voice": "es",
+  "text": "Le di las gracias a Lucía y le pregunté: «¿Cuándo puedo probar una pista azul?»."
+ },
+ "M064": {
+  "voice": "en",
+  "text": "I thanked Lucía and asked her: \"When can I try a blue run?\""
+ },
+ "F055": {
+  "voice": "es",
+  "text": "«El año que viene», me contestó riéndose. «¡Pero solo si vuelves!»."
+ },
+ "M065": {
+  "voice": "en",
+  "text": "\"Next year,\" she answered, laughing. \"But only if you come back!\""
+ },
+ "F056": {
+  "voice": "es",
+  "text": "Por la tarde le devolví los esquís a Paco y bajé a Granada en autobús."
+ },
+ "M066": {
+  "voice": "en",
+  "text": "In the afternoon I gave the skis back to Paco and went down to Granada by bus."
+ },
+ "F057": {
+  "voice": "es",
+  "text": "Antes de coger el tren, fui a un bar cerca de la Alhambra."
+ },
+ "M067": {
+  "voice": "en",
+  "text": "Before catching the train, I went to a bar near the Alhambra."
+ },
+ "F058": {
+  "voice": "es",
+  "text": "Pedí una caña y el camarero me puso una tapa gratis. ¡En Granada es una tradición!"
+ },
+ "M068": {
+  "voice": "en",
+  "text": "I ordered a small beer and the waiter gave me a free tapa. In Granada it's a tradition!"
+ },
+ "F059": {
+  "voice": "es",
+  "text": "Mientras comía, miré las fotos del fin de semana: nieve, sol y muchas caídas."
+ },
+ "M069": {
+  "voice": "en",
+  "text": "While I was eating, I looked at the photos from the weekend: snow, sun and lots of falls."
+ },
+ "F060": {
+  "voice": "es",
+  "text": "Fue un fin de semana increíble. Y ya sé cuál es mi próximo plan: ¡volver a Sierra Nevada!"
+ },
+ "M070": {
+  "voice": "en",
+  "text": "It was an incredible weekend. And I already know what my next plan is: to go back to Sierra Nevada!"
+ },
+ "M001": {
+  "voice": "en",
+  "text": "Welcome! Mateo is back, and this time he tries something he has never done: skiing! A snowy weekend in Sierra Nevada, in Granada. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
+ },
+ "M002": {
+  "voice": "en",
+  "text": "Step two. Listen again: each Spanish line is followed by its English translation."
+ },
+ "M003": {
+  "voice": "en",
+  "text": "Step three. Listen one last time, at natural speed and without subtitles. How much can you understand?"
+ },
+ "M004": {
+  "voice": "en",
+  "text": "Here are three questions. Pause the video and answer out loud in Spanish. You will have five seconds after each one."
+ },
+ "M005": {
+  "voice": "en",
+  "text": "Now, sixteen useful words and phrases from the story. Spanish first, then English."
+ },
+ "M006": {
+  "voice": "en",
+  "text": "Now, three expressions you will hear in Spain."
+ },
+ "M008": {
+  "voice": "en",
+  "text": "Thanks for listening. Tell me in the comments: have you ever skied? In winter, do you prefer the beach or the mountains?"
+ },
+ "M009": {
+  "voice": "en",
+  "text": "Subscribe, so you do not miss Mateo's next adventure."
+ },
+ "M010": {
+  "voice": "en",
+  "text": "Hasta la próxima, and see you next time!"
+ },
+ "Q1": {
+  "voice": "es",
+  "text": "¿Por qué fue Mateo a Sierra Nevada?"
+ },
+ "Q2": {
+  "voice": "es",
+  "text": "¿Qué le pasó a Mateo en la muñeca, y qué le dijo el enfermero?"
+ },
+ "Q3": {
+  "voice": "es",
+  "text": "¿Has esquiado alguna vez? En invierno, ¿prefieres la playa o la montaña?"
+ },
+ "S01": {
+  "voice": "es",
+  "text": "¡Hace un frío que pela!"
+ },
+ "S01e": {
+  "voice": "en",
+  "text": "\"Hace un frío que pela\" means \"It's freezing cold\". Literally, it's a cold that peels your skin. You hear it all winter in Spain, in Madrid and in the mountains."
+ },
+ "S01x": {
+  "voice": "es",
+  "text": "Me puse el gorro y los guantes y dije: «¡Hace un frío que pela!»."
+ },
+ "S02": {
+  "voice": "es",
+  "text": "¡Vaya tortazo!"
+ },
+ "S02e": {
+  "voice": "en",
+  "text": "\"Vaya tortazo\" means \"What a wipeout!\". A tortazo is a big slap, or a hard fall. People say it with a laugh when someone falls over."
+ },
+ "S02x": {
+  "voice": "es",
+  "text": "Un niño gritó: «¡Vaya tortazo!», y todos se rieron, ¡incluso yo!"
+ },
+ "S03": {
+  "voice": "es",
+  "text": "¡Estoy hecho polvo!"
+ },
+ "S03e": {
+  "voice": "en",
+  "text": "\"Estoy hecho polvo\" means \"I'm shattered\", completely exhausted. Literally, \"I'm turned into dust\". A woman says \"estoy hecha polvo\"."
+ },
+ "S03x": {
+  "voice": "es",
+  "text": "Me dolían las piernas, los brazos y la muñeca. ¡Estaba hecho polvo!"
+ },
+ "F-GB": {
+  "voice": "es",
+  "text": "¡Hasta pronto!"
+ },
+ "V01": {
+  "voice": "es",
+  "text": "la nieve"
+ },
+ "V01e": {
+  "voice": "en",
+  "text": "snow"
+ },
+ "V02": {
+  "voice": "es",
+  "text": "esquiar"
+ },
+ "V02e": {
+  "voice": "en",
+  "text": "to ski"
+ },
+ "V03": {
+  "voice": "es",
+  "text": "alquilar"
+ },
+ "V03e": {
+  "voice": "en",
+  "text": "to rent"
+ },
+ "V04": {
+  "voice": "es",
+  "text": "¿Qué número calza?"
+ },
+ "V04e": {
+  "voice": "en",
+  "text": "What shoe size do you take? (formal)"
+ },
+ "V05": {
+  "voice": "es",
+  "text": "apretar"
+ },
+ "V05e": {
+  "voice": "en",
+  "text": "to be too tight (shoes, boots)"
+ },
+ "V06": {
+  "voice": "es",
+  "text": "el casco"
+ },
+ "V06e": {
+  "voice": "en",
+  "text": "the helmet"
+ },
+ "V07": {
+  "voice": "es",
+  "text": "los bastones"
+ },
+ "V07e": {
+  "voice": "en",
+  "text": "the ski poles"
+ },
+ "V08": {
+  "voice": "es",
+  "text": "el principiante"
+ },
+ "V08e": {
+  "voice": "en",
+  "text": "the beginner"
+ },
+ "V09": {
+  "voice": "es",
+  "text": "doblar las rodillas"
+ },
+ "V09e": {
+  "voice": "en",
+  "text": "to bend your knees"
+ },
+ "V10": {
+  "voice": "es",
+  "text": "caerse"
+ },
+ "V10e": {
+  "voice": "en",
+  "text": "to fall over"
+ },
+ "V11": {
+  "voice": "es",
+  "text": "hacerse daño"
+ },
+ "V11e": {
+  "voice": "en",
+  "text": "to hurt yourself"
+ },
+ "V12": {
+  "voice": "es",
+  "text": "la muñeca"
+ },
+ "V12e": {
+  "voice": "en",
+  "text": "the wrist"
+ },
+ "V13": {
+  "voice": "es",
+  "text": "el puesto de socorro"
+ },
+ "V13e": {
+  "voice": "en",
+  "text": "the first-aid post"
+ },
+ "V14": {
+  "voice": "es",
+  "text": "el telesilla"
+ },
+ "V14e": {
+  "voice": "en",
+  "text": "the chairlift"
+ },
+ "V15": {
+  "voice": "es",
+  "text": "dar miedo"
+ },
+ "V15e": {
+  "voice": "en",
+  "text": "to scare, to be scary"
+ },
+ "V16": {
+  "voice": "es",
+  "text": "estar orgulloso"
+ },
+ "V16e": {
+  "voice": "en",
+  "text": "to be proud"
+ }
+}

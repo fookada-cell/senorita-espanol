@@ -1,0 +1,698 @@
+{
+ "F001": {
+  "voice": "es",
+  "text": "Hola, soy Marina. Tengo veintisiete años y vivo en Madrid."
+ },
+ "M011": {
+  "voice": "en",
+  "text": "Hi, I'm Marina. I'm twenty-seven and I live in Madrid."
+ },
+ "F002": {
+  "voice": "es",
+  "text": "Un día de enero, mi amiga Laura me llama por teléfono muy contenta."
+ },
+ "M012": {
+  "voice": "en",
+  "text": "One day in January, my friend Laura calls me, very excited."
+ },
+ "F003": {
+  "voice": "es",
+  "text": "«Marina, ¿quieres venir conmigo al Carnaval de Cádiz? Mi prima Rocío vive allí»."
+ },
+ "M013": {
+  "voice": "en",
+  "text": "\"Marina, do you want to come with me to the Cádiz Carnival? My cousin Rocío lives there.\""
+ },
+ "F004": {
+  "voice": "es",
+  "text": "Nunca he estado en Cádiz, pero todo el mundo dice que su carnaval es el más divertido de España."
+ },
+ "M014": {
+  "voice": "en",
+  "text": "I've never been to Cádiz, but everyone says its carnival is the most fun in Spain."
+ },
+ "F005": {
+  "voice": "es",
+  "text": "«¡Claro que sí!», le contesto. «Pero… ¿de qué nos vamos a disfrazar?»."
+ },
+ "M015": {
+  "voice": "en",
+  "text": "\"Of course!\" I answer. \"But… what are we going to dress up as?\""
+ },
+ "F006": {
+  "voice": "es",
+  "text": "Laura tiene una idea: «¡Vamos a disfrazarnos de piratas! Cádiz es una ciudad de mar»."
+ },
+ "M016": {
+  "voice": "en",
+  "text": "Laura has an idea: \"Let's dress up as pirates! Cádiz is a city by the sea.\""
+ },
+ "F007": {
+  "voice": "es",
+  "text": "El sábado vamos a una tienda de telas en el centro de Madrid."
+ },
+ "M017": {
+  "voice": "en",
+  "text": "On Saturday we go to a fabric shop in the centre of Madrid."
+ },
+ "F008": {
+  "voice": "es",
+  "text": "La dependienta nos pregunta: «¿Cuántos metros necesitan?»."
+ },
+ "M018": {
+  "voice": "en",
+  "text": "The shop assistant asks us: \"How many metres do you need?\""
+ },
+ "F009": {
+  "voice": "es",
+  "text": "Compramos tela negra, dos pañuelos rojos y unos botones dorados."
+ },
+ "M019": {
+  "voice": "en",
+  "text": "We buy black fabric, two red headscarves and some gold buttons."
+ },
+ "F010": {
+  "voice": "es",
+  "text": "También compramos dos parches para el ojo. ¡Ya parecemos piratas de verdad!"
+ },
+ "M020": {
+  "voice": "en",
+  "text": "We also buy two eye patches. We already look like real pirates!"
+ },
+ "F011": {
+  "voice": "es",
+  "text": "Por la noche, cosemos los disfraces en mi casa con la máquina de coser de Laura."
+ },
+ "M021": {
+  "voice": "en",
+  "text": "In the evening we sew the costumes at my place with Laura's sewing machine."
+ },
+ "F012": {
+  "voice": "es",
+  "text": "Yo sé cocinar muy bien, pero coser… ¡no tanto!"
+ },
+ "M022": {
+  "voice": "en",
+  "text": "I can cook very well, but sew… not so much!"
+ },
+ "F013": {
+  "voice": "es",
+  "text": "Mi primera chaqueta tiene una manga más larga que la otra."
+ },
+ "M023": {
+  "voice": "en",
+  "text": "My first jacket has one sleeve longer than the other."
+ },
+ "F014": {
+  "voice": "es",
+  "text": "Laura se ríe tanto que llora: «¡Me parto contigo, Marina!»."
+ },
+ "M024": {
+  "voice": "en",
+  "text": "Laura laughs so much that she cries: \"You crack me up, Marina!\""
+ },
+ "F015": {
+  "voice": "es",
+  "text": "A las dos de la mañana, por fin, los disfraces están terminados."
+ },
+ "M025": {
+  "voice": "en",
+  "text": "At two in the morning, at last, the costumes are finished."
+ },
+ "F016": {
+  "voice": "es",
+  "text": "El viernes cogemos el tren a Cádiz. El viaje dura más de cuatro horas."
+ },
+ "M026": {
+  "voice": "en",
+  "text": "On Friday we take the train to Cádiz. The journey takes more than four hours."
+ },
+ "F017": {
+  "voice": "es",
+  "text": "En el tren hay mucha gente disfrazada: payasos, astronautas, ¡y hasta un grupo de flamencas con barba!"
+ },
+ "M027": {
+  "voice": "en",
+  "text": "On the train there are lots of people in costume: clowns, astronauts, and even a group of flamenco dancers with beards!"
+ },
+ "F018": {
+  "voice": "es",
+  "text": "Laura y yo hacemos planes: «Cuando lleguemos, vamos a dejar las maletas en casa de Rocío»."
+ },
+ "M028": {
+  "voice": "en",
+  "text": "Laura and I make plans: \"When we arrive, we're going to leave our suitcases at Rocío's.\""
+ },
+ "F019": {
+  "voice": "es",
+  "text": "«Y si nos perdemos, quedamos delante de la catedral», dice Laura."
+ },
+ "M029": {
+  "voice": "en",
+  "text": "\"And if we get lost, we'll meet in front of the cathedral,\" Laura says."
+ },
+ "F020": {
+  "voice": "es",
+  "text": "Yo pienso: «¿Perdernos? ¡Qué exagerada!»."
+ },
+ "M030": {
+  "voice": "en",
+  "text": "I think: \"Get lost? She's so dramatic!\""
+ },
+ "F021": {
+  "voice": "es",
+  "text": "Cuando llegamos a Cádiz, el cielo está azul y el mar brilla por todas partes."
+ },
+ "M031": {
+  "voice": "en",
+  "text": "When we arrive in Cádiz, the sky is blue and the sea shines everywhere."
+ },
+ "F022": {
+  "voice": "es",
+  "text": "Rocío nos espera en la estación. Es simpatiquísima y habla muy rápido."
+ },
+ "M032": {
+  "voice": "en",
+  "text": "Rocío is waiting for us at the station. She's really lovely and she talks very fast."
+ },
+ "F023": {
+  "voice": "es",
+  "text": "Cuando nos ve con los disfraces, nos dice: «¡Qué arte tenéis, chiquillas!»."
+ },
+ "M033": {
+  "voice": "en",
+  "text": "When she sees us in our costumes, she says: \"You've got such style, girls!\""
+ },
+ "F024": {
+  "voice": "es",
+  "text": "Laura me explica que en Andalucía «tener arte» significa tener gracia y estilo."
+ },
+ "M034": {
+  "voice": "en",
+  "text": "Laura explains that in Andalusia \"tener arte\" means having charm and style."
+ },
+ "F025": {
+  "voice": "es",
+  "text": "Dejamos las maletas en su casa y salimos a la calle."
+ },
+ "M035": {
+  "voice": "en",
+  "text": "We leave our suitcases at her house and go out into the street."
+ },
+ "F026": {
+  "voice": "es",
+  "text": "Las calles están llenas de gente disfrazada, música y risas."
+ },
+ "M036": {
+  "voice": "en",
+  "text": "The streets are full of people in costume, music and laughter."
+ },
+ "F027": {
+  "voice": "es",
+  "text": "En cada plaza, un grupo canta canciones muy graciosas. Se llaman chirigotas."
+ },
+ "M037": {
+  "voice": "en",
+  "text": "In every square, a group sings very funny songs. They're called chirigotas."
+ },
+ "F028": {
+  "voice": "es",
+  "text": "Las chirigotas cantan sobre política, fútbol y la vida de todos los días."
+ },
+ "M038": {
+  "voice": "en",
+  "text": "The chirigotas sing about politics, football and everyday life."
+ },
+ "F029": {
+  "voice": "es",
+  "text": "Yo no entiendo todas las palabras, porque los gaditanos hablan muy rápido."
+ },
+ "M039": {
+  "voice": "en",
+  "text": "I don't understand every word, because people from Cádiz speak very fast."
+ },
+ "F030": {
+  "voice": "es",
+  "text": "Pero Rocío me explica los chistes y me río muchísimo."
+ },
+ "M040": {
+  "voice": "en",
+  "text": "But Rocío explains the jokes to me and I laugh a lot."
+ },
+ "F031": {
+  "voice": "es",
+  "text": "A las tres tenemos hambre y vamos a una freiduría, una tienda de pescado frito."
+ },
+ "M041": {
+  "voice": "en",
+  "text": "At three we're hungry and we go to a freiduría, a fried-fish shop."
+ },
+ "F032": {
+  "voice": "es",
+  "text": "Rocío pide para las tres: «Un cuarto de chocos, uno de boquerones y tortillitas de camarones»."
+ },
+ "M042": {
+  "voice": "en",
+  "text": "Rocío orders for the three of us: \"A quarter of cuttlefish, one of anchovies and shrimp fritters.\""
+ },
+ "F033": {
+  "voice": "es",
+  "text": "El pescado viene en un cucurucho de papel, y comemos de pie en la calle."
+ },
+ "M043": {
+  "voice": "en",
+  "text": "The fish comes in a paper cone, and we eat standing up in the street."
+ },
+ "F034": {
+  "voice": "es",
+  "text": "Las tortillitas de camarones están crujientes y deliciosas."
+ },
+ "M044": {
+  "voice": "en",
+  "text": "The shrimp fritters are crispy and delicious."
+ },
+ "F035": {
+  "voice": "es",
+  "text": "Como soy cocinera, le pregunto al dueño por la receta, pero él solo sonríe: «¡Eso es un secreto!»."
+ },
+ "M045": {
+  "voice": "en",
+  "text": "As I'm a cook, I ask the owner for the recipe, but he just smiles: \"That's a secret!\""
+ },
+ "F036": {
+  "voice": "es",
+  "text": "Por la noche, hay todavía más gente en las calles. ¡Casi no podemos andar!"
+ },
+ "M046": {
+  "voice": "en",
+  "text": "At night there are even more people in the streets. We can hardly walk!"
+ },
+ "F037": {
+  "voice": "es",
+  "text": "Me paro un momento para ver una chirigota y, cuando me doy la vuelta, Laura y Rocío ya no están."
+ },
+ "M047": {
+  "voice": "en",
+  "text": "I stop for a moment to watch a chirigota and, when I turn around, Laura and Rocío are gone."
+ },
+ "F038": {
+  "voice": "es",
+  "text": "Las busco por todas partes, pero solo veo piratas… ¡y ninguno es Laura!"
+ },
+ "M048": {
+  "voice": "en",
+  "text": "I look for them everywhere, but I only see pirates… and none of them is Laura!"
+ },
+ "F039": {
+  "voice": "es",
+  "text": "Intento llamarlas, pero mi móvil no tiene batería."
+ },
+ "M049": {
+  "voice": "en",
+  "text": "I try to call them, but my phone has no battery."
+ },
+ "F040": {
+  "voice": "es",
+  "text": "Estoy sola, en una ciudad que no conozco, disfrazada de pirata. ¡Qué situación!"
+ },
+ "M050": {
+  "voice": "en",
+  "text": "I'm alone, in a city I don't know, dressed as a pirate. What a situation!"
+ },
+ "F041": {
+  "voice": "es",
+  "text": "Entonces veo a una policía local y me acerco a ella."
+ },
+ "M051": {
+  "voice": "en",
+  "text": "Then I see a local police officer and I go up to her."
+ },
+ "F042": {
+  "voice": "es",
+  "text": "«Perdone, ¿me puede ayudar? He perdido a mis amigas y no tengo batería»."
+ },
+ "M052": {
+  "voice": "en",
+  "text": "\"Excuse me, can you help me? I've lost my friends and my battery is dead.\""
+ },
+ "F043": {
+  "voice": "es",
+  "text": "«Tranquila. ¿Tienen un punto de encuentro?», me pregunta."
+ },
+ "M053": {
+  "voice": "en",
+  "text": "\"Don't worry. Do you have a meeting point?\" she asks me."
+ },
+ "F044": {
+  "voice": "es",
+  "text": "¡Claro! Recuerdo las palabras de Laura en el tren: «Si nos perdemos, quedamos delante de la catedral»."
+ },
+ "M054": {
+  "voice": "en",
+  "text": "Of course! I remember Laura's words on the train: \"If we get lost, we'll meet in front of the cathedral.\""
+ },
+ "F045": {
+  "voice": "es",
+  "text": "La policía me explica el camino: «Siga recto por esta calle y gire a la izquierda en la plaza»."
+ },
+ "M055": {
+  "voice": "en",
+  "text": "The officer explains the way: \"Go straight along this street and turn left at the square.\""
+ },
+ "F046": {
+  "voice": "es",
+  "text": "Camino rápido entre la gente hasta la plaza de la Catedral."
+ },
+ "M056": {
+  "voice": "en",
+  "text": "I walk quickly through the crowd to the Cathedral square."
+ },
+ "F047": {
+  "voice": "es",
+  "text": "La catedral es enorme y tiene una cúpula dorada que brilla con las luces de la noche."
+ },
+ "M057": {
+  "voice": "en",
+  "text": "The cathedral is huge and it has a golden dome that shines in the night lights."
+ },
+ "F048": {
+  "voice": "es",
+  "text": "Y allí, delante de la puerta, están Laura y Rocío, muy preocupadas."
+ },
+ "M058": {
+  "voice": "en",
+  "text": "And there, in front of the door, are Laura and Rocío, very worried."
+ },
+ "F049": {
+  "voice": "es",
+  "text": "Laura corre hacia mí y me abraza: «¡Marina! ¡Menos mal que te has acordado del plan!»."
+ },
+ "M059": {
+  "voice": "en",
+  "text": "Laura runs to me and hugs me: \"Marina! Thank goodness you remembered the plan!\""
+ },
+ "F050": {
+  "voice": "es",
+  "text": "«¡Nunca más diré que eres una exagerada!», le contesto, y las tres nos reímos."
+ },
+ "M060": {
+  "voice": "en",
+  "text": "\"I'll never say you're dramatic again!\" I answer, and the three of us laugh."
+ },
+ "F051": {
+  "voice": "es",
+  "text": "Después, cantamos y bailamos con la gente en la plaza hasta muy tarde."
+ },
+ "M061": {
+  "voice": "en",
+  "text": "Afterwards, we sing and dance with the people in the square until very late."
+ },
+ "F052": {
+  "voice": "es",
+  "text": "Una chirigota canta una canción sobre los turistas de Madrid… ¡sobre nosotras!"
+ },
+ "M062": {
+  "voice": "en",
+  "text": "A chirigota sings a song about tourists from Madrid… about us!"
+ },
+ "F053": {
+  "voice": "es",
+  "text": "Todo el mundo se ríe, y nosotras también."
+ },
+ "M063": {
+  "voice": "en",
+  "text": "Everyone laughs, and so do we."
+ },
+ "F054": {
+  "voice": "es",
+  "text": "«¡Qué pasada!», le digo a Rocío. «Nunca he visto una fiesta como esta»."
+ },
+ "M064": {
+  "voice": "en",
+  "text": "\"This is amazing!\" I say to Rocío. \"I've never seen a party like this.\""
+ },
+ "F055": {
+  "voice": "es",
+  "text": "Rocío sonríe: «Esto es Cádiz, chiquilla. Aquí todo se hace con humor»."
+ },
+ "M065": {
+  "voice": "en",
+  "text": "Rocío smiles: \"This is Cádiz, girl. Here everything is done with humour.\""
+ },
+ "F056": {
+  "voice": "es",
+  "text": "El domingo por la tarde, paseamos por la playa de La Caleta antes de volver a Madrid."
+ },
+ "M066": {
+  "voice": "en",
+  "text": "On Sunday afternoon, we walk along La Caleta beach before going back to Madrid."
+ },
+ "F057": {
+  "voice": "es",
+  "text": "El sol se pone sobre el mar y el cielo está naranja y rosa."
+ },
+ "M067": {
+  "voice": "en",
+  "text": "The sun sets over the sea and the sky is orange and pink."
+ },
+ "F058": {
+  "voice": "es",
+  "text": "Estoy cansada, pero muy feliz. He aprendido mucho: sobre Cádiz, sobre el carnaval… y sobre coser."
+ },
+ "M068": {
+  "voice": "en",
+  "text": "I'm tired, but very happy. I've learnt a lot: about Cádiz, about the carnival… and about sewing."
+ },
+ "F059": {
+  "voice": "es",
+  "text": "Le digo a Laura: «El año que viene volvemos, ¿vale? Y esta vez, yo cocino y tú coses»."
+ },
+ "M069": {
+  "voice": "en",
+  "text": "I say to Laura: \"We're coming back next year, OK? And this time, I'll cook and you sew.\""
+ },
+ "F060": {
+  "voice": "es",
+  "text": "Laura se ríe: «¡Vale! Pero esta vez, ¡con el móvil cargado!»."
+ },
+ "M070": {
+  "voice": "en",
+  "text": "Laura laughs: \"OK! But this time, with your phone charged!\""
+ },
+ "M001": {
+  "voice": "en",
+  "text": "Welcome! Marina is back, and this week she goes to the most famous carnival in Spain: the Carnival of Cádiz! Costumes, funny songs and fried fish. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
+ },
+ "M002": {
+  "voice": "en",
+  "text": "Step two. Listen again: each Spanish line is followed by its English translation."
+ },
+ "M003": {
+  "voice": "en",
+  "text": "Step three. Listen one last time, at natural speed and without subtitles. How much can you understand?"
+ },
+ "M004": {
+  "voice": "en",
+  "text": "Here are three questions. Pause the video and answer out loud in Spanish. You will have five seconds after each one."
+ },
+ "M005": {
+  "voice": "en",
+  "text": "Now, sixteen useful words and phrases from the story. Spanish first, then English."
+ },
+ "M006": {
+  "voice": "en",
+  "text": "Now, three expressions you will hear in Spain."
+ },
+ "M008": {
+  "voice": "en",
+  "text": "Thanks for listening. Tell me in the comments: what would you dress up as for carnival?"
+ },
+ "M009": {
+  "voice": "en",
+  "text": "Subscribe, so you do not miss Marina's next story."
+ },
+ "M010": {
+  "voice": "en",
+  "text": "Hasta la próxima, and see you next time!"
+ },
+ "Q1": {
+  "voice": "es",
+  "text": "¿Quién invita a Marina al Carnaval de Cádiz, y de qué se disfrazan?"
+ },
+ "Q2": {
+  "voice": "es",
+  "text": "¿Qué hace Marina cuando se pierde?"
+ },
+ "Q3": {
+  "voice": "es",
+  "text": "¿Te gustaría ir al Carnaval de Cádiz? ¿De qué te disfrazarías?"
+ },
+ "S01": {
+  "voice": "es",
+  "text": "¡Qué arte!"
+ },
+ "S01e": {
+  "voice": "en",
+  "text": "\"Qué arte\" is very Andalusian. \"Tener arte\" means having charm, style and grace. You say it to someone who dances, dresses or talks with style."
+ },
+ "S01x": {
+  "voice": "es",
+  "text": "Cuando nos ve con los disfraces, nos dice: «¡Qué arte tenéis, chiquillas!»."
+ },
+ "S02": {
+  "voice": "es",
+  "text": "¡Me parto!"
+ },
+ "S02e": {
+  "voice": "en",
+  "text": "\"Me parto\", or \"me parto de risa\", means \"I'm cracking up\": I'm laughing so much. \"Me parto contigo\" means \"you crack me up\"."
+ },
+ "S02x": {
+  "voice": "es",
+  "text": "Laura se ríe tanto que llora: «¡Me parto contigo, Marina!»."
+ },
+ "S03": {
+  "voice": "es",
+  "text": "¡Qué pasada!"
+ },
+ "S03e": {
+  "voice": "en",
+  "text": "\"Qué pasada\" means \"How amazing!\" or \"This is incredible!\". You hear it all the time in Spain, especially from young people."
+ },
+ "S03x": {
+  "voice": "es",
+  "text": "«¡Qué pasada!», le digo a Rocío. «Nunca he visto una fiesta como esta»."
+ },
+ "F-GB": {
+  "voice": "es",
+  "text": "¡Hasta pronto!"
+ },
+ "V01": {
+  "voice": "es",
+  "text": "el carnaval"
+ },
+ "V01e": {
+  "voice": "en",
+  "text": "the carnival"
+ },
+ "V02": {
+  "voice": "es",
+  "text": "disfrazarse de"
+ },
+ "V02e": {
+  "voice": "en",
+  "text": "to dress up as"
+ },
+ "V03": {
+  "voice": "es",
+  "text": "el disfraz"
+ },
+ "V03e": {
+  "voice": "en",
+  "text": "the costume"
+ },
+ "V04": {
+  "voice": "es",
+  "text": "la tela"
+ },
+ "V04e": {
+  "voice": "en",
+  "text": "the fabric"
+ },
+ "V05": {
+  "voice": "es",
+  "text": "coser"
+ },
+ "V05e": {
+  "voice": "en",
+  "text": "to sew"
+ },
+ "V06": {
+  "voice": "es",
+  "text": "la manga"
+ },
+ "V06e": {
+  "voice": "en",
+  "text": "the sleeve"
+ },
+ "V07": {
+  "voice": "es",
+  "text": "el pañuelo"
+ },
+ "V07e": {
+  "voice": "en",
+  "text": "the headscarf, the scarf"
+ },
+ "V08": {
+  "voice": "es",
+  "text": "la chirigota"
+ },
+ "V08e": {
+  "voice": "en",
+  "text": "a funny singing group at the Cádiz Carnival"
+ },
+ "V09": {
+  "voice": "es",
+  "text": "gracioso"
+ },
+ "V09e": {
+  "voice": "en",
+  "text": "funny"
+ },
+ "V10": {
+  "voice": "es",
+  "text": "el chiste"
+ },
+ "V10e": {
+  "voice": "en",
+  "text": "the joke"
+ },
+ "V11": {
+  "voice": "es",
+  "text": "la freiduría"
+ },
+ "V11e": {
+  "voice": "en",
+  "text": "a fried-fish shop"
+ },
+ "V12": {
+  "voice": "es",
+  "text": "crujiente"
+ },
+ "V12e": {
+  "voice": "en",
+  "text": "crispy"
+ },
+ "V13": {
+  "voice": "es",
+  "text": "perderse"
+ },
+ "V13e": {
+  "voice": "en",
+  "text": "to get lost"
+ },
+ "V14": {
+  "voice": "es",
+  "text": "quedar"
+ },
+ "V14e": {
+  "voice": "en",
+  "text": "to arrange to meet"
+ },
+ "V15": {
+  "voice": "es",
+  "text": "el punto de encuentro"
+ },
+ "V15e": {
+  "voice": "en",
+  "text": "the meeting point"
+ },
+ "V16": {
+  "voice": "es",
+  "text": "la batería"
+ },
+ "V16e": {
+  "voice": "en",
+  "text": "the (phone) battery"
+ }
+}

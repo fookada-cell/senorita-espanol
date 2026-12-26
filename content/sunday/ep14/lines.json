@@ -1,0 +1,698 @@
+{
+ "F001": {
+  "voice": "es",
+  "text": "Hola, soy Elena. Tengo treinta y dos años y vivo en Madrid."
+ },
+ "M011": {
+  "voice": "en",
+  "text": "Hi, I'm Elena. I'm thirty-two and I live in Madrid."
+ },
+ "F002": {
+  "voice": "es",
+  "text": "Desde enero entreno para mi primer triatlón con un club de mi barrio."
+ },
+ "M012": {
+  "voice": "en",
+  "text": "Since January I've been training for my first triathlon with a club in my neighbourhood."
+ },
+ "F003": {
+  "voice": "es",
+  "text": "Mi entrenador se llama Rubén. Es simpático, paciente… y muy guapo."
+ },
+ "M013": {
+  "voice": "en",
+  "text": "My coach is called Rubén. He's friendly, patient… and very handsome."
+ },
+ "F004": {
+  "voice": "es",
+  "text": "Un sábado de febrero, después de correr, Rubén se acerca un poco nervioso."
+ },
+ "M014": {
+  "voice": "en",
+  "text": "One Saturday in February, after running, Rubén comes over to me, a little nervous."
+ },
+ "F005": {
+  "voice": "es",
+  "text": "«Elena, ¿te apetece cenar conmigo el domingo que viene? Es San Valentín»."
+ },
+ "M015": {
+  "voice": "en",
+  "text": "\"Elena, would you like to have dinner with me next Sunday? It's Valentine's Day.\""
+ },
+ "F006": {
+  "voice": "es",
+  "text": "Me pongo roja como un tomate y le digo que sí."
+ },
+ "M016": {
+  "voice": "en",
+  "text": "I go as red as a tomato and say yes."
+ },
+ "F007": {
+  "voice": "es",
+  "text": "Nuria, mi amiga del club, lo ha visto todo y me guiña un ojo."
+ },
+ "M017": {
+  "voice": "en",
+  "text": "Nuria, my friend from the club, has seen everything and winks at me."
+ },
+ "F008": {
+  "voice": "es",
+  "text": "«¡Por fin! Rubén lleva semanas mirándote», me dice riéndose."
+ },
+ "M018": {
+  "voice": "en",
+  "text": "\"At last! Rubén has been looking at you for weeks,\" she says, laughing."
+ },
+ "F009": {
+  "voice": "es",
+  "text": "«¿De verdad? Pues yo no me había dado cuenta», le contesto."
+ },
+ "M019": {
+  "voice": "en",
+  "text": "\"Really? Well, I hadn't noticed,\" I answer."
+ },
+ "F010": {
+  "voice": "es",
+  "text": "«Claro, tú solo mirabas el agua de la piscina», me dice Nuria."
+ },
+ "M020": {
+  "voice": "en",
+  "text": "\"Of course, you only looked at the water in the pool,\" Nuria tells me."
+ },
+ "F011": {
+  "voice": "es",
+  "text": "El miércoles, Nuria me acompaña a una tienda de ropa, porque no sé qué ponerme."
+ },
+ "M021": {
+  "voice": "en",
+  "text": "On Wednesday, Nuria comes with me to a clothes shop, because I don't know what to wear."
+ },
+ "F012": {
+  "voice": "es",
+  "text": "Me pruebo un vestido rojo, pero no me siento yo misma."
+ },
+ "M022": {
+  "voice": "en",
+  "text": "I try on a red dress, but I don't feel like myself."
+ },
+ "F013": {
+  "voice": "es",
+  "text": "Luego me pruebo una blusa verde y unos pantalones negros. ¡Me encantan!"
+ },
+ "M023": {
+  "voice": "en",
+  "text": "Then I try on a green blouse and some black trousers. I love them!"
+ },
+ "F014": {
+  "voice": "es",
+  "text": "«Esa ropa te queda genial. Estás guapísima», dice Nuria."
+ },
+ "M024": {
+  "voice": "en",
+  "text": "\"Those clothes look great on you. You look gorgeous,\" says Nuria."
+ },
+ "F015": {
+  "voice": "es",
+  "text": "Pago la blusa y salimos de la tienda muy contentas."
+ },
+ "M025": {
+  "voice": "en",
+  "text": "I pay for the blouse and we leave the shop very happy."
+ },
+ "F016": {
+  "voice": "es",
+  "text": "Rubén me escribe: «¿Eliges tú el restaurante? Tú conoces mejor el centro»."
+ },
+ "M026": {
+  "voice": "en",
+  "text": "Rubén texts me: \"Will you choose the restaurant? You know the centre better.\""
+ },
+ "F017": {
+  "voice": "es",
+  "text": "Llamo a un restaurante en La Latina: «Quería reservar una mesa para dos el domingo»."
+ },
+ "M027": {
+  "voice": "en",
+  "text": "I call a restaurant in La Latina: \"I'd like to book a table for two on Sunday.\""
+ },
+ "F018": {
+  "voice": "es",
+  "text": "«Lo siento, para San Valentín está todo completo». ¡Y en el segundo restaurante, igual!"
+ },
+ "M028": {
+  "voice": "en",
+  "text": "\"Sorry, for Valentine's Day we're fully booked.\" And at the second restaurant, the same!"
+ },
+ "F019": {
+  "voice": "es",
+  "text": "Por fin, en un restaurante pequeño cerca de la Plaza Mayor, tienen una mesa… a las diez y media."
+ },
+ "M029": {
+  "voice": "en",
+  "text": "At last, at a small restaurant near the Plaza Mayor, they have a table… at half past ten."
+ },
+ "F020": {
+  "voice": "es",
+  "text": "Bueno, en España cenamos tarde. ¡No pasa nada!"
+ },
+ "M030": {
+  "voice": "en",
+  "text": "Well, in Spain we have dinner late. No problem!"
+ },
+ "F021": {
+  "voice": "es",
+  "text": "El domingo estoy como un flan. Me cambio de ropa tres veces."
+ },
+ "M031": {
+  "voice": "en",
+  "text": "On Sunday I'm a bag of nerves. I change my clothes three times."
+ },
+ "F022": {
+  "voice": "es",
+  "text": "Al final, me pongo la blusa verde, los pantalones negros y mis pendientes de oro."
+ },
+ "M032": {
+  "voice": "en",
+  "text": "In the end, I put on the green blouse, the black trousers and my gold earrings."
+ },
+ "F023": {
+  "voice": "es",
+  "text": "Quedamos a las diez en la Plaza Mayor, junto a la estatua del rey a caballo."
+ },
+ "M033": {
+  "voice": "en",
+  "text": "We meet at ten in the Plaza Mayor, next to the statue of the king on his horse."
+ },
+ "F024": {
+  "voice": "es",
+  "text": "Pero empieza a llover muchísimo y no tengo paraguas."
+ },
+ "M034": {
+  "voice": "en",
+  "text": "But it starts pouring with rain and I haven't got an umbrella."
+ },
+ "F025": {
+  "voice": "es",
+  "text": "Llego a la plaza empapada. ¡Mi pelo es un desastre!"
+ },
+ "M035": {
+  "voice": "en",
+  "text": "I arrive at the square soaking wet. My hair is a disaster!"
+ },
+ "F026": {
+  "voice": "es",
+  "text": "Rubén me espera con un paraguas enorme y un ramo de flores."
+ },
+ "M036": {
+  "voice": "en",
+  "text": "Rubén is waiting for me with an enormous umbrella and a bunch of flowers."
+ },
+ "F027": {
+  "voice": "es",
+  "text": "Cuando me ve, se ríe: «¿Hoy también has entrenado natación?»."
+ },
+ "M037": {
+  "voice": "en",
+  "text": "When he sees me, he laughs: \"Have you had swimming training today too?\""
+ },
+ "F028": {
+  "voice": "es",
+  "text": "Yo también me río, y los nervios desaparecen."
+ },
+ "M038": {
+  "voice": "en",
+  "text": "I laugh too, and my nerves disappear."
+ },
+ "F029": {
+  "voice": "es",
+  "text": "Me da las flores: son tulipanes amarillos, mis favoritos."
+ },
+ "M039": {
+  "voice": "en",
+  "text": "He gives me the flowers: yellow tulips, my favourites."
+ },
+ "F030": {
+  "voice": "es",
+  "text": "«¿Cómo sabías que me gustan los tulipanes?», le pregunto. «Me lo dijo Nuria», me confiesa."
+ },
+ "M040": {
+  "voice": "en",
+  "text": "\"How did you know I like tulips?\" I ask him. \"Nuria told me,\" he confesses."
+ },
+ "F031": {
+  "voice": "es",
+  "text": "Entramos en el restaurante, pero el camarero mira su lista y dice: «Lo siento, no tengo ninguna reserva a su nombre»."
+ },
+ "M041": {
+  "voice": "en",
+  "text": "We go into the restaurant, but the waiter looks at his list and says: \"Sorry, I haven't got a booking in your name.\""
+ },
+ "F032": {
+  "voice": "es",
+  "text": "«¡Pero llamé el lunes!», le digo. Él mira otra vez: «Ah, sí… su reserva es para el domingo que viene»."
+ },
+ "M042": {
+  "voice": "en",
+  "text": "\"But I phoned on Monday!\" I tell him. He looks again: \"Ah, yes… your booking is for next Sunday.\""
+ },
+ "F033": {
+  "voice": "es",
+  "text": "Me equivoqué de día. ¡Qué corte! Quiero desaparecer."
+ },
+ "M043": {
+  "voice": "en",
+  "text": "I got the day wrong. How embarrassing! I want to disappear."
+ },
+ "F034": {
+  "voice": "es",
+  "text": "Rubén me coge la mano: «No te preocupes. Tengo una idea»."
+ },
+ "M044": {
+  "voice": "en",
+  "text": "Rubén takes my hand: \"Don't worry. I've got an idea.\""
+ },
+ "F035": {
+  "voice": "es",
+  "text": "Salimos a la calle debajo de su paraguas, sin saber adónde vamos."
+ },
+ "M045": {
+  "voice": "en",
+  "text": "We go out into the street under his umbrella, without knowing where we're going."
+ },
+ "F036": {
+  "voice": "es",
+  "text": "Rubén me lleva a un bar pequeño y antiguo, cerca de la plaza."
+ },
+ "M046": {
+  "voice": "en",
+  "text": "Rubén takes me to a small old bar near the square."
+ },
+ "F037": {
+  "voice": "es",
+  "text": "«Aquí venía con mi abuelo cuando era pequeño», me cuenta."
+ },
+ "M047": {
+  "voice": "en",
+  "text": "\"I used to come here with my grandfather when I was little,\" he tells me."
+ },
+ "F038": {
+  "voice": "es",
+  "text": "Pedimos dos bocadillos de calamares y dos cañas. No es una cena romántica, ¡pero me encanta!"
+ },
+ "M048": {
+  "voice": "en",
+  "text": "We order two squid sandwiches and two small beers. It's not a romantic dinner, but I love it!"
+ },
+ "F039": {
+  "voice": "es",
+  "text": "El camarero, un señor mayor, nos pone una vela en la mesa: «Es San Valentín, ¿no?»."
+ },
+ "M049": {
+  "voice": "en",
+  "text": "The waiter, an older man, puts a candle on our table: \"It's Valentine's Day, isn't it?\""
+ },
+ "F040": {
+  "voice": "es",
+  "text": "Rubén y yo nos miramos y nos reímos."
+ },
+ "M050": {
+  "voice": "en",
+  "text": "Rubén and I look at each other and laugh."
+ },
+ "F041": {
+  "voice": "es",
+  "text": "Hablamos durante horas: de nuestras familias, de viajes y de nuestros sueños."
+ },
+ "M051": {
+  "voice": "en",
+  "text": "We talk for hours: about our families, about travelling and about our dreams."
+ },
+ "F042": {
+  "voice": "es",
+  "text": "Rubén me cuenta que antes era profesor de educación física en un colegio."
+ },
+ "M052": {
+  "voice": "en",
+  "text": "Rubén tells me that he used to be a PE teacher at a school."
+ },
+ "F043": {
+  "voice": "es",
+  "text": "Yo le cuento que de pequeña me daba miedo el agua. «¡Y ahora vas a hacer un triatlón!», dice él."
+ },
+ "M053": {
+  "voice": "en",
+  "text": "I tell him that when I was little I was scared of water. \"And now you're going to do a triathlon!\" he says."
+ },
+ "F044": {
+  "voice": "es",
+  "text": "Me doy cuenta de que con él me siento tranquila y feliz."
+ },
+ "M054": {
+  "voice": "en",
+  "text": "I realise that with him I feel calm and happy."
+ },
+ "F045": {
+  "voice": "es",
+  "text": "De repente, el camarero nos dice: «Chicos, son las doce y media. ¡Vamos a cerrar!»."
+ },
+ "M055": {
+  "voice": "en",
+  "text": "Suddenly, the waiter tells us: \"Guys, it's half past twelve. We're closing!\""
+ },
+ "F046": {
+  "voice": "es",
+  "text": "Fuera ya no llueve. Las calles mojadas brillan con las luces de la noche."
+ },
+ "M056": {
+  "voice": "en",
+  "text": "Outside it isn't raining any more. The wet streets shine with the night lights."
+ },
+ "F047": {
+  "voice": "es",
+  "text": "Paseamos hasta el Palacio Real y miramos las luces de la ciudad."
+ },
+ "M057": {
+  "voice": "en",
+  "text": "We walk to the Royal Palace and look at the city lights."
+ },
+ "F048": {
+  "voice": "es",
+  "text": "«Siento lo del restaurante», le digo."
+ },
+ "M058": {
+  "voice": "en",
+  "text": "\"I'm sorry about the restaurant,\" I tell him."
+ },
+ "F049": {
+  "voice": "es",
+  "text": "«¿Por qué? Ha sido la mejor cena de San Valentín de mi vida», me contesta."
+ },
+ "M059": {
+  "voice": "en",
+  "text": "\"Why? It's been the best Valentine's dinner of my life,\" he answers."
+ },
+ "F050": {
+  "voice": "es",
+  "text": "Entonces Rubén me da un beso. ¡Y otra vez me pongo roja como un tomate!"
+ },
+ "M060": {
+  "voice": "en",
+  "text": "Then Rubén kisses me. And once again I go as red as a tomato!"
+ },
+ "F051": {
+  "voice": "es",
+  "text": "El lunes, a las siete de la mañana, llego a la piscina con una sonrisa enorme."
+ },
+ "M061": {
+  "voice": "en",
+  "text": "On Monday, at seven in the morning, I arrive at the pool with a huge smile."
+ },
+ "F052": {
+  "voice": "es",
+  "text": "Nuria me mira y lo sabe todo: «¿Y bien? ¡Cuéntamelo todo!»."
+ },
+ "M062": {
+  "voice": "en",
+  "text": "Nuria looks at me and knows everything: \"Well? Tell me everything!\""
+ },
+ "F053": {
+  "voice": "es",
+  "text": "Le cuento lo de la reserva, la lluvia y el bar de los calamares."
+ },
+ "M063": {
+  "voice": "en",
+  "text": "I tell her about the booking, the rain and the squid-sandwich bar."
+ },
+ "F054": {
+  "voice": "es",
+  "text": "Nuria se ríe tanto que casi se cae a la piscina."
+ },
+ "M064": {
+  "voice": "en",
+  "text": "Nuria laughs so much that she almost falls into the pool."
+ },
+ "F055": {
+  "voice": "es",
+  "text": "«Lo importante no es el restaurante, sino la compañía», me dice."
+ },
+ "M065": {
+  "voice": "en",
+  "text": "\"What matters isn't the restaurant, it's the company,\" she tells me."
+ },
+ "F056": {
+  "voice": "es",
+  "text": "Rubén llega con su silbato y dice: «¡Venga, todos al agua! Hoy, veinte largos»."
+ },
+ "M066": {
+  "voice": "en",
+  "text": "Rubén arrives with his whistle and says: \"Come on, everyone in the water! Today, twenty lengths.\""
+ },
+ "F057": {
+  "voice": "es",
+  "text": "Pero antes de empezar, me guiña un ojo."
+ },
+ "M067": {
+  "voice": "en",
+  "text": "But before we start, he winks at me."
+ },
+ "F058": {
+  "voice": "es",
+  "text": "Por cierto, la reserva del domingo que viene… ¡no la he cancelado!"
+ },
+ "M068": {
+  "voice": "en",
+  "text": "By the way, the booking for next Sunday… I haven't cancelled it!"
+ },
+ "F059": {
+  "voice": "es",
+  "text": "Así que ya tenemos plan para nuestra segunda cita."
+ },
+ "M069": {
+  "voice": "en",
+  "text": "So we already have a plan for our second date."
+ },
+ "F060": {
+  "voice": "es",
+  "text": "Esta vez, eso sí, ¡voy a llevar paraguas!"
+ },
+ "M070": {
+  "voice": "en",
+  "text": "This time, though, I'm going to take an umbrella!"
+ },
+ "M001": {
+  "voice": "en",
+  "text": "Welcome! Elena is back, and it's Valentine's Day! Her coach Rubén invites her to dinner, but nothing goes to plan. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
+ },
+ "M002": {
+  "voice": "en",
+  "text": "Step two. Listen again: each Spanish line is followed by its English translation."
+ },
+ "M003": {
+  "voice": "en",
+  "text": "Step three. Listen one last time, at natural speed and without subtitles. How much can you understand?"
+ },
+ "M004": {
+  "voice": "en",
+  "text": "Here are three questions. Pause the video and answer out loud in Spanish. You will have five seconds after each one."
+ },
+ "M005": {
+  "voice": "en",
+  "text": "Now, sixteen useful words and phrases from the story. Spanish first, then English."
+ },
+ "M006": {
+  "voice": "en",
+  "text": "Now, three expressions you will hear in Spain."
+ },
+ "M008": {
+  "voice": "en",
+  "text": "Thanks for listening. Tell me in the comments: what is your idea of a perfect first date?"
+ },
+ "M009": {
+  "voice": "en",
+  "text": "Subscribe, so you do not miss Elena's next story."
+ },
+ "M010": {
+  "voice": "en",
+  "text": "Hasta la próxima, and see you next time!"
+ },
+ "Q1": {
+  "voice": "es",
+  "text": "¿Quién invita a Elena a cenar, y qué día?"
+ },
+ "Q2": {
+  "voice": "es",
+  "text": "¿Qué problema hay en el restaurante, y qué hacen después?"
+ },
+ "Q3": {
+  "voice": "es",
+  "text": "¿Celebras San Valentín? ¿Cómo sería tu primera cita ideal?"
+ },
+ "S01": {
+  "voice": "es",
+  "text": "Ponerse rojo como un tomate"
+ },
+ "S01e": {
+  "voice": "en",
+  "text": "\"Ponerse rojo como un tomate\" means \"to go as red as a tomato\": to blush. A woman says \"me pongo roja como un tomate\"."
+ },
+ "S01x": {
+  "voice": "es",
+  "text": "Me pongo roja como un tomate y le digo que sí."
+ },
+ "S02": {
+  "voice": "es",
+  "text": "Estar como un flan"
+ },
+ "S02e": {
+  "voice": "en",
+  "text": "\"Estar como un flan\" means to be a bag of nerves. A flan is a wobbly crème caramel, and that's how you feel before an exam, an interview… or a date!"
+ },
+ "S02x": {
+  "voice": "es",
+  "text": "El domingo estoy como un flan. Me cambio de ropa tres veces."
+ },
+ "S03": {
+  "voice": "es",
+  "text": "¡Qué corte!"
+ },
+ "S03e": {
+  "voice": "en",
+  "text": "\"¡Qué corte!\" means \"How embarrassing!\". You also hear \"me da corte\": \"I'm too embarrassed to\"."
+ },
+ "S03x": {
+  "voice": "es",
+  "text": "Me equivoqué de día. ¡Qué corte! Quiero desaparecer."
+ },
+ "F-GB": {
+  "voice": "es",
+  "text": "¡Hasta pronto!"
+ },
+ "V01": {
+  "voice": "es",
+  "text": "apetecer"
+ },
+ "V01e": {
+  "voice": "en",
+  "text": "to feel like (¿Te apetece…? = Would you like…?)"
+ },
+ "V02": {
+  "voice": "es",
+  "text": "la cita"
+ },
+ "V02e": {
+  "voice": "en",
+  "text": "the date"
+ },
+ "V03": {
+  "voice": "es",
+  "text": "quedar con alguien"
+ },
+ "V03e": {
+  "voice": "en",
+  "text": "to meet up with someone"
+ },
+ "V04": {
+  "voice": "es",
+  "text": "ponerse (la ropa)"
+ },
+ "V04e": {
+  "voice": "en",
+  "text": "to put on (clothes)"
+ },
+ "V05": {
+  "voice": "es",
+  "text": "quedar bien"
+ },
+ "V05e": {
+  "voice": "en",
+  "text": "to look good on, to suit"
+ },
+ "V06": {
+  "voice": "es",
+  "text": "reservar una mesa"
+ },
+ "V06e": {
+  "voice": "en",
+  "text": "to book a table"
+ },
+ "V07": {
+  "voice": "es",
+  "text": "estar completo"
+ },
+ "V07e": {
+  "voice": "en",
+  "text": "to be fully booked"
+ },
+ "V08": {
+  "voice": "es",
+  "text": "el paraguas"
+ },
+ "V08e": {
+  "voice": "en",
+  "text": "the umbrella"
+ },
+ "V09": {
+  "voice": "es",
+  "text": "empapado"
+ },
+ "V09e": {
+  "voice": "en",
+  "text": "soaking wet"
+ },
+ "V10": {
+  "voice": "es",
+  "text": "el ramo de flores"
+ },
+ "V10e": {
+  "voice": "en",
+  "text": "the bunch of flowers"
+ },
+ "V11": {
+  "voice": "es",
+  "text": "equivocarse de día"
+ },
+ "V11e": {
+  "voice": "en",
+  "text": "to get the day wrong"
+ },
+ "V12": {
+  "voice": "es",
+  "text": "la vela"
+ },
+ "V12e": {
+  "voice": "en",
+  "text": "the candle"
+ },
+ "V13": {
+  "voice": "es",
+  "text": "darse cuenta de"
+ },
+ "V13e": {
+  "voice": "en",
+  "text": "to realise"
+ },
+ "V14": {
+  "voice": "es",
+  "text": "el beso"
+ },
+ "V14e": {
+  "voice": "en",
+  "text": "the kiss"
+ },
+ "V15": {
+  "voice": "es",
+  "text": "guiñar un ojo"
+ },
+ "V15e": {
+  "voice": "en",
+  "text": "to wink"
+ },
+ "V16": {
+  "voice": "es",
+  "text": "lo importante"
+ },
+ "V16e": {
+  "voice": "en",
+  "text": "what matters"
+ }
+}

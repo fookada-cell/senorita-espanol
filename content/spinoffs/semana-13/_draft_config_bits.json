@@ -1,0 +1,132 @@
+{
+ "titles": [
+  [
+   "En la tienda de telas",
+   "Buying fabric for costumes"
+  ],
+  [
+   "En el tren",
+   "Making plans on the train"
+  ],
+  [
+   "En la freiduría",
+   "Ordering fried fish"
+  ],
+  [
+   "Pidiendo ayuda",
+   "Asking a police officer for help"
+  ]
+ ],
+ "key_phrases": [
+  [
+   [
+    "¿Qué está buscando?",
+    "What are you looking for? (formal)"
+   ],
+   [
+    "¿A cuánto está el metro?",
+    "How much is it per metre?"
+   ],
+   [
+    "¿Cuántos metros necesita?",
+    "How many metres do you need? (formal)"
+   ],
+   [
+    "Yo compraría cuatro, por si acaso.",
+    "I'd buy four, just in case."
+   ],
+   [
+    "Quedan muy bien.",
+    "They look great."
+   ],
+   [
+    "¿Cuánto le debo?",
+    "How much do I owe you? (formal)"
+   ]
+  ],
+  [
+   [
+    "¿Qué vamos a hacer cuando lleguemos?",
+    "What are we going to do when we arrive?"
+   ],
+   [
+    "Nos espera en la estación.",
+    "She's meeting us at the station."
+   ],
+   [
+    "¿Adónde vamos?",
+    "Where are we going?"
+   ],
+   [
+    "Si nos perdemos…",
+    "If we get lost…"
+   ],
+   [
+    "Quedamos delante de la catedral.",
+    "We'll meet in front of the cathedral."
+   ],
+   [
+    "¡Qué exagerada eres!",
+    "You're so dramatic!"
+   ]
+  ],
+  [
+   [
+    "¿Qué me recomienda?",
+    "What do you recommend? (formal)"
+   ],
+   [
+    "¿Cómo se piden?",
+    "How do you order them?"
+   ],
+   [
+    "Póngame un cuarto de…",
+    "Give me a quarter (kilo) of…"
+   ],
+   [
+    "¿Para comer aquí o para llevar?",
+    "To eat here or to take away?"
+   ],
+   [
+    "¡Huele de maravilla!",
+    "It smells wonderful!"
+   ],
+   [
+    "Es un secreto de familia.",
+    "It's a family secret."
+   ]
+  ],
+  [
+   [
+    "¿Me puede ayudar?",
+    "Can you help me? (formal)"
+   ],
+   [
+    "He perdido a mis amigas.",
+    "I've lost my friends."
+   ],
+   [
+    "Mi móvil no tiene batería.",
+    "My phone has no battery."
+   ],
+   [
+    "¿Tienen un punto de encuentro?",
+    "Do you have a meeting point?"
+   ],
+   [
+    "Siga recto y gire a la izquierda.",
+    "Go straight on and turn left. (formal)"
+   ],
+   [
+    "Es usted muy amable.",
+    "You're very kind. (formal)"
+   ]
+  ]
+ ],
+ "others": [
+  "Dependienta",
+  "Laura",
+  "Freidor",
+  "Policia"
+ ]
+}
