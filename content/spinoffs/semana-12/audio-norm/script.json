@@ -1,0 +1,404 @@
+{
+ "convs": [
+  {
+   "title": "1 · En la tienda de alquiler (Renting skis)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Paco",
+     "es": "Buenos días. ¿Qué necesita?",
+     "en": "Good morning. What do you need?",
+     "audio": "c1_01_Paco.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "Buenos días. Quiero alquilar unos esquís. Es mi primera vez.",
+     "en": "Good morning. I'd like to rent some skis. It's my first time.",
+     "audio": "c1_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Paco",
+     "es": "¡Bienvenido a la nieve! ¿Qué número calza?",
+     "en": "Welcome to the snow! What shoe size do you take?",
+     "audio": "c1_03_Paco.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "Un cuarenta y tres.",
+     "en": "A forty-three.",
+     "audio": "c1_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Paco",
+     "es": "Tome, pruébese estas botas. ¿Qué tal le quedan?",
+     "en": "Here, try on these boots. How do they fit?",
+     "audio": "c1_05_Paco.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "Me aprietan un poco. ¿Tiene un número más?",
+     "en": "They're a bit tight. Do you have a size bigger?",
+     "audio": "c1_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Paco",
+     "es": "Es normal, las botas de esquí tienen que ir ajustadas. Camine un poco.",
+     "en": "That's normal, ski boots have to be tight. Walk around a bit.",
+     "audio": "c1_07_Paco.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "Ah, sí, ahora están mejor. ¿Necesito también un casco?",
+     "en": "Oh yes, they're better now. Do I need a helmet too?",
+     "audio": "c1_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Paco",
+     "es": "Sí, el casco es obligatorio para la clase. Y aquí tiene los bastones.",
+     "en": "Yes, the helmet is compulsory for the lesson. And here are your poles.",
+     "audio": "c1_09_Paco.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "¿Cuánto cuesta todo?",
+     "en": "How much does it all cost?",
+     "audio": "c1_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Paco",
+     "es": "Cuarenta euros por día. Si lo alquila para dos días, son ochenta.",
+     "en": "Forty euros a day. If you rent it for two days, it's eighty.",
+     "audio": "c1_11_Paco.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "Perfecto, para dos días. ¿Dónde está la escuela de esquí?",
+     "en": "Perfect, for two days. Where's the ski school?",
+     "audio": "c1_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Paco",
+     "es": "Justo enfrente, al lado del telesilla. ¡Que lo pase bien!",
+     "en": "Right opposite, next to the chairlift. Have a great time!",
+     "audio": "c1_13_Paco.mp3"
+    }
+   ]
+  },
+  {
+   "title": "2 · En la clase de esquí (The ski lesson: ¡Para!)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Lucia",
+     "es": "¡Hola! Soy Lucía, tu profesora. ¿Has esquiado alguna vez?",
+     "en": "Hi! I'm Lucía, your instructor. Have you ever skied?",
+     "audio": "c2_01_Lucia.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "Pues… un poco. Bueno, la verdad es que no. Nunca.",
+     "en": "Well… a bit. OK, the truth is, no. Never.",
+     "audio": "c2_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Lucia",
+     "es": "No pasa nada. Primero, dobla las rodillas.",
+     "en": "That's fine. First, bend your knees.",
+     "audio": "c2_03_Lucia.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "¿Así? ¿Lo hago bien?",
+     "en": "Like this? Am I doing it right?",
+     "audio": "c2_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Lucia",
+     "es": "Muy bien. Ahora mira adelante. No mires los esquís.",
+     "en": "Very good. Now look ahead. Don't look at your skis.",
+     "audio": "c2_05_Lucia.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "Vale. ¿Y cómo freno?",
+     "en": "OK. And how do I brake?",
+     "audio": "c2_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Lucia",
+     "es": "Pon los esquís como una pizza. Si vas rápido, haz la pizza.",
+     "en": "Put your skis like a pizza. If you're going fast, make the pizza.",
+     "audio": "c2_07_Lucia.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "Como una pizza. ¡Fácil! Allá voy…",
+     "en": "Like a pizza. Easy! Here I go…",
+     "audio": "c2_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Lucia",
+     "es": "¡Despacio, Mateo! ¡Para! ¡Para!",
+     "en": "Slowly, Mateo! Stop! Stop!",
+     "audio": "c2_09_Lucia.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "¿Para qué? ¿Para quién? ¡Aaay!",
+     "en": "For what? For whom? Aaagh!",
+     "audio": "c2_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Lucia",
+     "es": "¿Estás bien? «Para» es del verbo parar. ¡Significa “stop”!",
+     "en": "Are you OK? \"Para\" comes from the verb parar. It means \"stop\"!",
+     "audio": "c2_11_Lucia.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "¡Ahora lo entiendo! Pensaba que era «para», como “for”.",
+     "en": "Now I get it! I thought it was \"para\", like \"for\".",
+     "audio": "c2_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Lucia",
+     "es": "Pues ya sabes la palabra más importante en la nieve. ¡Otra vez!",
+     "en": "Well, now you know the most important word in the snow. Again!",
+     "audio": "c2_13_Lucia.mp3"
+    }
+   ]
+  },
+  {
+   "title": "3 · En el puesto de socorro (At the first-aid post)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Enfermero",
+     "es": "Hola, buenas tardes. ¿Qué le ha pasado?",
+     "en": "Hello, good afternoon. What happened to you?",
+     "audio": "c3_01_Enfermero.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "Me he caído y me duele la muñeca.",
+     "en": "I fell over and my wrist hurts.",
+     "audio": "c3_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Enfermero",
+     "es": "A ver… ¿Le duele si la muevo así?",
+     "en": "Let's see… Does it hurt if I move it like this?",
+     "audio": "c3_03_Enfermero.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "Un poco, pero puedo moverla.",
+     "en": "A little, but I can move it.",
+     "audio": "c3_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Enfermero",
+     "es": "¿Cómo fue la caída?",
+     "en": "How did you fall?",
+     "audio": "c3_05_Enfermero.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "La profesora me gritó «¡Para!», pero no la entendí y choqué contra un muñeco de nieve.",
+     "en": "The instructor shouted \"Stop!\" at me, but I didn't understand her and I crashed into a snowman.",
+     "audio": "c3_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Enfermero",
+     "es": "¡Ja, ja! Tranquilo, no está rota. Es solo un golpe.",
+     "en": "Ha ha! Don't worry, it isn't broken. It's just a knock.",
+     "audio": "c3_07_Enfermero.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "¡Qué alivio! ¿Qué tengo que hacer?",
+     "en": "What a relief! What do I have to do?",
+     "audio": "c3_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Enfermero",
+     "es": "Póngase hielo esta noche, quince minutos cada dos horas.",
+     "en": "Put some ice on it tonight, fifteen minutes every two hours.",
+     "audio": "c3_09_Enfermero.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "¿Puedo esquiar mañana?",
+     "en": "Can I ski tomorrow?",
+     "audio": "c3_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Enfermero",
+     "es": "Si no le duele mucho, sí. Pero tenga cuidado y no haga esfuerzos.",
+     "en": "If it doesn't hurt much, yes. But be careful and don't strain it.",
+     "audio": "c3_11_Enfermero.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "Muchas gracias. ¿Tengo que pagar algo?",
+     "en": "Thank you very much. Do I have to pay anything?",
+     "audio": "c3_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Enfermero",
+     "es": "No, no hace falta. ¡Ánimo, y hasta mañana en las pistas!",
+     "en": "No, there's no need. Chin up, and see you on the slopes tomorrow!",
+     "audio": "c3_13_Enfermero.mp3"
+    }
+   ]
+  },
+  {
+   "title": "4 · En un bar de Granada (Free tapas in Granada)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Camarero",
+     "es": "¡Buenas tardes! ¿Qué le pongo?",
+     "en": "Good afternoon! What can I get you?",
+     "audio": "c4_01_Camarero.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Mateo",
+     "es": "Una caña, por favor.",
+     "en": "A small beer, please.",
+     "audio": "c4_02_Mateo.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Camarero",
+     "es": "Aquí tiene. Y su tapa: una tostada con jamón.",
+     "en": "Here you are. And your tapa: toast with ham.",
+     "audio": "c4_03_Camarero.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Mateo",
+     "es": "¡Pero yo no he pedido comida!",
+     "en": "But I haven't ordered any food!",
+     "audio": "c4_04_Mateo.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Camarero",
+     "es": "En Granada, con cada bebida, la tapa es gratis.",
+     "en": "In Granada, the tapa is free with every drink.",
+     "audio": "c4_05_Camarero.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Mateo",
+     "es": "¡Qué maravilla! En Madrid no es así.",
+     "en": "How wonderful! It isn't like that in Madrid.",
+     "audio": "c4_06_Mateo.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Camarero",
+     "es": "¿Viene de la sierra? Tiene cara de cansado.",
+     "en": "Have you come from the mountains? You look tired.",
+     "audio": "c4_07_Camarero.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Mateo",
+     "es": "Sí, he esquiado por primera vez. ¡Estoy hecho polvo!",
+     "en": "Yes, I've been skiing for the first time. I'm shattered!",
+     "audio": "c4_08_Mateo.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Camarero",
+     "es": "¡Enhorabuena! ¿Le pongo otra caña?",
+     "en": "Congratulations! Shall I get you another beer?",
+     "audio": "c4_09_Camarero.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Mateo",
+     "es": "Vale, pero esta vez una sin alcohol. Tengo que coger el tren.",
+     "en": "OK, but an alcohol-free one this time. I have to catch the train.",
+     "audio": "c4_10_Mateo.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Camarero",
+     "es": "Muy bien. Con esta le pongo unas patatas a lo pobre.",
+     "en": "Very good. With this one I'll give you some patatas a lo pobre.",
+     "audio": "c4_11_Camarero.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Mateo",
+     "es": "Mmm, ¡qué buenas! ¿Me cobra, por favor?",
+     "en": "Mmm, they're delicious! Can I pay, please?",
+     "audio": "c4_12_Mateo.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Camarero",
+     "es": "Son cinco euros. ¡Buen viaje y vuelva pronto!",
+     "en": "That's five euros. Have a good trip and come back soon!",
+     "audio": "c4_13_Camarero.mp3"
+    }
+   ]
+  }
+ ],
+ "narr": {
+  "intro": "[excited] Welcome! [cheerfully] Remember Mateo, who thought «para» meant «for»? Today, practise four real conversations from his ski weekend! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: renting skis. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: the ski lesson... and the word «para»!",
+  "c3": "[cheerfully] Conversation three: at the first-aid post. Formal again!",
+  "c4": "[cheerfully] Conversation four: free tapas in a bar in Granada!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Mateo": "MQOw6rAjjxLeifjqjuCo",
+  "Paco": "dabBScGPxrhZRE621vIm",
+  "Lucia": "jQvo2VZEqNV6YXEBghzl",
+  "Enfermero": "QdeV7TsH9psct2D4UdTk",
+  "Camarero": "7QQzpAyzlKTVrRzQJmTE"
+ }
+}

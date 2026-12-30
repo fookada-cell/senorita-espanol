@@ -1,0 +1,339 @@
+{
+ "slug": "Senorita-SUNDAY-Conversation-EP12",
+ "v3": true,
+ "series_title": "Conversaciones en la nieve",
+ "intro_sub": "¡Para, Mateo! · A2–B1 · Español de España",
+ "outro_sub": "Hasta la próxima semana · Señorita Christina Español",
+ "other_speakers": [
+  "Paco",
+  "Lucia",
+  "Enfermero",
+  "Camarero"
+ ],
+ "titles": [
+  [
+   "En la tienda de alquiler",
+   "Renting skis"
+  ],
+  [
+   "En la clase de esquí",
+   "The ski lesson: ¡Para!"
+  ],
+  [
+   "En el puesto de socorro",
+   "At the first-aid post"
+  ],
+  [
+   "En un bar de Granada",
+   "Free tapas in Granada"
+  ]
+ ],
+ "spots": {
+  "01A": {
+   "Elena": [
+    0.34,
+    0.25
+   ],
+   "Other": [
+    0.63,
+    0.27
+   ],
+   "atElena": [
+    0.2,
+    0.55
+   ],
+   "atOther": [
+    0.8,
+    0.58
+   ]
+  },
+  "01B": {
+   "Elena": [
+    0.34,
+    0.25
+   ],
+   "Other": [
+    0.64,
+    0.28
+   ],
+   "atElena": [
+    0.2,
+    0.55
+   ],
+   "atOther": [
+    0.8,
+    0.6
+   ]
+  },
+  "02A": {
+   "Elena": [
+    0.29,
+    0.27
+   ],
+   "Other": [
+    0.63,
+    0.32
+   ],
+   "atElena": [
+    0.2,
+    0.6
+   ],
+   "atOther": [
+    0.82,
+    0.62
+   ]
+  },
+  "02B": {
+   "Elena": [
+    0.32,
+    0.25
+   ],
+   "Other": [
+    0.57,
+    0.33
+   ],
+   "atElena": [
+    0.2,
+    0.62
+   ],
+   "atOther": [
+    0.8,
+    0.62
+   ]
+  },
+  "03A": {
+   "Elena": [
+    0.31,
+    0.27
+   ],
+   "Other": [
+    0.68,
+    0.31
+   ],
+   "atElena": [
+    0.18,
+    0.55
+   ],
+   "atOther": [
+    0.82,
+    0.6
+   ]
+  },
+  "03B": {
+   "Elena": [
+    0.31,
+    0.27
+   ],
+   "Other": [
+    0.68,
+    0.31
+   ],
+   "atElena": [
+    0.18,
+    0.55
+   ],
+   "atOther": [
+    0.82,
+    0.62
+   ]
+  },
+  "04A": {
+   "Elena": [
+    0.31,
+    0.3
+   ],
+   "Other": [
+    0.67,
+    0.39
+   ],
+   "atElena": [
+    0.2,
+    0.6
+   ],
+   "atOther": [
+    0.82,
+    0.58
+   ]
+  },
+  "04B": {
+   "Elena": [
+    0.3,
+    0.29
+   ],
+   "Other": [
+    0.71,
+    0.38
+   ],
+   "atElena": [
+    0.18,
+    0.62
+   ],
+   "atOther": [
+    0.82,
+    0.62
+   ]
+  }
+ },
+ "key_phrases": [
+  [
+   [
+    "¿Qué número calza?",
+    "What shoe size do you take? (formal)"
+   ],
+   [
+    "Pruébese estas botas.",
+    "Try on these boots. (formal)"
+   ],
+   [
+    "Me aprietan un poco.",
+    "They're a bit tight."
+   ],
+   [
+    "¿Tiene un número más?",
+    "Do you have a size bigger?"
+   ],
+   [
+    "Es obligatorio.",
+    "It's compulsory."
+   ],
+   [
+    "¡Que lo pase bien!",
+    "Have a great time! (formal)"
+   ]
+  ],
+  [
+   [
+    "¿Has esquiado alguna vez?",
+    "Have you ever skied?"
+   ],
+   [
+    "Dobla las rodillas.",
+    "Bend your knees."
+   ],
+   [
+    "¿Lo hago bien?",
+    "Am I doing it right?"
+   ],
+   [
+    "No mires los esquís.",
+    "Don't look at your skis."
+   ],
+   [
+    "¿Cómo freno?",
+    "How do I brake?"
+   ],
+   [
+    "¡Para!",
+    "Stop! (from parar)"
+   ]
+  ],
+  [
+   [
+    "¿Qué le ha pasado?",
+    "What happened to you? (formal)"
+   ],
+   [
+    "Me duele la muñeca.",
+    "My wrist hurts."
+   ],
+   [
+    "¿Le duele si la muevo?",
+    "Does it hurt if I move it? (formal)"
+   ],
+   [
+    "No está rota.",
+    "It isn't broken."
+   ],
+   [
+    "Póngase hielo.",
+    "Put some ice on it. (formal)"
+   ],
+   [
+    "Tenga cuidado.",
+    "Be careful. (formal)"
+   ]
+  ],
+  [
+   [
+    "¿Qué le pongo?",
+    "What can I get you? (formal)"
+   ],
+   [
+    "Una caña, por favor.",
+    "A small beer, please."
+   ],
+   [
+    "¿Le pongo otra?",
+    "Shall I get you another one?"
+   ],
+   [
+    "Estoy hecho polvo.",
+    "I'm shattered."
+   ],
+   [
+    "¿Me cobra, por favor?",
+    "Can I pay, please?"
+   ],
+   [
+    "¡Vuelva pronto!",
+    "Come back soon! (formal)"
+   ]
+  ]
+ ],
+ "narration": {
+  "intro": "[excited] Welcome! [cheerfully] Remember Mateo, who thought «para» meant «for»? Today, practise four real conversations from his ski weekend! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: renting skis. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: the ski lesson... and the word «para»!",
+  "c3": "[cheerfully] Conversation three: at the first-aid post. Formal again!",
+  "c4": "[cheerfully] Conversation four: free tapas in a bar in Granada!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Mateo": "MQOw6rAjjxLeifjqjuCo",
+  "Paco": "dabBScGPxrhZRE621vIm",
+  "Lucia": "jQvo2VZEqNV6YXEBghzl",
+  "Enfermero": "QdeV7TsH9psct2D4UdTk",
+  "Camarero": "7QQzpAyzlKTVrRzQJmTE"
+ },
+ "thumbnail": {
+  "lines": [
+   [
+    "¡PARA!",
+    210
+   ]
+  ],
+  "sub": "(Stop, Mateo!)",
+  "banner": "Conversación real · A2–B1",
+  "title_fill": "white",
+  "name_font": "sans",
+  "show_logo": false
+ },
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¡Para!",
+    80,
+    90,
+    "r"
+   ],
+   [
+    "¡Vaya tortazo!",
+    150,
+    300,
+    "l"
+   ]
+  ]
+ },
+ "narrator_voice": "ZMK5OD2jmsdse3EKE4W5",
+ "narration_language": null,
+ "voice_speeds": {},
+ "narrator_model": "eleven_v4",
+ "narrator_settings": {
+  "stability": 0.0,
+  "similarity_boost": 0.75
+ },
+ "main_speaker": "Mateo",
+ "dialogue_model": "eleven_v4",
+ "post_tempo": 0.7
+}
