@@ -1,4 +1,4 @@
-# Spin-off EP14 · Conversaciones de San Valentín · Gemini prompts
+# Spin-off EP14 · ¡Qué corte!: Conversaciones (v2) · Gemini prompts
 
 Use the **same 5 character sheets as EP14 Main** (sheet-elena-ep14, sheet-ruben-ep14, sheet-nuria, sheet-maitre, sheet-camarero); their prompts are in `content/sunday/ep14/GEMINI_PROMPTS.md`. If you start a new Gemini chat, make them again first.
 In every scene Elena is on the LEFT and the other person on the RIGHT, both from the waist up, so the speech bubbles fit. Send the images back labelled 01A … 04B. No thumbnail prompt: conversation videos use thumbnail B (speech bubbles on the EP14 thumb-art). Publishes Mon 15 Feb 2027.

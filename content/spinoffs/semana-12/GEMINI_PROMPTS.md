@@ -1,6 +1,6 @@
-# Spin-off EP12 · Conversaciones en la nieve · Gemini prompts
+# Spin-off EP12 · ¡Para, Mateo!: Conversaciones · Gemini prompts · v2
 
-Use the **same 5 character sheets as EP12 Main** (sheet-mateo-ski, sheet-lucia, sheet-paco, sheet-enfermero, sheet-camarero); their prompts are in `content/sunday/ep12/GEMINI_PROMPTS.md`, prompts 1–5. If you start a new Gemini chat, make them again first.
+Use the **same character sheets as EP12 Main** (sheet-mateo-ski, sheet-paco, sheet-lucia, sheet-enfermero, sheet-camarero); their prompts are in `content/sunday/ep12/GEMINI_PROMPTS.md`. If you start a new Gemini chat, make them again first.
 In every scene Mateo is on the LEFT and the other person on the RIGHT, both from the waist up, so the speech bubbles fit. Send the images back labelled 01A … 04B. No thumbnail prompt: conversation videos use thumbnail B (speech bubbles on the EP12 thumb-art). Publishes Mon 1 Feb 2027.
 
 ## Scenes
@@ -38,9 +38,9 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ### 4 · 02B · Ski lesson (closer)
 📎 sheet-mateo-ski + sheet-lucia
 ```
-Mateo exactly as in his attached character sheet (mid-40s, medium-length tousled dark auburn-brown wavy hair, light-medium warm tan skin, natural-sized brown eyes, light stubble, friendly face). Lucía exactly as in her attached character sheet (about 30, sun-tanned olive skin, long dark-brown hair in a low braid, dark eyes of natural size, bright red ski-instructor jacket with no logo, black ski trousers). Mateo wears his ski outfit (orange-and-navy ski jacket, grey ski trousers, black gloves, black helmet with the goggles pushed up), face clearly visible. A little snow on his jacket and helmet. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
+Mateo exactly as in his attached character sheet (mid-40s, medium-length tousled dark auburn-brown wavy hair, light-medium warm tan skin, natural-sized brown eyes, light stubble, friendly face). Lucía exactly as in her attached character sheet (about 30, sun-tanned olive skin, long dark-brown hair in a low braid, dark eyes of natural size, bright red ski-instructor jacket with no logo, black ski trousers). Mateo wears his ski outfit (orange-and-navy ski jacket, grey ski trousers, black gloves, black helmet with the goggles pushed up), face clearly visible. Snow all over his jacket and helmet. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: closer shot on the beginners' slope. Mateo on the LEFT, laughing with snow on his face after a fall; Lucía on the RIGHT holding out a hand to help him, encouraging. Both from the waist up, faces in the upper half.
+Scene: closer shot on the beginners' slope, pieces of a broken snowman in the snow behind. Mateo on the LEFT, covered in snow, confused, one finger raised as if asking 'for what?'; Lucía on the RIGHT laughing, her hand raised flat like a 'stop' sign. Both from the waist up, faces in the upper half.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```

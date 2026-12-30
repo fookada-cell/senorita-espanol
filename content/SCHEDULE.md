@@ -26,9 +26,9 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Mon 18 Jan | EP10 conversations | 16:13 | Scheduled |
 | Sun 24 Jan | EP11 story · My First Triathlon | 31:30 | **Rendered, not uploaded yet** |
 | Mon 25 Jan | EP11 conversations | 17:16 | **Rendered, not uploaded yet** |
-| Sun 31 Jan / Mon 1 Feb | EP12 Mateo · Mi primera vez en la nieve | — | Script drafted, waiting for approval + images |
-| Sun 7 / Mon 8 Feb | EP13 Marina · Mi primer Carnaval de Cádiz | — | Script drafted, waiting for approval + images |
-| Sun 14 / Mon 15 Feb | EP14 Elena · Mi primera cita | — | Script drafted, waiting for approval + images |
+| Sun 31 Jan / Mon 1 Feb | EP12 Mateo · ¡Para, Mateo! (v2, story formula) | — | Script drafted, waiting for approval + images |
+| Sun 7 / Mon 8 Feb | EP13 Marina · ¡Perdida en el Carnaval! (v2) | — | Script drafted, waiting for approval + images |
+| Sun 14 / Mon 15 Feb | EP14 Elena · ¡Qué corte! (v2) | — | Script drafted, waiting for approval + images |
 
 ## 2. Slow Spanish Conversations · Misterios de cada día
 | Date | Video | Length | Status |
@@ -78,3 +78,14 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 - **Sunday Series:** uploaded to Mon 18 Jan; EP11 ready (24/25 Jan); EP12–EP14 drafted (31 Jan – 15 Feb).
 - **Misterios:** ❌ empty from Tue 12 Jan. **Next priority.**
 - **Mini Drama:** only 8 Jan.
+
+## Channel decisions (owner's strategy review, 20–30 Dec 2026)
+- **Publish time:** 22:00 GMT+8 (14:00 UTC), 1–2 h before the audience peak.
+- **Sunday stories from EP12:** follow `content/STORY-FORMULA.md` (problem title + English hook + grammar point, grammar causes the twist, one-face thumbnail, no place names).
+- **Grammar Stories:** keep the serialized order (Valencia → Rome → Seville); add a 15 s "previously" recap; lead titles with the grammar keyword, no 🇪🇸 as a location cue for Rome; label A2–B1.
+- **Life in Spain:** "Survive Spain" missions (one real task, one thing goes wrong, the phrase that fixes it), bilingual title with the English search phrase, answer the Pregunta de Hoy at the end.
+- **Misterios:** evergreen twists, no dates in titles; best source for Shorts.
+- **Mini Drama:** learner packaging (English title, ES+EN subs, one highlighted word, link to a long story).
+- **Watch hours:** weekly 1-hour compilations from existing videos; one "Start here" playlist per series, linked from end screens and pinned comments.
+- **Ideas waiting for the owner's OK (format change):** a B1 retell of the story inside the Sunday video; Monday conversations as role-play.
+- **Review checkpoints:** 10 Jan (holiday burst vs the 60–150 view baseline; if seasonal < 40, stop seasonal mysteries) · end of Feb (watch hours/day, regular viewers, grammar vs story thumbnail CTR).

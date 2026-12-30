@@ -1,5 +1,7 @@
 # Sunday story formula (owner's strategy review, 30 Dec 2026)
 
+**Applies from EP12 onward** (owner, 30 Dec 2026). Done: EP12 v2 *¡Para, Mateo!* (tú imperative), EP13 v2 *¡Perdida en el Carnaval!* (si + present), EP14 v2 *¡Qué corte!* (the verb quedar). EP11 and earlier stay as they are.
+
 Benchmarks: ListenES (Un paseo al trabajo 112K, Una mala mañana 85K…), "Una familia de alquiler", "No sabemos cocinar".
 
 - **Title = a problem or question**, not "My First X". English hook + grammar point first, then a short emotional Spanish story title, then the level. E.g. *Lost at Carnival with a Dead Phone 🇪🇸 Learn Spanish "Si" + Present with an Easy Story (A2–B1)*.

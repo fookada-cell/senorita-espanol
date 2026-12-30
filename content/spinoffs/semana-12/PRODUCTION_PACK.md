@@ -1,9 +1,10 @@
-# Spin-off · EP12 · *Mi primera vez en la nieve*: Conversaciones
+# Spin-off · EP12 · *¡Para, Mateo!*: Conversaciones (v2)
 
-**Main video:** SUNDAY EP12 (Mateo's first ski weekend in Sierra Nevada), Sun 31 Jan 2027 · **Spin-off:** Mon 1 Feb 2027 · **A2–B1** · Spanish from Spain
+**Main video:** SUNDAY EP12 (Mateo's ski weekend: “para” means stop!), Sun 31 Jan 2027 · **Spin-off:** Mon 1 Feb 2027 · **A2–B1** · Spanish from Spain
 **Main character: MATEO** (EP07–EP09). `main_speaker: "Mateo"`. Thumbnail B only (speech bubbles).
 **Voices (proposed):** Mateo = El Faraon `MQOw6rAjjxLeifjqjuCo` · Paco = Pablo `dabBScGPxrhZRE621vIm` · Lucia = Violeta `jQvo2VZEqNV6YXEBghzl` · Enfermero = Marco `QdeV7TsH9psct2D4UdTk` · Camarero = Dani `7QQzpAyzlKTVrRzQJmTE` · openings = Daniel (English). eleven_v4, slowed 0.7×.
-**Grammar in the conversations:** usted vs tú (rental shop, first aid and bar are formal; the lesson is informal) · formal imperative (*pruébese, camine, póngase, tenga cuidado*) · tú imperative (*dobla, pon, no mires*) · pretérito perfecto (*¿Has esquiado alguna vez?, me he caído, ¿qué le ha pasado?*) · indefinido vs imperfecto (*iba despacio… se cruzaron*) · *me aprietan, me duele* · *¿Qué le pongo? / ¿Me cobra?*
+**Grammar in the conversations:** tú imperative (*dobla, mira, no mires, pon, ¡para!*) vs usted imperative (*pruébese, camine, póngase, tenga cuidado*) · *para* vs *¡para!* · pretérito perfecto (*¿Has esquiado alguna vez?, ¿qué le ha pasado?*) · *me aprietan, me duele* · *¿Qué le pongo? / ¿Me cobra?*
+
 **Status:** DRAFT. Dialogues waiting for the owner's approval.
 
 Bold = words reused from the Sunday story.
@@ -29,24 +30,24 @@ Bold = words reused from the Sunday story.
 
 **Key phrases:** ¿Qué número calza? · Pruébese estas botas. · Me aprietan un poco. · ¿Tiene un número más? · Es obligatorio. · ¡Que lo pase bien!
 
-## Conversation 2 · En la clase de esquí (The first ski lesson)
+## Conversation 2 · En la clase de esquí (The ski lesson: ¡Para!)
 | # | Who | Spanish | English |
 |---|---|---|---|
-| 1 | Lucia | ¡Hola! Soy Lucía, tu profesora. ¿Cómo te llamas? | Hi! I'm Lucía, your instructor. What's your name? |
-| 2 | Mateo | Me llamo Mateo. ¿Este es el grupo de **principiantes**? | My name's Mateo. Is this the beginners' group? |
-| 3 | Lucia | Sí. ¿Has esquiado alguna vez? | Yes. Have you ever skied? |
-| 4 | Mateo | No, nunca. Y los otros alumnos son niños… ¡qué vergüenza! | No, never. And the other students are children… how embarrassing! |
-| 5 | Lucia | No pasa nada. Los adultos también aprenden rápido. | It's fine. Adults learn fast too. |
-| 6 | Mateo | ¿Qué tengo que hacer primero? | What do I have to do first? |
-| 7 | Lucia | **Dobla las rodillas** y pon los esquís en forma de pizza. | Bend your knees and put your skis in a pizza shape. |
-| 8 | Mateo | ¿Así? ¿Lo hago bien? | Like this? Am I doing it right? |
-| 9 | Lucia | Muy bien. Ahora no mires los esquís. Mira hacia delante. | Very good. Now don't look at your skis. Look ahead. |
-| 10 | Mateo | ¡Ay! ¡Me he **caído**! | Ow! I've fallen over! |
-| 11 | Lucia | Tranquilo, todo el mundo se cae. ¿Te has **hecho daño**? | Relax, everyone falls. Have you hurt yourself? |
-| 12 | Mateo | No, estoy bien. ¡Solo tengo nieve por todas partes! | No, I'm fine. I've just got snow everywhere! |
-| 13 | Lucia | Pues arriba. ¡Vamos a intentarlo otra vez! | Up you get, then. Let's try again! |
+| 1 | Lucia | ¡Hola! Soy Lucía, tu profesora. ¿Has esquiado alguna vez? | Hi! I'm Lucía, your instructor. Have you ever skied? |
+| 2 | Mateo | Pues… un poco. Bueno, la verdad es que no. Nunca. | Well… a bit. OK, the truth is, no. Never. |
+| 3 | Lucia | No pasa nada. Primero, **dobla las rodillas**. | That's fine. First, bend your knees. |
+| 4 | Mateo | ¿Así? ¿Lo hago bien? | Like this? Am I doing it right? |
+| 5 | Lucia | Muy bien. Ahora mira adelante. No mires los esquís. | Very good. Now look ahead. Don't look at your skis. |
+| 6 | Mateo | Vale. ¿Y cómo **freno**? | OK. And how do I brake? |
+| 7 | Lucia | Pon los esquís como una pizza. Si vas rápido, haz la pizza. | Put your skis like a pizza. If you're going fast, make the pizza. |
+| 8 | Mateo | Como una pizza. ¡Fácil! Allá voy… | Like a pizza. Easy! Here I go… |
+| 9 | Lucia | ¡Despacio, Mateo! ¡Para! ¡Para! | Slowly, Mateo! Stop! Stop! |
+| 10 | Mateo | ¿Para qué? ¿Para quién? ¡Aaay! | For what? For whom? Aaagh! |
+| 11 | Lucia | ¿Estás bien? «Para» es del verbo **parar**. ¡Significa “stop”! | Are you OK? "Para" comes from the verb parar. It means "stop"! |
+| 12 | Mateo | ¡Ahora lo entiendo! Pensaba que era «para», como “for”. | Now I get it! I thought it was "para", like "for". |
+| 13 | Lucia | Pues ya sabes la palabra más importante en la nieve. ¡Otra vez! | Well, now you know the most important word in the snow. Again! |
 
-**Key phrases:** ¿Has esquiado alguna vez? · ¡Qué vergüenza! · No pasa nada. · Dobla las rodillas. · ¿Lo hago bien? · ¿Te has hecho daño?
+**Key phrases:** ¿Has esquiado alguna vez? · Dobla las rodillas. · ¿Lo hago bien? · No mires los esquís. · ¿Cómo freno? · ¡Para!
 
 ## Conversation 3 · En el puesto de socorro (At the first-aid post)
 | # | Who | Spanish | English |
@@ -56,8 +57,8 @@ Bold = words reused from the Sunday story.
 | 3 | Enfermero | A ver… ¿Le duele si la muevo así? | Let's see… Does it hurt if I move it like this? |
 | 4 | Mateo | Un poco, pero puedo moverla. | A little, but I can move it. |
 | 5 | Enfermero | ¿Cómo fue la caída? | How did you fall? |
-| 6 | Mateo | Iba muy despacio, pero mis esquís se cruzaron y caí sobre la mano. | I was going very slowly, but my skis crossed and I fell on my hand. |
-| 7 | Enfermero | Tranquilo, no está rota. Es solo un golpe. | Don't worry, it isn't broken. It's just a knock. |
+| 6 | Mateo | La profesora me gritó «¡Para!», pero no la entendí y choqué contra un **muñeco de nieve**. | The instructor shouted "Stop!" at me, but I didn't understand her and I crashed into a snowman. |
+| 7 | Enfermero | ¡Ja, ja! Tranquilo, no está rota. Es solo un golpe. | Ha ha! Don't worry, it isn't broken. It's just a knock. |
 | 8 | Mateo | ¡Qué alivio! ¿Qué tengo que hacer? | What a relief! What do I have to do? |
 | 9 | Enfermero | Póngase hielo esta noche, quince minutos cada dos horas. | Put some ice on it tonight, fifteen minutes every two hours. |
 | 10 | Mateo | ¿Puedo esquiar mañana? | Can I ski tomorrow? |
@@ -86,4 +87,4 @@ Bold = words reused from the Sunday story.
 
 **Key phrases:** ¿Qué le pongo? · Una caña, por favor. · ¿Le pongo otra? · Estoy hecho polvo. · ¿Me cobra, por favor? · ¡Vuelva pronto!
 
-**Thumbnail B bubbles (proposal):** «¡Vaya tortazo!» · «¿Lo hago bien?»
+**Thumbnail B bubbles (proposal):** «¡Para!» · «¡Vaya tortazo!»

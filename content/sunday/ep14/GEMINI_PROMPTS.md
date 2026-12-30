@@ -1,7 +1,8 @@
-# EP14 MAIN · Mi primera cita (Elena) · Gemini prompts
+# EP14 MAIN · ¡Qué corte! (Elena) · Gemini prompts · v2
 
-Story: Valentine's Day 2027. Elena's coach Rubén invites her to dinner; she books the wrong day, it pours with rain, and plan B in an old bar turns out perfect. A2–B1. Publishes Sun 14 Feb 2027.
+Story: Valentine's Day 2027. Elena's coach Rubén invites her to dinner; on the phone she only hears «sí nos queda una» and books the wrong Sunday, it pours with rain, and plan B in an old bar turns out perfect. A2–B1. Publishes Sun 14 Feb 2027.
 Make the 5 character sheets FIRST, then attach them to the scenes as marked (📎). Elena, Rubén and Nuria come from EP11: attach your EP11 sheets so they look the same. Upload order: sheets → scene-01 … scene-12 → thumb-art. Full-size originals, 16:9. The spin-off (Mon 15 Feb) uses the same sheets.
+**Thumbnail:** one big expressive face, no landmarks; I add the title «¡QUÉ CORTE!», the ES+UK flags and the level badge.
 
 ## Character sheets
 
@@ -97,12 +98,12 @@ Scene: a bright Madrid clothes shop with rails of clothes (no logos, no writing)
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
 
-### 9 · scene-04 · Booking a table
+### 9 · scene-04 · Is there a table left?
 📎 sheet-elena-ep14
 ```
 Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears a cosy grey jumper and jeans. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: Elena's Madrid living room in the evening, warm lamp light. Elena sits on the sofa with her phone to her ear (blank screen) and a notebook on her lap, a pen in her mouth, looking frustrated and hopeful at the same time.
+Scene: Elena's Madrid living room in the evening, warm lamp light. Elena sits on the sofa with her phone to her ear (blank screen), punching the air with her free hand in happy victory, beaming, not noticing the small calendar on the wall behind her (no readable numbers or writing).
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```
@@ -192,7 +193,7 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ```
 Elena exactly as in her attached character sheet (32, light olive skin, centre-parted soft shoulder-length chestnut-brown bob with a slight wave and face-framing layers, warm brown/amber eyes of natural size, small gold stud earrings). Elena wears her date outfit (emerald-green blouse, black trousers, camel coat), her hair and clothes wet from the rain. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-YouTube thumbnail art: Elena on the RIGHT, face large and close to the camera, blushing bright red and smiling shyly, holding a bunch of yellow tulips, raindrops in her hair. Behind her, softly out of focus, the Plaza Mayor of Madrid at night in the rain, with warm lights reflecting on the wet ground and a man holding a big umbrella. Leave the left half calm and empty for a title added later.
+YouTube thumbnail art: Elena on the RIGHT, her face large and close to the camera, soaking wet hair, blushing bright red, one hand on her forehead, eyes squeezed half shut and teeth clenched in a comic 'how embarrassing!' grimace, holding a bunch of yellow tulips. Behind her, softly out of focus, only rain and warm blurred night lights: no buildings, statues or landmarks. Leave the left half calm and empty for a big title added later.
 
 No text, letters, numbers, logos, watermarks, panels or grids in the image.
 ```

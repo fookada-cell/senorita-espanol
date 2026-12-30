@@ -33,11 +33,11 @@
  },
  "F005": {
   "voice": "es",
-  "text": "«Elena, ¿te apetece cenar conmigo el domingo que viene? Es San Valentín»."
+  "text": "«Elena, ¿quedamos el domingo que viene para cenar? Es San Valentín»."
  },
  "M015": {
   "voice": "en",
-  "text": "\"Elena, would you like to have dinner with me next Sunday? It's Valentine's Day.\""
+  "text": "\"Elena, shall we meet next Sunday for dinner? It's Valentine's Day.\""
  },
  "F006": {
   "voice": "es",
@@ -89,11 +89,11 @@
  },
  "F012": {
   "voice": "es",
-  "text": "Me pruebo un vestido rojo, pero no me siento yo misma."
+  "text": "Me pruebo un vestido rojo. Me queda bien, pero no me siento yo misma."
  },
  "M022": {
   "voice": "en",
-  "text": "I try on a red dress, but I don't feel like myself."
+  "text": "I try on a red dress. It looks fine on me, but I don't feel like myself."
  },
  "F013": {
   "voice": "es",
@@ -129,35 +129,35 @@
  },
  "F017": {
   "voice": "es",
-  "text": "Llamo a un restaurante en La Latina: «Quería reservar una mesa para dos el domingo»."
+  "text": "Llamo a un restaurante en La Latina: «Hola, ¿les queda alguna mesa para el domingo?»."
  },
  "M027": {
   "voice": "en",
-  "text": "I call a restaurant in La Latina: \"I'd like to book a table for two on Sunday.\""
+  "text": "I call a restaurant in La Latina: \"Hello, have you got a table left for Sunday?\""
  },
  "F018": {
   "voice": "es",
-  "text": "«Lo siento, para San Valentín está todo completo». ¡Y en el segundo restaurante, igual!"
+  "text": "«Lo siento, para San Valentín no nos queda ninguna». ¡Y en el segundo restaurante, igual!"
  },
  "M028": {
   "voice": "en",
-  "text": "\"Sorry, for Valentine's Day we're fully booked.\" And at the second restaurant, the same!"
+  "text": "\"Sorry, for Valentine's Day we haven't got any left.\" And at the second restaurant, the same!"
  },
  "F019": {
   "voice": "es",
-  "text": "Por fin, en un restaurante pequeño cerca de la Plaza Mayor, tienen una mesa… a las diez y media."
+  "text": "En un restaurante pequeño cerca de la Plaza Mayor, el camarero habla muy rápido: «Para el domingo que viene, sí nos queda una, a las diez y media»."
  },
  "M029": {
   "voice": "en",
-  "text": "At last, at a small restaurant near the Plaza Mayor, they have a table… at half past ten."
+  "text": "At a small restaurant near the Plaza Mayor, the waiter speaks very fast: \"For the Sunday after, yes, we've got one left, at half past ten.\""
  },
  "F020": {
   "voice": "es",
-  "text": "Bueno, en España cenamos tarde. ¡No pasa nada!"
+  "text": "Yo solo oigo «sí nos queda una» y contesto muy contenta: «¡Perfecto! ¡Me la quedo!»."
  },
  "M030": {
   "voice": "en",
-  "text": "Well, in Spain we have dinner late. No problem!"
+  "text": "I only hear \"yes, we've got one left\" and I answer, very happy: \"Perfect! I'll take it!\""
  },
  "F021": {
   "voice": "es",
@@ -257,11 +257,11 @@
  },
  "F033": {
   "voice": "es",
-  "text": "Me equivoqué de día. ¡Qué corte! Quiero desaparecer."
+  "text": "«El domingo que viene»… ¡Yo solo oí «sí nos queda una»! ¡Qué corte! Quiero desaparecer."
  },
  "M043": {
   "voice": "en",
-  "text": "I got the day wrong. How embarrassing! I want to disappear."
+  "text": "\"Next Sunday\"… I only heard \"yes, we've got one left\"! How embarrassing! I want to disappear."
  },
  "F034": {
   "voice": "es",
@@ -305,11 +305,11 @@
  },
  "F039": {
   "voice": "es",
-  "text": "El camarero, un señor mayor, nos pone una vela en la mesa: «Es San Valentín, ¿no?»."
+  "text": "El camarero, un señor mayor, nos pone una vela en la mesa: «¿Os quedáis a cenar? Para vosotros, siempre queda una mesa»."
  },
  "M049": {
   "voice": "en",
-  "text": "The waiter, an older man, puts a candle on our table: \"It's Valentine's Day, isn't it?\""
+  "text": "The waiter, an older man, puts a candle on our table: \"Are you staying for dinner? For you two, there's always a table left.\""
  },
  "F040": {
   "voice": "es",
@@ -457,31 +457,31 @@
  },
  "F058": {
   "voice": "es",
-  "text": "Por cierto, la reserva del domingo que viene… ¡no la he cancelado!"
+  "text": "Por cierto, la reserva del domingo que viene… ¡no la he cancelado! Ya tenemos plan para nuestra segunda cita."
  },
  "M068": {
   "voice": "en",
-  "text": "By the way, the booking for next Sunday… I haven't cancelled it!"
+  "text": "By the way, the booking for next Sunday… I haven't cancelled it! We already have a plan for our second date."
  },
  "F059": {
   "voice": "es",
-  "text": "Así que ya tenemos plan para nuestra segunda cita."
+  "text": "Esta vez, eso sí, ¡voy a llevar paraguas!"
  },
  "M069": {
   "voice": "en",
-  "text": "So we already have a plan for our second date."
+  "text": "This time, though, I'm going to take an umbrella!"
  },
  "F060": {
   "voice": "es",
-  "text": "Esta vez, eso sí, ¡voy a llevar paraguas!"
+  "text": "En español, «quedar» tiene muchos significados. Pero mi favorito es este: quedar con Rubén."
  },
  "M070": {
   "voice": "en",
-  "text": "This time, though, I'm going to take an umbrella!"
+  "text": "In Spanish, \"quedar\" has lots of meanings. But my favourite is this one: meeting up with Rubén."
  },
  "M001": {
   "voice": "en",
-  "text": "Welcome! Elena is back, and it's Valentine's Day! Her coach Rubén invites her to dinner, but nothing goes to plan. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
+  "text": "Have you ever got the day wrong for something really important? Elena has a first date on Valentine's Day… and one little verb causes a big problem. Listen for the verb \"quedar\": it means to meet, to look good on you, to have something left… and more. Three steps: listen with Spanish subtitles, then with the English translation, then at natural speed with no subtitles. Let's start!"
  },
  "M002": {
   "voice": "en",
@@ -505,7 +505,7 @@
  },
  "M008": {
   "voice": "en",
-  "text": "Thanks for listening. Tell me in the comments: what is your idea of a perfect first date?"
+  "text": "Thanks for listening. Tell me in the comments, in Spanish if you can: what's your idea of a perfect first date? Start with \"Me gustaría quedar…\"."
  },
  "M009": {
   "voice": "en",
@@ -521,7 +521,7 @@
  },
  "Q2": {
   "voice": "es",
-  "text": "¿Qué problema hay en el restaurante, y qué hacen después?"
+  "text": "¿Por qué Elena reserva el día equivocado? ¿Qué hacen después?"
  },
  "Q3": {
   "voice": "es",
@@ -561,7 +561,7 @@
  },
  "S03x": {
   "voice": "es",
-  "text": "Me equivoqué de día. ¡Qué corte! Quiero desaparecer."
+  "text": "«El domingo que viene»… ¡Yo solo oí «sí nos queda una»! ¡Qué corte! Quiero desaparecer."
  },
  "F-GB": {
   "voice": "es",
@@ -585,99 +585,99 @@
  },
  "V03": {
   "voice": "es",
-  "text": "quedar con alguien"
+  "text": "quedar (con alguien)"
  },
  "V03e": {
   "voice": "en",
-  "text": "to meet up with someone"
+  "text": "to meet up (with someone)"
  },
  "V04": {
   "voice": "es",
-  "text": "ponerse (la ropa)"
+  "text": "quedar bien / genial"
  },
  "V04e": {
   "voice": "en",
-  "text": "to put on (clothes)"
+  "text": "to look good on, to suit"
  },
  "V05": {
   "voice": "es",
-  "text": "quedar bien"
+  "text": "quedar (mesas)"
  },
  "V05e": {
   "voice": "en",
-  "text": "to look good on, to suit"
+  "text": "to be left (¿Les queda alguna mesa? = Have you got a table left?)"
  },
  "V06": {
   "voice": "es",
-  "text": "reservar una mesa"
+  "text": "quedarse algo"
  },
  "V06e": {
   "voice": "en",
-  "text": "to book a table"
+  "text": "to take, to keep (me la quedo = I'll take it)"
  },
  "V07": {
   "voice": "es",
-  "text": "estar completo"
+  "text": "quedarse"
  },
  "V07e": {
   "voice": "en",
-  "text": "to be fully booked"
+  "text": "to stay (¿Os quedáis? = Are you staying?)"
  },
  "V08": {
   "voice": "es",
-  "text": "el paraguas"
+  "text": "reservar una mesa"
  },
  "V08e": {
   "voice": "en",
-  "text": "the umbrella"
+  "text": "to book a table"
  },
  "V09": {
   "voice": "es",
-  "text": "empapado"
+  "text": "el domingo que viene"
  },
  "V09e": {
   "voice": "en",
-  "text": "soaking wet"
+  "text": "next Sunday"
  },
  "V10": {
   "voice": "es",
-  "text": "el ramo de flores"
+  "text": "empapado"
  },
  "V10e": {
   "voice": "en",
-  "text": "the bunch of flowers"
+  "text": "soaking wet"
  },
  "V11": {
   "voice": "es",
-  "text": "equivocarse de día"
+  "text": "el ramo de flores"
  },
  "V11e": {
   "voice": "en",
-  "text": "to get the day wrong"
+  "text": "the bunch of flowers"
  },
  "V12": {
   "voice": "es",
-  "text": "la vela"
+  "text": "equivocarse de día"
  },
  "V12e": {
   "voice": "en",
-  "text": "the candle"
+  "text": "to get the day wrong"
  },
  "V13": {
   "voice": "es",
-  "text": "darse cuenta de"
+  "text": "la vela"
  },
  "V13e": {
   "voice": "en",
-  "text": "to realise"
+  "text": "the candle"
  },
  "V14": {
   "voice": "es",
-  "text": "el beso"
+  "text": "darse cuenta de"
  },
  "V14e": {
   "voice": "en",
-  "text": "the kiss"
+  "text": "to realise"
  },
  "V15": {
   "voice": "es",
