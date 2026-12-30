@@ -6,4 +6,5 @@
 - Spin-offs: `content/spinoffs/WORKFLOW.md`. **Spin-off / conversation videos always use thumbnail B** (speech bubbles, `thumbnail.py … B`) as their only thumbnail (owner, 20 Dec 2026); no A/B test. Misterios de cada día: `tools/misterios/build.py`.
 - **Level:** from now on aim A2–B1 (DELE A2→B1): see `content/LEVEL-A2-B1.md` for vocabulary and grammar targets per episode.
 - **Publishing schedule and playlists:** `content/SCHEDULE.md` (from the owner's YouTube Studio screenshots). Check it before planning new videos and update it whenever the owner sends new screenshots.
+- **Story formula (owner, 30 Dec 2026):** new Sunday stories follow `content/STORY-FORMULA.md` (problem title, English hook, grammar causes the twist, one-face thumbnail with no place names). First applied to EP13 v2.
 - Handoff and history: `HANDOFF.md`.

@@ -80,7 +80,7 @@ No text, letters, numbers, legible signs, logos, watermarks, grid, panels or spl
 ```
 Marina exactly as in her attached character sheet (27, slim, long wavy dark-brown hair in a loose low ponytail, light warm skin, warm brown eyes of natural size, small silver hoop earrings). the police officer exactly as in her attached character sheet (about 40, dark hair in a low bun, light-olive skin, plain navy-blue uniform jacket with no text or badges, navy cap). Marina wears her pirate costume (black jacket with gold buttons, white shirt, red headscarf, eye patch pushed up on her forehead), both eyes visible. Style: Japanese retro travel-poster anime, warm detailed illustration, crisp linework, cel shading, soft golden light, rich warm colours, adult proportions, naturally sized eyes. Not 3D, not photorealistic, not pixel art. One single full frame, 16:9.
 
-Scene: closer shot on the Cádiz street at night. Marina on the LEFT, relieved and smiling; the police officer on the RIGHT pointing down the street with her arm, explaining the way, a glimpse of a glowing golden dome far behind. Both from the waist up, faces in the upper half.
+Scene: closer shot on the Cádiz street at night. Marina on the LEFT, shocked, mouth open, staring at the officer's hand; the police officer on the RIGHT, smiling, holding up two fingers ("two cathedrals"). Both from the waist up, faces in the upper half.
 
 No text, letters, numbers, legible signs, logos, watermarks, grid, panels or split frames. Five fingers per hand.
 ```

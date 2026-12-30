@@ -77,14 +77,14 @@ Bold = words reused from the Sunday story.
 | 4 | Policia | Tranquila, esta noche pasa mucho. ¿Cómo son sus amigas? | Don't worry, it happens a lot tonight. What do your friends look like? |
 | 5 | Marina | Van disfrazadas de piratas, como yo. | They're dressed as pirates, like me. |
 | 6 | Policia | ¡Uf! Esta noche hay cientos de piratas en Cádiz. | Phew! There are hundreds of pirates in Cádiz tonight. |
-| 7 | Marina | Ya lo sé… ¡Qué situación! | I know… What a situation! |
-| 8 | Policia | ¿Tienen un **punto de encuentro**? | Do you have a meeting point? |
-| 9 | Marina | ¡Sí! La catedral. ¿Cómo llego desde aquí? | Yes! The cathedral. How do I get there from here? |
-| 10 | Policia | Está cerca. Siga recto por esta calle y gire a la izquierda en la plaza. | It's close. Go straight along this street and turn left at the square. |
+| 7 | Marina | Pero tenemos un **punto de encuentro**: la catedral. ¿Por dónde se va? | But we have a meeting point: the cathedral. Which way is it? |
+| 8 | Policia | ¿A cuál? En Cádiz hay dos catedrales. | Which one? There are two cathedrals in Cádiz. |
+| 9 | Marina | ¿Dos? ¡Mi amiga no me dijo nada! Pues… a la más famosa. | Two? My friend didn't tell me anything! Well… the most famous one. |
+| 10 | Policia | La Nueva, la de la cúpula dorada. Siga recto y gire a la izquierda en la plaza. | The New one, with the golden dome. Go straight on and turn left at the square. |
 | 11 | Marina | Recto y a la izquierda. ¿Está lejos? | Straight on and to the left. Is it far? |
-| 12 | Policia | No, a cinco minutos andando. Verá la cúpula dorada. | No, five minutes' walk. You'll see the golden dome. |
+| 12 | Policia | No, a cinco minutos andando. Si no encuentra a sus amigas, vuelva aquí. | No, five minutes' walk. If you don't find your friends, come back here. |
 | 13 | Marina | ¡Muchísimas gracias! Es usted muy amable. | Thank you so much! You're very kind. |
 
-**Key phrases:** ¿Me puede ayudar? · He perdido a mis amigas. · Mi móvil no tiene batería. · ¿Tienen un punto de encuentro? · Siga recto y gire a la izquierda. · Es usted muy amable.
+**Key phrases:** ¿Me puede ayudar? · He perdido a mis amigas. · ¿Por dónde se va? · ¿A cuál? · Siga recto y gire a la izquierda. · Es usted muy amable.
 
 **Thumbnail B bubbles (proposal):** «¡Qué arte!» · «¡Me parto!»
