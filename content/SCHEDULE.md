@@ -1,6 +1,6 @@
 # YouTube publishing schedule by playlist
 
-Taken from the owner's YouTube Studio screenshots on 27 Dec 2026; **last updated from screenshots of Thu 31 Dec 2026, 01:38**. Update this file whenever the owner sends new screenshots or uploads something.
+Taken from the owner's YouTube Studio screenshots on 27 Dec 2026; **last updated from screenshots of Fri 1 Jan 2027, 20:33**. Update this file whenever the owner sends new screenshots or uploads something.
 Channel: Señorita Christina Español. Times are the owner's local dates.
 
 ## Weekly slots
@@ -24,9 +24,9 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Mon 11 Jan | EP09 conversations | 15:03 | Scheduled |
 | Sun 17 Jan | EP10 story · My First Market Stall | 27:35 | Scheduled |
 | Mon 18 Jan | EP10 conversations | 16:13 | Scheduled |
-| Sun 24 Jan | EP11 story · My First Triathlon | 31:30 | Rendered, **not uploaded** |
-| Mon 25 Jan | EP11 conversations | 17:16 | Rendered, **not uploaded** |
-| Sun 31 Jan / Mon 1 Feb | EP12 Mateo · ¡Para, Mateo! (story formula) | 35:04 / 17:45 | Test build with stand-in images; waiting for owner's images |
+| Sun 24 Jan | EP11 story · My First Triathlon | 31:30 | ⚠️ **not uploaded yet** (1 Jan): final files re-sent 1 Jan with 2-line captions |
+| Mon 25 Jan | EP11 conversations | 17:16 | ⚠️ **not uploaded yet** |
+| Sun 31 Jan / Mon 1 Feb | EP12 · I Didn't Know "Para" Means STOP! / "Para" Means STOP! 4 Real Conversations | 35:05 / 17:46 | ✅ Scheduled (1 Jan) |
 | Sun 7 / Mon 8 Feb | EP13 Marina · ¡Perdida en el Carnaval! | — | Script v2 drafted |
 | Sun 14 / Mon 15 Feb | EP14 Elena · ¡Qué corte! | — | Script v2 drafted (record after the 18 Jan ElevenLabs reset) |
 | from Sun 21 Feb | EP15 → | — | ❌ nothing yet |
@@ -36,8 +36,8 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 |---|---|---|---|
 | Tue 22 Dec 2026 | Where's My Lottery Ticket? | — | Premiered · 14 views |
 | Thu 24 Dec | Who Ate the Nougat? | 11:57 | Premiered · 5 views |
-| Thu 31 Dec | Where Are the Grapes? | 8:44 | Premiered |
-| Fri 1 Jan 2027 | Where Is My Towel? | 7:41 | Scheduled |
+| Thu 31 Dec | Where Are the Grapes? | 8:44 | Premiered · 9 views |
+| Fri 1 Jan 2027 | Where Is My Towel? | 7:41 | Public · 4 views |
 | Sat 2 Jan | Where Is the Letter? | 10:35 | Scheduled |
 | Tue 5 Jan | Where Are the Sweets? | 10:41 | Scheduled |
 | Wed 6 Jan | Where Is the Roscón? | 9:23 | Scheduled |
@@ -50,11 +50,10 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Wed 13 Jan | Desde vs Desde Hace vs Dentro De · A Passport Disaster | 21:12 |
 | Wed 20 Jan | Que, Quien, Donde · A Secret in Rome | 21:46 |
 | Wed 27 Jan | Como vs Porque + Caer Bien · Trouble at the Colosseum | 21:52 |
-| Wed 3 Feb | Preterite vs Imperfect · It Fell in the River! | 22:36 ⚠️ the 7:23 copy is **still** scheduled too: delete it |
+| Wed 3 Feb | Preterite vs Imperfect · It Fell in the River! | 22:36 (duplicate removed ✅) |
 | Wed 10 Feb | Spanish Subjunctive for Beginners: ¡Que tengas suerte! | 20:56 |
 | Wed 17 Feb | Me alegro de que + Subjunctive · Moving to Seville | 24:43 |
 | Wed 24 Feb | Quiero que + Subjunctive · My First Day & a Gorgeous… | 26:01 |
-| Wed 24 Feb ⚠️ | Quizás + Subjunctive · Where's Churro? | 26:00 (also scheduled Wed 3 Mar: one copy is a duplicate; keep 3 Mar?) |
 | Wed 3 Mar | Quizás + Subjunctive · Where's Churro? | 26:00 |
 | Wed 10 Mar | Te aconsejo que + Subjunctive · The Charming Doctor | 25:5x |
 | Wed 17 Mar | Cuando + Subjunctive · A Flamenco Dress & a Big… | 26:51 |
@@ -67,7 +66,6 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Date | Video | Length | Status (31 Dec) |
 |---|---|---|---|
 | Fri 25 Dec 2026 | Cómo Reservar un Billete de Tren | 17:48 | Public · 19 views |
-| Fri 1 Jan 2027 | En el Autobús de Madrid | 13:02 | Scheduled (same day as "Where Is My Towel?") |
 | Fri 8 Jan | Recargar la Tarjeta del Metro | 13:05 | Scheduled (same day as the drama premiere) |
 | Fri 15 Jan | En Autobús por La Rioja | 12:57 | Scheduled |
 | Fri 22 Jan | Alquilar el Coche Más Pequeño | 15:38 | Scheduled |
@@ -76,7 +74,8 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 | Fri 12 Feb | Arquitectura de Vanguardia en La Rioja | 17:44 | Scheduled |
 | Fri 19 Feb | Las Calles Medievales de Laguardia | 15:35 | Scheduled |
 | Fri 26 Feb | Museo Vivanco: La Cultura del Vino en La Rioja | 21:07 | Scheduled |
-| from Fri 5 Mar | nothing | | ❌ |
+| Fri 5 Mar | En el Autobús de Madrid (moved from 1 Jan) | 13:02 | Scheduled |
+| from Fri 12 Mar | nothing | | ❌ |
 
 ## 5. Spanish Mini Drama (A1–A2)
 | Date | Video | Status |
@@ -85,8 +84,8 @@ Channel: Señorita Christina Español. Times are the owner's local dates.
 
 ## Stock (as of 31 Dec 2026, about 106 videos on the channel)
 - **Grammar Stories:** stocked to **Wed 14 Apr** (fix the Feb 3 and Feb 24 duplicates).
-- **Life in Spain:** stocked to **Fri 26 Feb**; need from Fri 5 Mar.
-- **Sunday Series:** uploaded to Mon 18 Jan; EP11 ready (24/25 Jan); EP12–EP14 in progress (31 Jan – 15 Feb); need EP15+ from Sun 21 Feb.
+- **Life in Spain:** stocked to **Fri 5 Mar**; need from Fri 12 Mar.
+- **Sunday Series:** uploaded to Mon 18 Jan + EP12 (31 Jan / 1 Feb); **EP11 (24/25 Jan) still to upload**; EP13–EP14 (7–15 Feb) in progress; need EP15+ from Sun 21 Feb.
 - **Misterios:** ends Wed 6 Jan (decide at the 10 Jan checkpoint).
 - **Mini Drama:** only Fri 8 Jan.
 
