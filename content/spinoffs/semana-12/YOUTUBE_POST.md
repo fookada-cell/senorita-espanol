@@ -1,7 +1,7 @@
 # YouTube post · Conversations EP12 · ¡Para, Mateo! (story formula v2)
 
 Files: `Senorita-SUNDAY-Conversation-EP12.mp4` (17:45) + `.es.srt` + `.en.srt` + `thumbnail-B.jpg` (only thumbnail)
-**Images: STAND-INS from EP09 until the owner's 01A–04B arrive** (then re-mark spots and re-render, no re-recording).
+Images: the owner's 01A–04B (final render 1 Jan 2027).
 Publish: Mon 1 Feb 2027, 22:00 GMT+8 (14:00 UTC).
 
 ## Title

@@ -2,7 +2,7 @@
 
 Files: `Senorita-SUNDAY-EP12-para-mateo-full-video-subtitled-1080p-v3.mp4` (35:04) + `.es.srt` + `.en.srt` + `thumbnail.jpg`
 Voices: El Faraon reads Mateo's story in Spanish; Cristina is the English host. Format 1 with the v3 changes + the new story formula (problem title, English hook, grammar causes the twist, one-face thumbnail).
-**Images: STAND-INS from EP09 until the owner's EP12 Gemini images arrive** (then re-render, no re-recording).
+Images: the owner's EP12 Gemini images (final render 1 Jan 2027).
 Publish: Sun 31 Jan 2027, 22:00 GMT+8 (14:00 UTC).
 
 ## Title
