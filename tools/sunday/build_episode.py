@@ -241,6 +241,29 @@ for m in [k for k in ("M007", "M008", "M009", "M010") if k in L and k not in C.g
 say("F-GB", 2.5, img=last)
 TOTAL = t
 
+# Long captions (e.g. the opening hook) are split into sentence chunks of max 2 lines,
+# timed in proportion to their length, so no caption covers half the picture (owner, 1 Jan 2027).
+def _split_long_subs():
+    import re
+    d = ImageDraw.Draw(Image.new("RGB", (10, 10))); f = mont(50)
+    fits = lambda s: len(wrap(d, s, f, 1500)) <= 2
+    out = []
+    for e in EV:
+        s = e.get("sub")
+        if not s or fits(s[0]): out.append(e); continue
+        parts, cur = [], ""
+        for sent in re.split(r"(?<=[.!?])\s+", s[0]):
+            t2 = (cur + " " + sent).strip()
+            if cur and not fits(t2): parts.append(cur); cur = sent
+            else: cur = t2
+        parts.append(cur)
+        tot = sum(len(p) for p in parts); t0 = e["start"]; span = e["end"] - e["start"]
+        for i, p in enumerate(parts):
+            t1 = e["end"] if i == len(parts) - 1 else t0 + span * len(p) / tot
+            ne = dict(e); ne["start"], ne["end"], ne["sub"] = t0, t1, (p, s[1]); out.append(ne); t0 = t1
+    EV[:] = out
+_split_long_subs()
+
 def mmss(x): return f"{int(x // 60):02d}:{int(x % 60):02d}"
 if MODE == "chapters":
     for s, n in CH: print(mmss(s), n)
