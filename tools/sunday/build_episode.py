@@ -260,7 +260,8 @@ def _split_long_subs():
         tot = sum(len(p) for p in parts); t0 = e["start"]; span = e["end"] - e["start"]
         for i, p in enumerate(parts):
             t1 = e["end"] if i == len(parts) - 1 else t0 + span * len(p) / tot
-            ne = dict(e); ne["start"], ne["end"], ne["sub"] = t0, t1, (p, s[1]); out.append(ne); t0 = t1
+            ne = dict(e); ne["start"], ne["end"], ne["sub"] = t0, t1, (p, s[1])
+            ne["chunk"], ne["chunk_i"], ne["full_end"] = p, i, e["end"]; out.append(ne); t0 = t1
     EV[:] = out
 _split_long_subs()
 
@@ -348,7 +349,12 @@ if V3:   # separate caption tracks: Spanish (what is said in Spanish + host line
             else:
                 if e.get("pair"): continue
                 txt = L[i]["text"] if L[i]["voice"] == "en" else en_of(i)
-            if txt: out.append(f"{k}\n{ts(e['start'])} --> {ts(e['end'])}\n{txt}\n"); k += 1
+            end = e["end"]
+            if e.get("chunk"):   # a long caption split into 2-line chunks
+                if txt and e["chunk"] in txt: txt = e["chunk"]
+                elif e["chunk_i"]: continue
+                else: end = e["full_end"]
+            if txt: out.append(f"{k}\n{ts(e['start'])} --> {ts(end)}\n{txt}\n"); k += 1
         open(f"{OUT}/{C['slug']}.{lang}.srt", "w", encoding="utf-8").write("\n".join(out))
 else:
     open(f"{OUT}/{C['slug']}.srt", "w", encoding="utf-8").write("\n".join(srt))
