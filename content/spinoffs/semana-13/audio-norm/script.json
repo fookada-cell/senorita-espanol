@@ -1,0 +1,404 @@
+{
+ "convs": [
+  {
+   "title": "1 · En la tienda de telas (Buying fabric for costumes)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Dependienta",
+     "es": "Buenas tardes. ¿Qué está buscando?",
+     "en": "Good afternoon. What are you looking for?",
+     "audio": "c1_01_Dependienta.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Marina",
+     "es": "Buenas tardes. Necesito tela para dos disfraces de pirata.",
+     "en": "Good afternoon. I need fabric for two pirate costumes.",
+     "audio": "c1_02_Marina.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Dependienta",
+     "es": "¡Qué divertido! ¿Es para el carnaval?",
+     "en": "How fun! Is it for carnival?",
+     "audio": "c1_03_Dependienta.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Marina",
+     "es": "Sí, voy al Carnaval de Cádiz con una amiga.",
+     "en": "Yes, I'm going to the Cádiz Carnival with a friend.",
+     "audio": "c1_04_Marina.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Dependienta",
+     "es": "¡Qué suerte! Para piratas, esta tela negra es perfecta.",
+     "en": "Lucky you! For pirates, this black fabric is perfect.",
+     "audio": "c1_05_Dependienta.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Marina",
+     "es": "Me gusta. ¿A cuánto está el metro?",
+     "en": "I like it. How much is it per metre?",
+     "audio": "c1_06_Marina.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Dependienta",
+     "es": "A seis euros. ¿Cuántos metros necesita?",
+     "en": "Six euros. How many metres do you need?",
+     "audio": "c1_07_Dependienta.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Marina",
+     "es": "No estoy segura… ¿Cuántos me recomienda para dos chaquetas?",
+     "en": "I'm not sure… How many do you recommend for two jackets?",
+     "audio": "c1_08_Marina.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Dependienta",
+     "es": "Yo compraría cuatro metros, por si acaso.",
+     "en": "I'd buy four metres, just in case.",
+     "audio": "c1_09_Dependienta.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Marina",
+     "es": "Vale, cuatro. ¿Tiene también pañuelos rojos?",
+     "en": "OK, four. Do you have red headscarves too?",
+     "audio": "c1_10_Marina.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Dependienta",
+     "es": "Sí, aquí están. Y estos botones dorados quedan muy bien con el negro.",
+     "en": "Yes, here they are. And these gold buttons look great with black.",
+     "audio": "c1_11_Dependienta.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Marina",
+     "es": "¡Perfecto! Me los llevo. ¿Cuánto le debo?",
+     "en": "Perfect! I'll take them. How much do I owe you?",
+     "audio": "c1_12_Marina.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Dependienta",
+     "es": "Son treinta y cinco euros. ¡Y a disfrutar del carnaval!",
+     "en": "That's thirty-five euros. And enjoy the carnival!",
+     "audio": "c1_13_Dependienta.mp3"
+    }
+   ]
+  },
+  {
+   "title": "2 · En el tren (Making plans on the train)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Laura",
+     "es": "¡Mira, Marina! Todo el tren va disfrazado.",
+     "en": "Look, Marina! The whole train is in costume.",
+     "audio": "c2_01_Laura.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Marina",
+     "es": "¡Es verdad! Hay un grupo de flamencas con barba. ¡Me parto!",
+     "en": "It's true! There's a group of flamenco dancers with beards. I'm cracking up!",
+     "audio": "c2_02_Marina.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Laura",
+     "es": "Oye, ¿qué vamos a hacer cuando lleguemos?",
+     "en": "Hey, what are we going to do when we arrive?",
+     "audio": "c2_03_Laura.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Marina",
+     "es": "Primero vamos a dejar las maletas en casa de tu prima, ¿no?",
+     "en": "First we're going to leave our cases at your cousin's, right?",
+     "audio": "c2_04_Marina.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Laura",
+     "es": "Sí. Rocío nos espera en la estación a las cuatro.",
+     "en": "Yes. Rocío is meeting us at the station at four.",
+     "audio": "c2_05_Laura.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Marina",
+     "es": "¿Y después? ¿Adónde vamos?",
+     "en": "And then? Where are we going?",
+     "audio": "c2_06_Marina.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Laura",
+     "es": "Al centro, a ver las chirigotas. Cantan canciones muy graciosas.",
+     "en": "To the centre, to see the chirigotas. They sing really funny songs.",
+     "audio": "c2_07_Laura.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Marina",
+     "es": "¿Las voy a entender? Dicen que en Cádiz hablan muy rápido.",
+     "en": "Will I understand them? They say people in Cádiz speak very fast.",
+     "audio": "c2_08_Marina.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Laura",
+     "es": "No todo, pero Rocío te explica los chistes.",
+     "en": "Not everything, but Rocío will explain the jokes to you.",
+     "audio": "c2_09_Laura.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Marina",
+     "es": "¡Genial! ¿Y dónde comemos?",
+     "en": "Great! And where do we eat?",
+     "audio": "c2_10_Marina.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Laura",
+     "es": "En una freiduría. Pero escucha: si nos perdemos, quedamos delante de la catedral.",
+     "en": "At a freiduría. But listen: if we get lost, we meet in front of the cathedral.",
+     "audio": "c2_11_Laura.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Marina",
+     "es": "¿Perdernos? ¡Qué exagerada eres!",
+     "en": "Get lost? You're so dramatic!",
+     "audio": "c2_12_Marina.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Laura",
+     "es": "Tú hazme caso. ¡Va a haber muchísima gente!",
+     "en": "Just listen to me. There are going to be loads of people!",
+     "audio": "c2_13_Laura.mp3"
+    }
+   ]
+  },
+  {
+   "title": "3 · En la freiduría (Ordering fried fish)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Freidor",
+     "es": "¡Buenas! ¿Qué te pongo, guapa?",
+     "en": "Hi there! What can I get you, love?",
+     "audio": "c3_01_Freidor.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Marina",
+     "es": "Hola. Es la primera vez que vengo a una freiduría. ¿Qué me recomienda?",
+     "en": "Hello. It's my first time at a freiduría. What do you recommend?",
+     "audio": "c3_02_Marina.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Freidor",
+     "es": "Las tortillitas de camarones. ¡Son las mejores de Cádiz!",
+     "en": "The shrimp fritters. They're the best in Cádiz!",
+     "audio": "c3_03_Freidor.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Marina",
+     "es": "Vale, pues tortillitas para tres. ¿Y cómo se piden los chocos?",
+     "en": "OK, fritters for three, then. And how do you order the cuttlefish?",
+     "audio": "c3_04_Marina.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Freidor",
+     "es": "Por peso: un cuarto, medio kilo…",
+     "en": "By weight: a quarter, half a kilo…",
+     "audio": "c3_05_Freidor.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Marina",
+     "es": "Pues póngame un cuarto de chocos y otro de boquerones.",
+     "en": "Then give me a quarter of cuttlefish and another of anchovies.",
+     "audio": "c3_06_Marina.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Freidor",
+     "es": "Muy bien. ¿Para comer aquí o para llevar?",
+     "en": "Very good. To eat here or to take away?",
+     "audio": "c3_07_Freidor.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Marina",
+     "es": "Para llevar. Vamos a comer en la calle, con la música.",
+     "en": "To take away. We're going to eat in the street, with the music.",
+     "audio": "c3_08_Marina.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Freidor",
+     "es": "Así se hace. Aquí lo tienes, en su cucurucho.",
+     "en": "That's the way to do it. Here you are, in its paper cone.",
+     "audio": "c3_09_Freidor.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Marina",
+     "es": "¡Huele de maravilla! ¡Y qué crujiente!",
+     "en": "It smells wonderful! And it's so crispy!",
+     "audio": "c3_10_Marina.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Freidor",
+     "es": "¿Te gusta? ¿Eres cocinera?",
+     "en": "Do you like it? Are you a cook?",
+     "audio": "c3_11_Freidor.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Marina",
+     "es": "Sí, en Madrid. ¿Me dice el secreto de las tortillitas?",
+     "en": "Yes, in Madrid. Will you tell me the secret of the fritters?",
+     "audio": "c3_12_Marina.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Freidor",
+     "es": "¡Ay, no, eso es un secreto de familia! Son doce euros.",
+     "en": "Oh no, that's a family secret! That's twelve euros.",
+     "audio": "c3_13_Freidor.mp3"
+    }
+   ]
+  },
+  {
+   "title": "4 · Pidiendo ayuda (Asking a police officer for help)",
+   "lines": [
+    {
+     "n": 1,
+     "who": "Marina",
+     "es": "Perdone, ¿me puede ayudar?",
+     "en": "Excuse me, can you help me?",
+     "audio": "c4_01_Marina.mp3"
+    },
+    {
+     "n": 2,
+     "who": "Policia",
+     "es": "Claro. ¿Qué ocurre?",
+     "en": "Of course. What's wrong?",
+     "audio": "c4_02_Policia.mp3"
+    },
+    {
+     "n": 3,
+     "who": "Marina",
+     "es": "He perdido a mis amigas y mi móvil no tiene batería.",
+     "en": "I've lost my friends and my phone has no battery.",
+     "audio": "c4_03_Marina.mp3"
+    },
+    {
+     "n": 4,
+     "who": "Policia",
+     "es": "Tranquila, esta noche pasa mucho. ¿Cómo son sus amigas?",
+     "en": "Don't worry, it happens a lot tonight. What do your friends look like?",
+     "audio": "c4_04_Policia.mp3"
+    },
+    {
+     "n": 5,
+     "who": "Marina",
+     "es": "Van disfrazadas de piratas, como yo.",
+     "en": "They're dressed as pirates, like me.",
+     "audio": "c4_05_Marina.mp3"
+    },
+    {
+     "n": 6,
+     "who": "Policia",
+     "es": "¡Uf! Esta noche hay cientos de piratas en Cádiz.",
+     "en": "Phew! There are hundreds of pirates in Cádiz tonight.",
+     "audio": "c4_06_Policia.mp3"
+    },
+    {
+     "n": 7,
+     "who": "Marina",
+     "es": "Pero tenemos un punto de encuentro: la catedral. ¿Por dónde se va?",
+     "en": "But we have a meeting point: the cathedral. Which way is it?",
+     "audio": "c4_07_Marina.mp3"
+    },
+    {
+     "n": 8,
+     "who": "Policia",
+     "es": "¿A cuál? En Cádiz hay dos catedrales.",
+     "en": "Which one? There are two cathedrals in Cádiz.",
+     "audio": "c4_08_Policia.mp3"
+    },
+    {
+     "n": 9,
+     "who": "Marina",
+     "es": "¿Dos? ¡Mi amiga no me dijo nada! Pues… a la más famosa.",
+     "en": "Two? My friend didn't tell me anything! Well… the most famous one.",
+     "audio": "c4_09_Marina.mp3"
+    },
+    {
+     "n": 10,
+     "who": "Policia",
+     "es": "La Nueva, la de la cúpula dorada. Siga recto y gire a la izquierda en la plaza.",
+     "en": "The New one, with the golden dome. Go straight on and turn left at the square.",
+     "audio": "c4_10_Policia.mp3"
+    },
+    {
+     "n": 11,
+     "who": "Marina",
+     "es": "Recto y a la izquierda. ¿Está lejos?",
+     "en": "Straight on and to the left. Is it far?",
+     "audio": "c4_11_Marina.mp3"
+    },
+    {
+     "n": 12,
+     "who": "Policia",
+     "es": "No, a cinco minutos andando. Si no encuentra a sus amigas, vuelva aquí.",
+     "en": "No, five minutes' walk. If you don't find your friends, come back here.",
+     "audio": "c4_12_Policia.mp3"
+    },
+    {
+     "n": 13,
+     "who": "Marina",
+     "es": "¡Muchísimas gracias! Es usted muy amable.",
+     "en": "Thank you so much! You're very kind.",
+     "audio": "c4_13_Marina.mp3"
+    }
+   ]
+  }
+ ],
+ "narr": {
+  "intro": "[excited] Welcome! [cheerfully] Remember Marina, lost at the Carnival with a dead phone? Today, practise four real conversations from her trip to Cádiz! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: buying fabric for the costumes. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: making plans on the train... si nos perdemos!",
+  "c3": "[cheerfully] Conversation three: ordering fried fish in Cádiz!",
+  "c4": "[cheerfully] Conversation four: asking a police officer for help. Formal again!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Marina": "dNjJKg63Fr5AXwIdkATa",
+  "Dependienta": "SDVJaMLoJa7wc3s2sn7d",
+  "Laura": "F85f2z6OiMoDXtGx8TxR",
+  "Freidor": "dabBScGPxrhZRE621vIm",
+  "Policia": "1eHrpOW5l98cxiSRjbzJ"
+ }
+}
