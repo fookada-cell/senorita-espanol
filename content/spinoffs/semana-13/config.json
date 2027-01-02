@@ -1,0 +1,194 @@
+{
+ "slug": "Senorita-SUNDAY-Conversation-EP13",
+ "v3": true,
+ "series_title": "Conversaciones de carnaval",
+ "intro_sub": "¡Perdida en el Carnaval! · A2–B1 · Español de España",
+ "outro_sub": "Hasta la próxima semana · Señorita Christina Español",
+ "other_speakers": [
+  "Dependienta",
+  "Laura",
+  "Freidor",
+  "Policia"
+ ],
+ "titles": [
+  [
+   "En la tienda de telas",
+   "Buying fabric for costumes"
+  ],
+  [
+   "En el tren",
+   "Making plans on the train"
+  ],
+  [
+   "En la freiduría",
+   "Ordering fried fish"
+  ],
+  [
+   "Pidiendo ayuda",
+   "Asking a police officer for help"
+  ]
+ ],
+ "spots": {},
+ "key_phrases": [
+  [
+   [
+    "¿Qué está buscando?",
+    "What are you looking for? (formal)"
+   ],
+   [
+    "¿A cuánto está el metro?",
+    "How much is it per metre?"
+   ],
+   [
+    "¿Cuántos metros necesita?",
+    "How many metres do you need? (formal)"
+   ],
+   [
+    "Yo compraría cuatro, por si acaso.",
+    "I'd buy four, just in case."
+   ],
+   [
+    "Quedan muy bien.",
+    "They look great."
+   ],
+   [
+    "¿Cuánto le debo?",
+    "How much do I owe you? (formal)"
+   ]
+  ],
+  [
+   [
+    "¿Qué vamos a hacer cuando lleguemos?",
+    "What are we going to do when we arrive?"
+   ],
+   [
+    "Nos espera en la estación.",
+    "She's meeting us at the station."
+   ],
+   [
+    "¿Adónde vamos?",
+    "Where are we going?"
+   ],
+   [
+    "Si nos perdemos…",
+    "If we get lost…"
+   ],
+   [
+    "Quedamos delante de la catedral.",
+    "We'll meet in front of the cathedral."
+   ],
+   [
+    "¡Qué exagerada eres!",
+    "You're so dramatic!"
+   ]
+  ],
+  [
+   [
+    "¿Qué me recomienda?",
+    "What do you recommend? (formal)"
+   ],
+   [
+    "¿Cómo se piden?",
+    "How do you order them?"
+   ],
+   [
+    "Póngame un cuarto de…",
+    "Give me a quarter (kilo) of…"
+   ],
+   [
+    "¿Para comer aquí o para llevar?",
+    "To eat here or to take away?"
+   ],
+   [
+    "¡Huele de maravilla!",
+    "It smells wonderful!"
+   ],
+   [
+    "Es un secreto de familia.",
+    "It's a family secret."
+   ]
+  ],
+  [
+   [
+    "¿Me puede ayudar?",
+    "Can you help me? (formal)"
+   ],
+   [
+    "He perdido a mis amigas.",
+    "I've lost my friends."
+   ],
+   [
+    "¿Por dónde se va?",
+    "Which way is it?"
+   ],
+   [
+    "¿A cuál?",
+    "Which one?"
+   ],
+   [
+    "Siga recto y gire a la izquierda.",
+    "Go straight on and turn left. (formal)"
+   ],
+   [
+    "Es usted muy amable.",
+    "You're very kind. (formal)"
+   ]
+  ]
+ ],
+ "narration": {
+  "intro": "[excited] Welcome! [cheerfully] Remember Marina, lost at the Carnival with a dead phone? Today, practise four real conversations from her trip to Cádiz! [warmly] First listen... then repeat each line.",
+  "c1": "[cheerfully] Conversation one: buying fabric for the costumes. This one is formal, with usted!",
+  "c2": "[cheerfully] Conversation two: making plans on the train... si nos perdemos!",
+  "c3": "[cheerfully] Conversation three: ordering fried fish in Cádiz!",
+  "c4": "[cheerfully] Conversation four: asking a police officer for help. Formal again!",
+  "repite": "[warmly] Now... listen and repeat!",
+  "outro": "[excited] Well done! [warmly] See you next week!"
+ },
+ "voices": {
+  "Marina": "dNjJKg63Fr5AXwIdkATa",
+  "Dependienta": "SDVJaMLoJa7wc3s2sn7d",
+  "Laura": "F85f2z6OiMoDXtGx8TxR",
+  "Freidor": "dabBScGPxrhZRE621vIm",
+  "Policia": "1eHrpOW5l98cxiSRjbzJ"
+ },
+ "thumbnail": {
+  "lines": [
+   [
+    "¡PERDIDA!",
+    190
+   ]
+  ],
+  "sub": "(Lost!)",
+  "banner": "Conversación real · A2–B1",
+  "title_fill": "white",
+  "name_font": "sans",
+  "show_logo": false
+ },
+ "thumbnail_b": {
+  "bubbles": [
+   [
+    "¿A cuál?",
+    80,
+    90,
+    "r"
+   ],
+   [
+    "¡Me parto!",
+    150,
+    300,
+    "l"
+   ]
+  ]
+ },
+ "narrator_voice": "ZMK5OD2jmsdse3EKE4W5",
+ "narration_language": null,
+ "voice_speeds": {},
+ "narrator_model": "eleven_v4",
+ "narrator_settings": {
+  "stability": 0.0,
+  "similarity_boost": 0.75
+ },
+ "main_speaker": "Marina",
+ "dialogue_model": "eleven_v4",
+ "post_tempo": 0.7
+}
